@@ -8,7 +8,7 @@ export interface Author {
   roles: string[];
   birthYear: number | null;
   deathYear: number | null;
-  status: "public-domain" | "restricted";
+  status: "public-domain" | "licensed" | "restricted";
   period: Period | null;
   bio: string | null;
   bioSource: { name: string; url: string; license: string } | null;
@@ -56,5 +56,6 @@ export interface Inventory {
     inaccessible: number;
     bibliographicOnly: number;
   };
+  items: { author: string; sourceUrl: string; outcome: string; reason: string }[];
   userAccounts: { count: number; works: number };
 }

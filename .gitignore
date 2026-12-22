@@ -6,3 +6,6 @@ next-env.d.ts
 .vercel
 __pycache__
 .DS_Store
+permissions.csv
+import-report.csv
+export.*

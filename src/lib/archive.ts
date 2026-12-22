@@ -1,6 +1,7 @@
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
+import { site } from "./site";
 import { compareKa, excerpt, fold, orderChapters, workHref } from "./text";
 import type { Author, CatalogEntry, Genre, Inventory, Work, WorkRef } from "./types";
 
@@ -8,7 +9,9 @@ const ROOT = path.join(process.cwd(), "content");
 
 function read<T>(file: string, fallback: T): T {
   const full = path.join(ROOT, file);
-  return existsSync(full) ? (JSON.parse(readFileSync(full, "utf8")) as T) : fallback;
+  if (!existsSync(full)) return fallback;
+  const json = readFileSync(full, "utf8").replaceAll('": "https://poetry.ge/', `": "${site.source.url}/`);
+  return JSON.parse(json) as T;
 }
 
 function once<T>(load: () => T): () => T {

@@ -6,6 +6,9 @@ const config: NextConfig = {
   outputFileTracingIncludes: {
     "/search": ["./content/*.json", "./content/works/**", "./content/catalog/**"],
     "/works": ["./content/*.json", "./content/works/**"],
+    "/poets/[[...path]]": ["./content/*.json", "./content/works/**"],
+    "/pages/[[...path]]": ["./content/*.json", "./content/works/**"],
+    "/users/[[...path]]": ["./content/*.json", "./content/works/**"],
     "/random": ["./content/*.json", "./content/works/**"],
     "/": ["./content/*.json", "./content/works/**"],
   },

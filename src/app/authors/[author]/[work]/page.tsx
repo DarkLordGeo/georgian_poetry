@@ -78,6 +78,7 @@ export default async function WorkPage({ params }: Props) {
           <dl className="colophon">
             <div><dt>ჟანრი</dt><dd><Link href={`/works?genre=${w.genre}`}>{GENRES[w.genre].one}</Link></dd></div>
             {a.period && <div><dt>ეპოქა</dt><dd><Link href={`/works?period=${a.period}`}>{PERIODS[a.period].name}</Link></dd></div>}
+            {a.status === "licensed" && <div><dt>უფლება</dt><dd>ქვეყნდება უფლების მფლობელის ნებართვით</dd></div>}
             <div><dt>წყარო</dt><dd><a href={w.sourceUrl} rel="noopener">{site.source.name}</a></dd></div>
           </dl>
           {(prev || next) && (
