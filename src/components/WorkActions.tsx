@@ -36,10 +36,9 @@ export function WorkActions({ title, author, copyLabel }: Props) {
 
   async function copy() {
     // The rendered text is the source of truth, so long prose is not shipped to the browser twice.
-    const blocks = [...document.querySelectorAll<HTMLElement>("[data-text] > p")];
-    const body = blocks
-      .map((p) => [...p.querySelectorAll("[data-line]")].map((l) => l.textContent).join("\n"))
-      .join("\n\n");
+    const body = [...document.querySelectorAll<HTMLElement>("[data-text] [data-line]")]
+      .map((l, i) => (i === 0 ? "" : l.dataset.line === "gap" ? "\n\n" : "\n") + l.textContent)
+      .join("");
     const ok = await writeClipboard(`${title}\n${author}\n\n${body}\n\n${location.origin}${location.pathname}`);
     say(ok ? "ტექსტი დაკოპირდა" : "კოპირება ვერ მოხერხდა. მონიშნეთ ტექსტი ხელით");
   }

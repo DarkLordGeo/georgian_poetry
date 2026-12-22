@@ -109,30 +109,33 @@ export function stanzas(text: string): string[][] {
 
 const ENDS_SENTENCE = /[.!?…:;»“”"')*\]]$|[-–—]$/;
 
+export interface Line {
+  text: string;
+  /** A blank line came before it in the source. Copying uses this to restore the original breaks. */
+  gap: boolean;
+}
+
 /**
- * Groups the lines of a prose block into paragraphs. Normally each line is one, but some source
- * texts were hard-wrapped mid-sentence; there, a full-width line without closing punctuation
- * runs on into the next. Only the layout changes, never the text.
+ * Groups prose lines into paragraphs. Normally each line is one, but some source texts were
+ * hard-wrapped mid-sentence; there, a full-width line without closing punctuation runs on into
+ * the next, even across a blank line. Only the layout changes, never the text.
  */
-export function paragraphs(text: string): (block: string[]) => string[][] {
-  const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
-  const open = lines.filter((l) => !ENDS_SENTENCE.test(l));
-  const lengths = open.map((l) => l.length).sort((a, b) => a - b);
+export function paragraphs(text: string): Line[][] {
+  const lines = stanzas(text).flatMap((s, k) => s.map((l, n): Line => ({ text: l, gap: k > 0 && n === 0 })));
+  const isOpen = (l: Line) => !ENDS_SENTENCE.test(l.text.trim());
+  const lengths = lines.filter(isOpen).map((l) => l.text.trim().length).sort((a, b) => a - b);
   const typical = lengths[Math.floor(lengths.length / 2)] ?? 0;
-  const wrapped = lines.length > 8 && open.length / lines.length > 0.3 && typical >= 45;
-  return (block) => {
-    const out: string[][] = [];
-    let run: string[] = [];
-    for (const line of block) {
-      run.push(line);
-      const l = line.trim();
-      if (wrapped && !ENDS_SENTENCE.test(l) && l.length >= typical * 0.6) continue;
-      out.push(run);
-      run = [];
-    }
-    if (run.length) out.push(run);
-    return out;
-  };
+  const wrapped = lengths.length / lines.length > 0.3 && typical >= 45;
+  const out: Line[][] = [];
+  let run: Line[] = [];
+  for (const line of lines) {
+    run.push(line);
+    if (wrapped && isOpen(line) && line.text.trim().length >= typical * 0.6) continue;
+    out.push(run);
+    run = [];
+  }
+  if (run.length) out.push(run);
+  return out;
 }
 
 /** Opening words for descriptions, cut at a word boundary. */

@@ -198,8 +198,8 @@ input[type="checkbox"] { width: 1.25rem; height: 1.25rem; accent-color: var(--ac
 .verse { font: var(--read) var(--t-verse) / 1.75 var(--serif); }
 .verse > p + p { margin-top: 1.75em; }
 .prose { font: var(--read) var(--t-prose) / 1.8 var(--serif); max-width: var(--measure); hanging-punctuation: first; text-wrap: pretty; }
-.para { display: block; white-space: pre-wrap; }
-.para + .para, .prose > p + p { margin-top: 0.85em; }
+.prose > p { white-space: pre-wrap; }
+.prose > p + p { margin-top: 0.85em; }
 .actions { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s7); }
 .status { flex-basis: 100%; min-height: 1.6em; color: var(--accent); }
 .reading-off { display: none; }

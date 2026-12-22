@@ -37,7 +37,6 @@ export default async function WorkPage({ params }: Props) {
   const w = getWork(author, work);
   if (!a || !w) notFound();
   const verse = isVerse(w.genre, w.text);
-  const toParagraphs = paragraphs(w.text);
   const siblings = getWorks(author).filter((x) => x.genre === w.genre);
   const i = siblings.indexOf(w);
   const prev = siblings[i - 1];
@@ -63,21 +62,17 @@ export default async function WorkPage({ params }: Props) {
         <div className="main-col">
           <h1 className={w.title.length > 40 ? "work-title long" : "work-title"}>{w.title}</h1>
           <div className={verse ? "verse" : "prose"} data-text="">
-            {stanzas(w.text).map((s, k) =>
-              verse ? (
-                <p key={k}>
-                  {s.map((l, n) => <span key={n} data-line="" className="line">{l}</span>)}
-                </p>
-              ) : (
-                <p key={k}>
-                  {toParagraphs(s).map((run, n) => (
-                    <span key={n} className="para">
-                      {run.map((l, m) => <Fragment key={m}>{m > 0 && " "}<span data-line="">{l}</span></Fragment>)}
-                    </span>
-                  ))}
-                </p>
-              ),
-            )}
+            {verse
+              ? stanzas(w.text).map((s, k) => (
+                  <p key={k}>
+                    {s.map((l, n) => <span key={n} data-line={k > 0 && n === 0 ? "gap" : ""} className="line">{l}</span>)}
+                  </p>
+                ))
+              : paragraphs(w.text).map((run, k) => (
+                  <p key={k}>
+                    {run.map((l, n) => <Fragment key={n}>{n > 0 && " "}<span data-line={l.gap ? "gap" : ""}>{l.text}</span></Fragment>)}
+                  </p>
+                ))}
           </div>
           <WorkActions title={w.title} author={a.name} copyLabel={w.genre === "poem" ? "ლექსის კოპირება" : "ტექსტის კოპირება"} />
           <dl className="colophon">
