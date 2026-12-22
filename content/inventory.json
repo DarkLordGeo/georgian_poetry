@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-22T23:05:29+00:00",
+ "generatedAt": "2026-12-22T23:06:56+00:00",
  "sourceSnapshotAt": "2026-12-22T22:45:09+00:00",
  "rule": "Georgian copyright law, art. 31-34: life + 70 years from 1 January after death; public domain = died in or before 1955, confirmed by Wikidata.",
  "totals": {
   "sourceAuthors": 1916,
   "sourceWorks": 41623,
-  "migrated": 1718,
-  "excluded": 31073,
+  "migrated": 1716,
+  "excluded": 31075,
   "duplicates": 16,
   "inaccessible": 0,
   "bibliographicOnly": 8816
@@ -1117,8 +1117,8 @@
    "status": "public-domain",
    "reason": "Died 1937, confirmed by https://www.wikidata.org/wiki/Q2669133",
    "listed": 50,
-   "migrated": 49,
-   "excluded": 0,
+   "migrated": 47,
+   "excluded": 2,
    "duplicates": 1,
    "inaccessible": 0
   },
@@ -1722,6 +1722,20 @@
    "sourceUrl": "https://poetry.ge/poets/mikheil-javakhishvili/prose/c-papa-dimo-tavi-mexute",
    "outcome": "duplicate",
    "reason": "Same text as \"papa-dimo-tavi-meeqvse\""
+  },
+  {
+   "author": "paolo-iashvili",
+   "title": "დარიანული",
+   "sourceUrl": "https://poetry.ge/poets/paolo-iashvili/poems/1-darianuli",
+   "outcome": "excluded",
+   "reason": "Elene Dariani cycle: authorship disputed between Paolo Iashvili (d. 1937) and Elene Bakradze, whose term would still run"
+  },
+  {
+   "author": "paolo-iashvili",
+   "title": "თორმეტი წლიდან აღარ მაცლიდნენ..",
+   "sourceUrl": "https://poetry.ge/poets/paolo-iashvili/poems/950.tormeti-tslidan-aghar-matslidnen.htm",
+   "outcome": "excluded",
+   "reason": "Elene Dariani cycle: authorship disputed between Paolo Iashvili (d. 1937) and Elene Bakradze, whose term would still run"
   },
   {
    "author": "paolo-iashvili",

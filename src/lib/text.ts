@@ -28,9 +28,41 @@ export const PERIOD_ORDER = Object.keys(PERIODS) as Period[];
 export function fold(s: string): string {
   return s
     .toLowerCase()
-    .replace(/\u00ad/g, "")
+    .replace(/[\u00ad\u200b]/g, "")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
+}
+
+const ONES = ["", "პირველ", "მეორე", "მესამე", "მეოთხე", "მეხუთე", "მეექვსე", "მეშვიდე", "მერვე", "მეცხრე", "მეათე",
+  "მეთერთმეტე", "მეთორმეტე", "მეცამეტე", "მეთოთხმეტე", "მეთხუთმეტე", "მეთექვსმეტე", "მეჩვიდმეტე", "მეთვრამეტე", "მეცხრამეტე", "მეოცე"];
+// Spellings the source uses for two of the ordinals.
+const VARIANTS: Record<string, number> = { "მეთხუტმეტე": 15, "მეთევქსმეტე": 16 };
+
+/** "(თავი მეშვიდე)" is 7. Titles without a chapter number give null. */
+function chapter(title: string): number | null {
+  const word = /\(\s*თავი\s+([ა-ჰ]+)\s*\)/.exec(title)?.[1];
+  if (!word) return null;
+  if (word === "პირველი") return 1;
+  if (word === "ოცდამეერთე") return 21;
+  if (word.startsWith("ოცდა")) return 20 + ONES.indexOf(word.slice(4));
+  const n = VARIANTS[word] ?? ONES.indexOf(word);
+  return n > 0 ? n : null;
+}
+
+/** The source lists chapters alphabetically ("sixth" before "second"); this restores their order. */
+export function orderChapters<T extends { title: string; genre: Genre }>(works: T[]): T[] {
+  const stem = (w: T) => w.genre + w.title.replace(/[^ა-ჰ]/g, "").slice(0, 3);
+  const numbered = new Set(works.filter((w) => chapter(w.title)).map(stem));
+  const out: T[] = [];
+  for (let i = 0; i < works.length; ) {
+    const s = stem(works[i]!);
+    let end = i + 1;
+    if (numbered.has(s)) while (end < works.length && stem(works[end]!) === s) end++;
+    const run = works.slice(i, end);
+    out.push(...(run.length > 1 ? run.sort((a, b) => (chapter(a.title) ?? 0) - (chapter(b.title) ?? 0)) : run));
+    i = end;
+  }
+  return out;
 }
 
 /** First Georgian letter of a title, skipping quotes, dots and digits. */
@@ -77,7 +109,7 @@ export function stanzas(text: string): string[][] {
 
 /** Opening words for descriptions, cut at a word boundary. */
 export function excerpt(text: string, max = 155): string {
-  const flat = text.replace(/\u00ad/g, "").replace(/\s+/g, " ").trim();
+  const flat = text.replace(/[\u00ad\u200b]/g, "").replace(/\s+/g, " ").trim();
   if (flat.length <= max) return flat;
   return flat.slice(0, flat.lastIndexOf(" ", max)).replace(/[\s,;:–—-]+$/, "") + "…";
 }

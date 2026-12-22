@@ -1,7 +1,7 @@
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { compareKa, fold, workHref } from "./text";
+import { compareKa, fold, orderChapters, workHref } from "./text";
 import type { Author, CatalogEntry, Genre, Inventory, Work, WorkRef } from "./types";
 
 const ROOT = path.join(process.cwd(), "content");
@@ -31,7 +31,7 @@ export function getWorks(author: string): Work[] {
   let works = workCache.get(author);
   if (!works) {
     works = getAuthor(author)?.workCount
-      ? read<Work[]>(`works/${author}.json`, []) // source order: chapters stay in sequence
+      ? orderChapters(read<Work[]>(`works/${author}.json`, []))
       : [];
     workCache.set(author, works);
   }
@@ -43,6 +43,9 @@ export const getWork = (author: string, slug: string) =>
 export function getCatalog(author: string): CatalogEntry[] {
   return getAuthor(author) ? read<CatalogEntry[]>(`catalog/${author}.json`, []) : [];
 }
+
+// Parts of one book ("ვეფხისტყაოსანი: …", "… (თავი მეორე)") sort under its name and keep their own order.
+const bookName = (title: string) => fold(title.split(/[:(]/)[0]!) || fold(title);
 
 export const getAllRefs = once(() =>
   getOpenAuthors()
@@ -58,7 +61,9 @@ export const getAllRefs = once(() =>
         }),
       ),
     )
-    .sort((a, b) => compareKa(a.title, b.title)),
+    .map((ref) => ({ ref, key: bookName(ref.title) }))
+    .sort((a, b) => compareKa(a.key, b.key) || compareKa(a.ref.author, b.ref.author))
+    .map(({ ref }) => ref),
 );
 
 /* Search */
@@ -96,12 +101,15 @@ export interface SearchResults {
   counts: { titles: number; texts: number; external: number };
 }
 
+/** Matches at the start of a word: "ცისა" finds "ცისასა" but not "კაცისა". */
+const starts = (folded: string, word: string) => folded.startsWith(word) || folded.includes(` ${word}`);
+
 function matchingLine(raw: string, words: string[]): string {
   let best = "";
   let score = 0;
   for (const line of raw.split("\n")) {
     const f = fold(line);
-    const s = words.reduce((n, w) => n + (f.includes(w) ? 1 : 0), 0);
+    const s = words.reduce((n, w) => n + (starts(f, w) ? 1 : 0), 0);
     if (s > score) {
       best = line.trim();
       score = s;
@@ -109,9 +117,12 @@ function matchingLine(raw: string, words: string[]): string {
     }
   }
   if (best.length <= 180) return best;
-  const at = Math.max(0, best.toLowerCase().indexOf(words[0]!) - 70);
+  const found = words.map((w) => new RegExp(`(?<!\\p{L})${w}`, "iu").exec(best)?.index ?? Infinity);
+  const first = Math.min(...found);
+  const at = Number.isFinite(first) ? Math.max(0, first - 70) : 0;
   const from = at === 0 ? 0 : best.indexOf(" ", at) + 1;
-  return (from ? "…" : "") + best.slice(from, best.lastIndexOf(" ", from + 170)) + "…";
+  const to = from + 170 >= best.length ? best.length : best.lastIndexOf(" ", from + 170);
+  return (from ? "…" : "") + best.slice(from, to) + (to < best.length ? "…" : "");
 }
 const firstLine = (raw: string) => {
   const l = raw.split("\n").find((x) => x.trim())?.trim() ?? "";
@@ -132,12 +143,13 @@ export function search(query: string, limit: number): SearchResults | null {
   const titles: Doc[] = [];
   const texts: Doc[] = [];
   for (const d of docs()) {
-    if (all(d.title) || all(d.slug) || all(`${d.title} ${fold(d.ref.authorName)}`) && words.some((w) => d.title.includes(w))) titles.push(d);
-    else if (all(d.text)) texts.push(d);
+    const withAuthor = `${d.title} ${fold(d.ref.authorName)}`;
+    if (all(d.title) || all(d.slug) || (all(withAuthor) && words.some((w) => starts(d.title, w)))) titles.push(d);
+    else if (words.every((w) => starts(d.text, w))) texts.push(d);
   }
   titles.sort((a, b) => rank(a.title) - rank(b.title));
   // Whole phrases first, then verse before long prose, where any word is likely to turn up.
-  const weight = (d: Doc) => (d.text.includes(q) ? 0 : 2) + (d.ref.genre === "poem" ? 0 : 1);
+  const weight = (d: Doc) => (starts(d.text, q) ? 0 : 2) + (d.ref.genre === "poem" ? 0 : 1);
   texts.sort((a, b) => weight(a) - weight(b));
   const external = catalogDocs().filter((c) => all(c.folded));
 

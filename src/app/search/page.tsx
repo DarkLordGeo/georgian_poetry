@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 function Marked({ text, words }: { text: string; words: string[] }) {
   if (!words.length) return text;
-  const parts = text.split(new RegExp(`(${words.join("|")})`, "giu")); // words hold only letters and digits
+  const parts = text.split(new RegExp(`((?<!\\p{L})(?:${words.join("|")}))`, "giu")); // words hold only letters and digits
   return parts.map((p, i) => (i % 2 ? <mark key={i}>{p}</mark> : p));
 }
 
