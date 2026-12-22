@@ -43,6 +43,7 @@ def main():
     write = '--write' in sys.argv
     allowed = {}
     for p in permissions:
+        if not p.get('basis'): continue  # not granted yet
         if p.get('basis') not in BASES or not p.get('granted_by') or not p.get('date'):
             sys.exit(f"permissions: {p.get('author_path')} needs a basis ({', '.join(sorted(BASES))}), granted_by and date")
         allowed[p['author_path'].rstrip('/').lower()] = p
