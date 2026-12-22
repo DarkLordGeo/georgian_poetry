@@ -1,0 +1,33 @@
+{
+ "aluda-ketelauri": {
+  "entity": null,
+  "article": null,
+  "note": "The name's main article is Vazha-Pshavela's poem, not this singer"
+ },
+ "nino-kadagidze": {
+  "entity": null,
+  "article": null,
+  "note": "Wikidata match is a jurist, not confirmed to be this poet"
+ },
+ "shota-rustaveli": {
+  "entity": "Q132984",
+  "article": "შოთა რუსთაველი",
+  "approximateDates": true,
+  "note": "Lived in the 12th-13th centuries; exact years are unknown"
+ },
+ "giorgi-eristavi": {
+  "birthYear": 1813,
+  "note": "Playwright Giorgi Davitis dze Eristavi; Wikidata lists 1811 and 1813, ka.wikipedia gives 1813"
+ },
+ "moris-potskhishvili": {
+  "deathYear": 1993,
+  "note": "Wikidata lists 1993 and 1997, ka.wikipedia gives 1993"
+ },
+ "anzor-abesadze": {
+  "birthYear": 1942,
+  "note": "Birth year from ka.wikipedia"
+ },
+ "aleksandre-sajaia": {
+  "note": "Identified by name, occupation (Soviet-period Georgian poet) and period; the source page has no biography to cross-check"
+ }
+}

@@ -1,0 +1,557 @@
+[
+ {
+  "title": "აგარაკი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5681.agaraki.htm"
+ },
+ {
+  "title": "ადევნება",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5682.adevneba.htm"
+ },
+ {
+  "title": "ალიონამდე",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5683.alionamde.htm"
+ },
+ {
+  "title": "ამინდები",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5684.amindebi.htm"
+ },
+ {
+  "title": "არავის ერჩის",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5685.aravis-erchis.htm"
+ },
+ {
+  "title": "ასეა მარად",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5686.asea-marad.htm"
+ },
+ {
+  "title": "ატენის სიონი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5687.atenis-sioni.htm"
+ },
+ {
+  "title": "აქერცლილი მინიატურები",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5688.aqertslili-miniaturebi.htm"
+ },
+ {
+  "title": "აღარც ნუგეში",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5689.agharts-nugeshi.htm"
+ },
+ {
+  "title": "ბალახი როცა ამოვა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5690.balakhi-rotsa-amova.htm"
+ },
+ {
+  "title": "ბინდი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5691.bindi-samkaros-bolos.htm"
+ },
+ {
+  "title": "ბინდი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5692.bindi-shebindda-irgvliv.htm"
+ },
+ {
+  "title": "ბოლო",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5693.bolo.htm"
+ },
+ {
+  "title": "გადმორბენა სამყაროსკენ",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5694.gadmorbena-samkarosken.htm"
+ },
+ {
+  "title": "გათხრები",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5695.gatkhrebi.htm"
+ },
+ {
+  "title": "გალაკტიონ ტაბიძეს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5696.galaktion-tabidzes.htm"
+ },
+ {
+  "title": "გამხმარი კაცი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5697.gamkhmari-katsi.htm"
+ },
+ {
+  "title": "განკითხვა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5698.gankitkhva.htm"
+ },
+ {
+  "title": "გარეთ",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5699.garet.htm"
+ },
+ {
+  "title": "გასეირნება",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5700.gaseirneba.htm"
+ },
+ {
+  "title": "გაჭვავება",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5701.gachvaveba.htm"
+ },
+ {
+  "title": "გენია და სამრეკლო",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5702.genia-da-samreklo.htm"
+ },
+ {
+  "title": "გეჯა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5703.geja.htm"
+ },
+ {
+  "title": "გული და ჯანღები",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5704.guli-da-janghebi.htm"
+ },
+ {
+  "title": "დაგასაფლავეს დიდ მუნათით და მიგატოვეს ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5668.dagasaphlaves-did-munatit-da-migatoves.htm"
+ },
+ {
+  "title": "დარდი ბუხართან",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5705.dardi-bukhartan.htm"
+ },
+ {
+  "title": "დაუმთავრებელი ბარათი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5706.daumtavrebeli-barati.htm"
+ },
+ {
+  "title": "დაუსაბამობის ხილვა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5707.dausabamobis-khilva.htm"
+ },
+ {
+  "title": "ელდა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5708.elda.htm"
+ },
+ {
+  "title": "ერეკლეს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5709.erekles.htm"
+ },
+ {
+  "title": "ერთი იმათაგანი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5710.erti-imatagani.htm"
+ },
+ {
+  "title": "ზღვის სიმფონია",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5711.zghvis-simphonia.htm"
+ },
+ {
+  "title": "თამაზი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5712.tamazi.htm"
+ },
+ {
+  "title": "თვალს არ აშორებდა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5713.tvals-ar-ashorebda.htm"
+ },
+ {
+  "title": "იალაღიდან",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5714.ialaghidan.htm"
+ },
+ {
+  "title": "ილია ჭავჭავაძეს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5715.ilia-chavchavadzes.htm"
+ },
+ {
+  "title": "ის ყოველ ღამე დაეძებდა ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5675.is-kovel-ghame-daedzebda.htm"
+ },
+ {
+  "title": "იქ ბიჭუნა ყვავილს ჰყიდდა ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5670.iq-bichuna-kvavils-hkidda.htm"
+ },
+ {
+  "title": "იქით",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5716.iqit.htm"
+ },
+ {
+  "title": "კარების გაჯახუნება",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5717.karebis-gajakhuneba.htm"
+ },
+ {
+  "title": "კიდევ",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5718.kidev.htm"
+ },
+ {
+  "title": "ლეოს წერილი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5719.leos-tserili.htm"
+ },
+ {
+  "title": "ლიახვის ნაპირებს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5720.liakhvis-napirebs.htm"
+ },
+ {
+  "title": "ლოცულობს ყველა ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5676.lotsulobs-kvela.htm"
+ },
+ {
+  "title": "მამაჩემს დავრჩი ბიჭი ობოლი ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5671.mamachems-davrchi-bichi-oboli.htm"
+ },
+ {
+  "title": "მარადისობა და მესაფლავე",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5721.maradisoba-da-mesaphlave.htm"
+ },
+ {
+  "title": "მეც გამოგყვები ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5677.mets-gamogkvebi.htm"
+ },
+ {
+  "title": "მზე ჩადიოდა ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5680.mze-chadioda.htm"
+ },
+ {
+  "title": "მზრუნველი თვალი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5722.mzrunveli-tvali.htm"
+ },
+ {
+  "title": "მთვრალის შეკითხვა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5723.mtvralis-shekitkhva.htm"
+ },
+ {
+  "title": "მილულვა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5724.milulva.htm"
+ },
+ {
+  "title": "მოგონება",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5725.mogoneba.htm"
+ },
+ {
+  "title": "მოგონება და სინანული",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5726.mogoneba-da-sinanuli.htm"
+ },
+ {
+  "title": "მოსწყდით",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5727.mostskdit.htm"
+ },
+ {
+  "title": "მწუხრი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5728.mtsukhri.htm"
+ },
+ {
+  "title": "ნაფოტები",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5729.naphotebi.htm"
+ },
+ {
+  "title": "ნაცარი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5730.natsari.htm"
+ },
+ {
+  "title": "ნაძვები",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5731.nadzvebi.htm"
+ },
+ {
+  "title": "ნაწყვეტი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5732.natskveti.htm"
+ },
+ {
+  "title": "ნახული",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5733.nakhuli.htm"
+ },
+ {
+  "title": "ნიკო იაშვილს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5734.niko-iashvils.htm"
+ },
+ {
+  "title": "ნიკოლოზ ბარათაშვილს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5669.nikoloz-baratashvils.htm"
+ },
+ {
+  "title": "ო, რა მწარეა, როცა ლექსებზე ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5672.o-ra-mtsarea-rotsa-leqsebze.htm"
+ },
+ {
+  "title": "ორი გზა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5735.ori-gza.htm"
+ },
+ {
+  "title": "ორნი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5736.orni.htm"
+ },
+ {
+  "title": "პალმებთან",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5737.palmebtan.htm"
+ },
+ {
+  "title": "როცა ვიღვიძებ ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5678.rotsa-vighvidzeb.htm"
+ },
+ {
+  "title": "სად არის, სად?!",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5738.sad-aris-sad.htm"
+ },
+ {
+  "title": "საღამო და განწყობილება",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5739.saghamo-da-gantskobileba.htm"
+ },
+ {
+  "title": "საღამოხანი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5740.saghamokhani.htm"
+ },
+ {
+  "title": "სიზმრების ნაღვერდალი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5741.sizmrebis-naghverdali.htm"
+ },
+ {
+  "title": "სილუეტი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5742.silueti.htm"
+ },
+ {
+  "title": "სინანული",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5743.sinanuli.htm"
+ },
+ {
+  "title": "სონატა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5744.sonata.htm"
+ },
+ {
+  "title": "სტრიქონების ქარაფი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5745.striqonebis-qaraphi.htm"
+ },
+ {
+  "title": "სძინავთ ჩიორებს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5746.sdzinavt-chiorebs.htm"
+ },
+ {
+  "title": "ტკაცუნი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5747.tkatsuni.htm"
+ },
+ {
+  "title": "უკანასკნელი ქრისტიანები",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5748.ukanaskneli-qristianebi.htm"
+ },
+ {
+  "title": "უკუღმართობა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5749.ukughmartoba.htm"
+ },
+ {
+  "title": "უსინათლობა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5750.usinatloba.htm"
+ },
+ {
+  "title": "უცნაური ხელობა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5751.utsnauri-kheloba.htm"
+ },
+ {
+  "title": "ფერისცვალება",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5752.pheristsvaleba.htm"
+ },
+ {
+  "title": "ფერფლი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5753.pherphli.htm"
+ },
+ {
+  "title": "ფრესკები ჩონგურზე",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5754.phreskebi-chongurze.htm"
+ },
+ {
+  "title": "ქედი სივრცეში",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5755.qedi-sivrtseshi.htm"
+ },
+ {
+  "title": "ქვეყნიერებას უცქეროდი ათასნაირად ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5673.qveknierebas-utsqerodi-atasnairad.htm"
+ },
+ {
+  "title": "ღია ბარათი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5756.ghia-barati.htm"
+ },
+ {
+  "title": "ყველაფრის შაირი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5757.kvelaphris-shairi.htm"
+ },
+ {
+  "title": "შენი სოფელი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5758.sheni-sopheli.htm"
+ },
+ {
+  "title": "შეხვედრა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5759.shekhvedra.htm"
+ },
+ {
+  "title": "შეხვედრები დღის ბოლოს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5760.shekhvedrebi-dghis-bolos.htm"
+ },
+ {
+  "title": "შიში მეფინა მხრების ზემოდან ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5679.shishi-mephina-mkhrebis-zemodan.htm"
+ },
+ {
+  "title": "შუქზე",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5761.shuqze.htm"
+ },
+ {
+  "title": "ჩემი თბილისი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5763.chemi-tbilisi.htm"
+ },
+ {
+  "title": "ჩემი პორტრეტი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5764.chemi-portreti.htm"
+ },
+ {
+  "title": "ჩემი სიზმარი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5765.chemi-sizmari.htm"
+ },
+ {
+  "title": "ჩემი სოფელი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5762.chemi-sopheli.htm"
+ },
+ {
+  "title": "ჩემს მარიამს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5766.chems-mariams.htm"
+ },
+ {
+  "title": "ჩემს ორეულს, ბუღალტერ ნიკო სამადაშვილს, პოეტ ნიკო სამადაშვილისგან (თუ პირიქით)",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5767.chems-oreuls-niko-samadashvils.htm"
+ },
+ {
+  "title": "ცაცხვის ხე",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5768.tsatskhvis-khe.htm"
+ },
+ {
+  "title": "ძალო ეკატერინეს",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5769.dzalo-ekaterines.htm"
+ },
+ {
+  "title": "წარწერა",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5770.tsartsera.htm"
+ },
+ {
+  "title": "წოწიალი",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5771.tsotsiali.htm"
+ },
+ {
+  "title": "წუთისოფლიდან უკვდავებამდე",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/9741.wutisoflidan-ukvdavebamde.htm"
+ },
+ {
+  "title": "ჭრელი მტრედები კუბოს ასწევენ",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5772.chreli-mtredebi-kubos-astseven.htm"
+ },
+ {
+  "title": "ხე ეკლესიის ..",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5674.khe-eklesiis.htm"
+ },
+ {
+  "title": "ხეებთან",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5773.kheebtan.htm"
+ },
+ {
+  "title": "ხვალ",
+  "genre": "poem",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/poems/5774.khval.htm"
+ },
+ {
+  "title": "დაბურული ადგილები",
+  "genre": "prose",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/prose/9739.daburuli-adgilebi.htm"
+ },
+ {
+  "title": "დედამიწა ბღაოდა",
+  "genre": "prose",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/prose/9740.dedamiwa-bgaoda.htm"
+ },
+ {
+  "title": "მთვლემარე ცისკარი",
+  "genre": "prose",
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili/prose/9738.mtvlemare-ciskari.htm"
+ }
+]

@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "Noto Serif Georgian";
+  src: url("/fonts/noto-serif-georgian-core.woff2") format("woff2");
+  font-weight: 300 700;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-0040, U+005B-0060, U+007B-007E, U+00A0-00BF, U+00D7, U+00F7, U+10D0-10FF, U+2010-2027, U+2030-203A, U+20BE, U+2116;
+}
+@font-face {
+  font-family: "Noto Serif Georgian";
+  src: url("/fonts/noto-serif-georgian-latin.woff2") format("woff2");
+  font-weight: 300 700;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A, U+00C0-00D6, U+00D8-00F6, U+00F8-00FF;
+}
+/* Optional: Asomtavruli initials + Mtavruli. Downloads only if such a character is on the page. */
+@font-face {
+  font-family: "Noto Serif Georgian";
+  src: url("/fonts/noto-serif-georgian-historic.woff2") format("woff2");
+  font-weight: 300 700;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+10A0-10C5, U+1C90-1CBF;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("/fonts/firago-georgian-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+10D0-10FF, U+2010-2027, U+2030-203A, U+20BE, U+2116;
+}
+@font-face {
+  font-family: "FiraGO";
+  src: url("/fonts/firago-georgian-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+10D0-10FF, U+2010-2027, U+2030-203A, U+20BE, U+2116;
+}
+
+:root {
+  --serif: "Noto Serif Georgian", "Sylfaen", "DejaVu Serif", serif;
+  --sans: "FiraGO", "Noto Sans Georgian", "Helvetica Neue", "Segoe UI", sans-serif;
+}

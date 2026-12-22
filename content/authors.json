@@ -1,0 +1,3049 @@
+[
+ {
+  "slug": "avtandil-gafrindashvili",
+  "name": "ავთანდილ გაფრინდაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/avtandil-gafrindashvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 7
+ },
+ {
+  "slug": "akaki-surmanidze",
+  "name": "აკაკი სურმანიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/akaki-surmanidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 12
+ },
+ {
+  "slug": "akaki-tsereteli",
+  "name": "აკაკი წერეთელი",
+  "roles": [
+   "პოეტი",
+   "მწერალი"
+  ],
+  "birthYear": 1840,
+  "deathYear": 1915,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "აკაკი წერეთელი დაიბადა 9 ივნისს (ძველი სტილით 21 ივნისი) 1840 წელს, სოფელ სხვიტორში, ახლანდელი საჩხერის მუნიციპალიტეტი — გარდაიცვალა 26 იანვარს (ძველი სტილით 8 თებერვალს) 1915 წელს — ქართველი პოეტი, მწერალი, პუბლიცისტი და საზოგადო მოღვაწე, საქართველოს ეროვნულ-განმათავისუფლებელი მოძრაობის ერთ-ერთი ლიდერი.\n\nდაიბადა ზემო იმერეთის შეძლებული თავადის როსტომ წერეთლის ოჯახში. დედა - ეკატერინე აბაშიძე - იმერეთის მეფის სოლომონ I-ის შვილიშვილის შვილი იყო. წერეთელმა ბავშვობის წლები სოფელ სავანეში, გლეხის ოჯახში, ძიძასთან გაატარა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%99%E1%83%90%E1%83%99%E1%83%98_%E1%83%AC%E1%83%94%E1%83%A0%E1%83%94%E1%83%97%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/akaki-tsereteli",
+  "dateSource": "https://www.wikidata.org/wiki/Q379612",
+  "workCount": 102,
+  "catalogCount": 104
+ },
+ {
+  "slug": "aleko-tskitishvili",
+  "name": "ალეკო ცქიტიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/aleko-tskitishvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 14
+ },
+ {
+  "slug": "aleksandre-abasheli",
+  "name": "ალექსანდრე აბაშელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1884,
+  "deathYear": 1954,
+  "status": "public-domain",
+  "period": "modernism",
+  "bio": "ალექსანდრე აბაშელი (ნამდვილი სახელი — ალექსანდრე (ისაკ) ბესარიონის ძე ჩოჩია; დ. 15 (27) აგვისტო, 1884, საჩოჩიო — გ. 27 სექტემბერი ან 29 სექტემბერი, 1954, თბილისი) — ქართველი პოეტი და ფანტასტი-მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%90%E1%83%9C%E1%83%93%E1%83%A0%E1%83%94_%E1%83%90%E1%83%91%E1%83%90%E1%83%A8%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/aleksandre-abasheli",
+  "dateSource": "https://www.wikidata.org/wiki/Q2503538",
+  "workCount": 6,
+  "catalogCount": 6
+ },
+ {
+  "slug": "aleksandre-sajaia",
+  "name": "ალექსანდრე საჯაია",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1916,
+  "deathYear": 1944,
+  "status": "public-domain",
+  "period": "soviet",
+  "bio": "ალექსანდრე ალექსის ძე საჯაია (დ. 1916, ოდიში, ზუგდიდის რაიონი — გ. სექტემბერი, 1944, იქვე) — ქართველი საბჭოთა პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%90%E1%83%9C%E1%83%93%E1%83%A0%E1%83%94_%E1%83%A1%E1%83%90%E1%83%AF%E1%83%90%E1%83%98%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/aleksandre-sajaia",
+  "dateSource": "https://www.wikidata.org/wiki/Q20560676",
+  "workCount": 11,
+  "catalogCount": 11
+ },
+ {
+  "slug": "aleksandre-shurgaia",
+  "name": "ალექსანდრე შურღაია",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/aleksandre-shurgaia",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 62
+ },
+ {
+  "slug": "aleksandre-chavchavadze",
+  "name": "ალექსანდრე ჭავჭავაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1786,
+  "deathYear": 1846,
+  "status": "public-domain",
+  "period": "romanticism",
+  "bio": "ალექსანდრე გარსევანის ძე ჭავჭავაძე (დ. 1786, სანქტ-პეტერბურგი, რუსეთის იმპერია — გ. 6 ნოემბერი, 1846, თბილისი) — ქართველი პოეტი, რუსეთის იმპერიის არმიის გენერალ-ლეიტენანტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%90%E1%83%9C%E1%83%93%E1%83%A0%E1%83%94_%E1%83%AD%E1%83%90%E1%83%95%E1%83%AD%E1%83%90%E1%83%95%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/aleksandre-chavchavadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q969541",
+  "workCount": 32,
+  "catalogCount": 32
+ },
+ {
+  "slug": "aluda-ketelauri",
+  "name": "ალუდა ქეთელაური",
+  "roles": [
+   "მომღერალი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/aluda-ketelauri",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 14
+ },
+ {
+  "slug": "ana-kalandadze",
+  "name": "ანა კალანდაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1924,
+  "deathYear": 2008,
+  "status": "restricted",
+  "period": null,
+  "bio": "ანა კალანდაძე (დ. 15 დეკემბერი, 1924, ხიდისთავი, ოზურგეთის მაზრა — გ. 11 მარტი, 2008, თბილისი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9C%E1%83%90_%E1%83%99%E1%83%90%E1%83%9A%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/ana-kalandadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q3646283",
+  "workCount": 0,
+  "catalogCount": 156
+ },
+ {
+  "slug": "anzor-abesadze",
+  "name": "ანზორ აბესაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1942,
+  "deathYear": 1978,
+  "status": "restricted",
+  "period": null,
+  "bio": "ანზორ აბესაძე (დ. 1942 — გ. 1978) — ქართველი მათემატიკოსი, პედაგოგი, პოეტი და ფიზიკოსი.\n\nდაიბადა სოფელი მუხურაში, ტყიბულის რაიონში. დაამთავრა ქუთაისის პედაგოგიური ინსტიტუტის ფიზიკა-მათემატიკის ფალუკტეტი. გამოქვეყნებული აქვს ლექსები წყალტუბოსა და ტყიბულში გამომავალ გაზეთებში. 1965 წლიდან გარდაცვალებამდე მუშაობდა ტყიბულის მე-2 საშუალო სკოლაში მათემატიკის მასწავლებლად. მოღვაწეობდა ტყიბულის წიგნის მოყვარულთა საზოგადოებაში. მისი ლექსების კრებული „თვალმოკრული საწუთრო“ გამოიცა 1986 წელს.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9C%E1%83%96%E1%83%9D%E1%83%A0_%E1%83%90%E1%83%91%E1%83%94%E1%83%A1%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/anzor-abesadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q134294054",
+  "workCount": 0,
+  "catalogCount": 5
+ },
+ {
+  "slug": "anton-purtseladze",
+  "name": "ანტონ ფურცელაძე",
+  "roles": [
+   "მწერალი",
+   "პოეტი"
+  ],
+  "birthYear": 1839,
+  "deathYear": 1913,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "ანტონ ნიკოლოზის ძე ფურცელაძე (დ. 6 დეკემბერი, 1839, მერეთი, ახლანდელი გორის მუნიციპალიტეტი ― გ. 3 ნოემბერი, 1913, არბო) — ქართველი მწერალი, პოეტი, მთარგმნელი, პუბლიცისტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%9C%E1%83%A2%E1%83%9D%E1%83%9C_%E1%83%A4%E1%83%A3%E1%83%A0%E1%83%AA%E1%83%94%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/anton-purtseladze",
+  "dateSource": "https://www.wikidata.org/wiki/Q4383941",
+  "workCount": 3,
+  "catalogCount": 3
+ },
+ {
+  "slug": "archil-sulakauri",
+  "name": "არჩილ სულაკაური",
+  "roles": [
+   "პოეტი",
+   "პროზაიკოსი"
+  ],
+  "birthYear": 1927,
+  "deathYear": 1997,
+  "status": "restricted",
+  "period": null,
+  "bio": "არჩილ სულაკაური (დ. 15 თებერვალი, 1927, თბილისი — გ. 26 ოქტომბერი, 1997, თბილისი) — ქართველი პოეტი და პროზაიკოსი. დაჯილდოებულია შოთა რუსთაველის სახელობის სახელმწიფო პრემიითა (1971) და „საპატიო ნიშნის“ ორდენით.\n\nარჩილ სულაკაურმა 1951 წელს თბილისის სახელმწიფო უნივერსიტეტის ფილოლოგიის ფაკულტეტი დაამთავრა. 1973 წლიდან სულაკაური იყო გამომცემლობა „ნაკადულის“ დირექტორი, ხოლო 1982 წლიდან — ჟურნალ „მნათობის“ მთავარი რედაქტორი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%A0%E1%83%A9%E1%83%98%E1%83%9A_%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%90%E1%83%99%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/archil-sulakauri",
+  "dateSource": "https://www.wikidata.org/wiki/Q11287638",
+  "workCount": 0,
+  "catalogCount": 18
+ },
+ {
+  "slug": "achi-beridze",
+  "name": "აჩი ბერიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1987,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "აჩი ბერიძე   (დ. 7 დეკემბერი, 1987, ბათუმი) — ქართველი პოეტი.\n\nდაიბადა ქალაქ ბათუმში, 1987 წლის 7 დეკემბერს. 2009 წელს დაამთავრა ბათუმის შოთა რუსთაველის სახელმწიფო უნივერსიტეტის ფიზიკა-ინფორმატიკა–გამოთვლითი ტექნიკის და მათემატიკის ფაკულტეტი. 2007 წელს მუშაობა დაიწყო ქ. ბათუმის საკრებულოში, ქსელების ადმინისტრატორად.\n\nმისი ლექსები შესულია რამდენიმე ლექსების კრებულში: „ა,ბ,გ,დ“, „მეცხრე ტალღა“, „მერანი“. პერიოდულად იბეჭდება ჟურნალ-გაზეთებში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%90%E1%83%A9%E1%83%98_%E1%83%91%E1%83%94%E1%83%A0%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/achi-beridze",
+  "dateSource": "https://www.wikidata.org/wiki/Q97250341",
+  "workCount": 0,
+  "catalogCount": 83
+ },
+ {
+  "slug": "batu-danelia",
+  "name": "ბათუ დანელია",
+  "roles": [
+   "პოეტი",
+   "ფილოლოგი"
+  ],
+  "birthYear": 1950,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ბათუ (ბართლომე) ბარნაბას ძე დანელია (დ. 20 აგვისტო, 1950, სოფ. ზანათი, ახლანდ. აბაშის მუნიციპალიტეტი) — ქართველი პოეტი, მთარგმნელი.\n\nდაამთავრა მოსკოვის მაქსიმ გორკის სახელობის ლიტერატურის ინსტიტუტი (1987). პირველი კრებული „ქალაქი ფრთებქვეშ“ 1982 წელს გამოიცა. დანელია ავტორია ლექსთა კრებულებისა: „წყნარი ქუჩა“ (1986), „ტიხარი“ (1987), „მარტოობის ზამთარი“ (1997), „მთვარის დღესასწაული“ (2003), „შეშლილი ვარსკვლავები“ (2006), „მერვე ბგერა“ (2008). დანელიას პოეზია გამოირჩევა ინტონაციური მრავალფეროვნებით, იცავს პოეტური ფიქრისა და ლექსის ნოვაციური ფორმების ერთიანობას. თარგმნა ა. პუშკინის, მ. ლერმონტოვის, ა. ახმატოვას, ი. ბროდსკის, ბ. პასტერნაცკის, გიიომ აპოლინერის, გოტფრიდ ბენის, ედგარ ალან პოსა და სხვათა ლექსები. მიღებული აქვს ვაჟა-ფშაველას პრემია (2005), პრემია „საბა“ (პოეტური კრებულისათვის „Mirabilis Vita“, 2009), გალაკტიონ ტაბიძის პრემია (2011). დაჯილდოებულია ღირსების ორდენით (2001).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%90%E1%83%97%E1%83%A3_%E1%83%93%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/batu-danelia",
+  "dateSource": "https://www.wikidata.org/wiki/Q134293589",
+  "workCount": 0,
+  "catalogCount": 60
+ },
+ {
+  "slug": "besarion-gabashvili",
+  "name": "ბესარიონ გაბაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1750,
+  "deathYear": 1791,
+  "status": "public-domain",
+  "period": "classical",
+  "bio": "ბესიკი (ნამდვილი გვარი და სახელი — ბესარიონ ზაქარიას ძე გაბაშვილი) (დ. 1750, თბილისი — გ. 4 თებერვალი [ძვ. სტ. 24 იანვარი], 1791, იასი, მოლდოვის სამთავრო) — ქართველი პოეტი და პოლიტიკური მოღვაწე. თეიმურაზ II-ის კარის მოძღვრის ზაქარია გაბაშვილის ვაჟი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%94%E1%83%A1%E1%83%98%E1%83%99%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/besarion-gabashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q3653301",
+  "workCount": 68,
+  "catalogCount": 68
+ },
+ {
+  "slug": "besik-kharanauli",
+  "name": "ბესიკ ხარანაული",
+  "roles": [
+   "მწერალი",
+   "პოეტი"
+  ],
+  "birthYear": 1939,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ბესიკ სილიბისტროს ძე ხარანაული (დ. 11 ნოემბერი, 1939, თიანეთი, საქართველოს სსრ) — ქართველი მწერალი და პოეტი, რომელიც 2010 წლის ოქტომბერში წარდგენილი იქნა ნობელის პრემიაზე ლიტერატურის დარგში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%94%E1%83%A1%E1%83%98%E1%83%99_%E1%83%AE%E1%83%90%E1%83%A0%E1%83%90%E1%83%9C%E1%83%90%E1%83%A3%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/besik-kharanauli",
+  "dateSource": "https://www.wikidata.org/wiki/Q16366073",
+  "workCount": 0,
+  "catalogCount": 52
+ },
+ {
+  "slug": "beka-akhalaia",
+  "name": "ბექა ახალაია",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1986,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ბექა ახალაია (დ. 9 იანვარი, 1986) — ქართველი პოეტი და მწერალი.\n\nდაიბადა 1986 წლის 9 იანვარს, ჩხოროწყუში. დაამთავრა სოხუმის უნივერსიტეტი. 2007 წლიდან აქვეყნებს ლექსებს, ლირიკულ პოემებსა და მოთხრობებს. იგი სხვადასხვა კონკურსის ფინალისტი და გამარჯვებულია.\n\n2016 წელს გამომცემლობა „ინტელექტმა გამოსცა ბექა ახალაიას სადებიუტო პოეტური კრებული — „ამ ვალმოხდილი ფოთლებისთვის“. 2017 წელს მიიღო ლიტერატურული პრემია „საბა“ (ნომინაციაში „წლის საუკეთესო დებიუტი“).  მისი მეორე კრებული, „მტრედების იონა“, პრემია „ლიტერას“ 2019 წლის ლაურეატია ნომინაციაში „საუკეთესო პოეტური კრებული“. 2016 წლიდან არის ინტერნეტგაზეთ mastsavlebeli.ge-ს ბლოგერი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%94%E1%83%A5%E1%83%90_%E1%83%90%E1%83%AE%E1%83%90%E1%83%9A%E1%83%90%E1%83%98%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/beka-akhalaia",
+  "dateSource": "https://www.wikidata.org/wiki/Q55683453",
+  "workCount": 0,
+  "catalogCount": 37
+ },
+ {
+  "slug": "gabriel-jabushanauri",
+  "name": "გაბრიელ ჯაბუშანური",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1914,
+  "deathYear": 1968,
+  "status": "restricted",
+  "period": null,
+  "bio": "გაბრიელ ლუკას ძე ჯაბუშანური (დ. 11 სექტემბერი, 1914, არხოტის ხეობა (ხევსურეთი) — გ. 22 დეკემბერი, 1968, თბილისი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%90%E1%83%91%E1%83%A0%E1%83%98%E1%83%94%E1%83%9A_%E1%83%AF%E1%83%90%E1%83%91%E1%83%A3%E1%83%A8%E1%83%90%E1%83%9C%E1%83%A3%E1%83%A0%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/gabriel-jabushanauri",
+  "dateSource": "https://www.wikidata.org/wiki/Q20562597",
+  "workCount": 0,
+  "catalogCount": 79
+ },
+ {
+  "slug": "galaktion-tabidze",
+  "name": "გალაკტიონ ტაბიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1891,
+  "deathYear": 1959,
+  "status": "restricted",
+  "period": null,
+  "bio": "გალაკტიონ ტაბიძე დაიბადა 1891 წლის 17 ნოემბერს. გარდაიცვალა 1959 წლის 17 მარტს. — გამოჩენილი ქართველი პოეტი და საზოგადო მოღვაწე. საქართველოს სახალხო პოეტი (1933 წელი), საქართველოს მეცნიერებათა აკადემიის აკადემიკოსი (1944 წელი). დაიბადა კულტურული ტრადიციების მქონე სოფლის მასწავლებლის ოჯახში",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%99%E1%83%A2%E1%83%98%E1%83%9D%E1%83%9C_%E1%83%A2%E1%83%90%E1%83%91%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/galaktion-tabidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q144086",
+  "workCount": 0,
+  "catalogCount": 1602
+ },
+ {
+  "slug": "gela-daiauri",
+  "name": "გელა დაიაური",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/gela-daiauri",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 31
+ },
+ {
+  "slug": "gela-katsitadze",
+  "name": "გელა კაციტაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/gela-katsitadze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 5
+ },
+ {
+  "slug": "genri-dolidze",
+  "name": "გენრი დოლიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/genri-dolidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 51
+ },
+ {
+  "slug": "givi-avaliani",
+  "name": "გივი ავალიანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/givi-avaliani",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 11
+ },
+ {
+  "slug": "givi-alkhazishvili",
+  "name": "გივი ალხაზიშვილი",
+  "roles": [
+   "პოეტი",
+   "პროზაიკოსი",
+   "ესეისტი",
+   "მთარგმნელი"
+  ],
+  "birthYear": 1944,
+  "deathYear": 2021,
+  "status": "restricted",
+  "period": null,
+  "bio": "გივი ალხაზიშვილი (დ. 26 მაისი, 1944, თელავი — გ. 4 აგვისტო, 2021) — ქართველი პოეტი, პროზაიკოსი, ესეისტი, მთარგმნელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%95%E1%83%98_%E1%83%90%E1%83%9A%E1%83%AE%E1%83%90%E1%83%96%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/givi-alkhazishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q3652728",
+  "workCount": 0,
+  "catalogCount": 144
+ },
+ {
+  "slug": "givi-gegechkori",
+  "name": "გივი გეგეჭკორი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1933,
+  "deathYear": 2002,
+  "status": "restricted",
+  "period": null,
+  "bio": "გივი ილიას ძე გეგეჭკორი (დ. 24 იანვარი, 1933, თბილისი — გ. 2000) — ქართველი პოეტი.\n\nპირველი ლექსები გამოაქვეყნა 1952 წელს ალმანახ „პირველ სხივში“, ლექსთა პირველი წიგნი „მზიანი დღე“ — 1963 წელს. გეგეჭკორს ეკუთვნის პოეტური კრებულები: „ახალი აბზაცი“ (1968), „ჩემი დღესასწაულები“ (1971), „ჩიტების გამოღვიძება“ (1973), „მეორე მდინარე“ (1974) და სხვა. ფრანგი პოეტების თხზულებათა თარგმანები (კრებული „ფრანგული პოეზია“, 1968; გ. აპოლინერის „ლექსები“, 1972), წერილები ლიტერატურისა და ხელოვნების საკითხებზე.\n\nგეგეჭკორის ლექსები თარგმნილია რუსულ, უკრაინულ, ესტონურ, პოლონურ, ჩეხურ, სერბულ ენებზე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%95%E1%83%98_%E1%83%92%E1%83%94%E1%83%92%E1%83%94%E1%83%AD%E1%83%99%E1%83%9D%E1%83%A0%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/givi-gegechkori",
+  "dateSource": "https://www.wikidata.org/wiki/Q16366896",
+  "workCount": 0,
+  "catalogCount": 7
+ },
+ {
+  "slug": "givi-chichinadze",
+  "name": "გივი ჭიჭინაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1934,
+  "deathYear": 1999,
+  "status": "restricted",
+  "period": null,
+  "bio": "გივი ჭიჭინაძე (დ. 12 აგვისტო, 1934, თბილისი, საქართველოს სსრ, სსრკ — გ. 13 ნოემბერი, 1999, თბილისი) — XX საუკუნეში მოღვაწე ქართველი პოეტი და მსახიობი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%95%E1%83%98_%E1%83%AD%E1%83%98%E1%83%AD%E1%83%98%E1%83%9C%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/givi-chichinadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q16366909",
+  "workCount": 0,
+  "catalogCount": 65
+ },
+ {
+  "slug": "gio-zedvakeli",
+  "name": "გიო (ზედვაკელი) აბესაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/gio-zedvakeli",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 205
+ },
+ {
+  "slug": "giorgi-arabuli",
+  "name": "გიორგი არაბული",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1991,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "გიორგი არაბული (დ. 7 მარტი, 1991) — ქართველი პოეტი, თეატრის და კინოს რეჟისორი. წინანდლის პრემიის ლაურეატი (2016).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98_%E1%83%90%E1%83%A0%E1%83%90%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/giorgi-arabuli",
+  "dateSource": "https://www.wikidata.org/wiki/Q20556671",
+  "workCount": 0,
+  "catalogCount": 16
+ },
+ {
+  "slug": "giorgi-eristavi",
+  "name": "გიორგი ერისთავი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1813,
+  "deathYear": 1864,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "გიორგი დავითის ძე ერისთავი (დ. 1813, ოძისი, ახლანდელი დუშეთის მუნიციპალიტეტი —  გ. 22 სექტემბერი [ძვ. სტ. 9 სექტემბერი], 1864, გორი; დაკრძალულია იკორთის მონასტერში (ზემო იკორთა, ახლანდელი ერედვის მუნიციპალიტეტი) — ქართველი დრამატურგი, პოეტი, ქართული თეატრის აღმაშენებელი.\n\nკოლეგიის მდივნის დავით ერისთავის და მარიამ (მაია) ქობულაშვილის შვილი. სწავლობდა თბილისის კეთილშობილთა სასწავლებელში (1824-1825), შემდეგ მცირე ხნით მოსკოვში, კერძო პანსიონში. 1830 წლიდან მონაწილეობდა მეფის რუსეთის საწინააღმდეგო შეთქმულებაში, რისთვისაც 1832 წლის დეკემბერში დააპატიმრეს. 1834 გადაასახლეს ქ. ვილნოში, სადაც ქვეით დივიზიაში გაამწესეს. ერისთავმა შეისწავლა პოლონური ენა და ლიტერატურა, დაუახლოვდა მოწინავე პოლონურ ოჯახებს.1838 წელს მას ნება დართეს დროებით ჩამოსულიყო საქართველოში, სადაც საბოლოოდ 1842 წელს დაბრუნდა. ერთხანს თბილისში სახელმწიფო სამსახურში იყო, 1854 წლიდან კი სოფ. ხიდისთავში დასახლდა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98_%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1%E1%83%97%E1%83%90%E1%83%95%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/giorgi-eristavi",
+  "dateSource": "https://www.wikidata.org/wiki/Q3651812",
+  "workCount": 2,
+  "catalogCount": 2
+ },
+ {
+  "slug": "giorgi-zanguri",
+  "name": "გიორგი ზანგური",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1982,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "გიორგი გელას ძე ზანგური (დ. 14 ოქტომბერი, 1982 , ქ. თბილისი) — ქართველი პოეტი და მსახიობი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98_%E1%83%96%E1%83%90%E1%83%9C%E1%83%92%E1%83%A3%E1%83%A0%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/giorgi-zanguri",
+  "dateSource": "https://www.wikidata.org/wiki/Q12863213",
+  "workCount": 0,
+  "catalogCount": 44
+ },
+ {
+  "slug": "giorgi-leonidze",
+  "name": "გიორგი ლეონიძე",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1899,
+  "deathYear": 1966,
+  "status": "restricted",
+  "period": null,
+  "bio": "გიორგი ლეონიძე (დ.   8 იანვარი, 1900 [ძვ. სტ. 27 დეკემბერი, 1899], პატარძეული, ახლანდელი საგარეჯოს მუნიციპალიტეტი — გ. 9 აგვისტო, 1966, თბილისი) — ქართველი მწერალი, პოეტი, საზოგადო მოღვაწე. საქართველოს სახალხო პოეტი (1959), საქართველოს მეცნიერებათა აკადემიის აკადემიკოსი.\n\nსაქართველოს სსრ  უმაღლესი საბჭოს III-IV-V მოწვევის   დეპუტატი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98_%E1%83%9A%E1%83%94%E1%83%9D%E1%83%9C%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/giorgi-leonidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q2669078",
+  "workCount": 0,
+  "catalogCount": 300
+ },
+ {
+  "slug": "giorgi-shalamberidze",
+  "name": "გიორგი შალამბერიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/giorgi-shalamberidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 10
+ },
+ {
+  "slug": "giorgi-shatberashvili",
+  "name": "გიორგი შატბერაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1910,
+  "deathYear": 1965,
+  "status": "restricted",
+  "period": null,
+  "bio": "გიორგი ივანეს ძე შატბერაშვილი (დ. 14 აპრილი [ძვ. სტ. 1 აპრილი], 1910, თბილისი — გ. 14 აპრილი, 1965, იქვე) — ქართველი პოეტი და დრამატურგი. იგი ბევრს აგინებდა  ბყე",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98_%E1%83%A8%E1%83%90%E1%83%A2%E1%83%91%E1%83%94%E1%83%A0%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/giorgi-shatberashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q12863244",
+  "workCount": 0,
+  "catalogCount": 117
+ },
+ {
+  "slug": "goderdzi-chokheli",
+  "name": "გოდერძი ჩოხელი",
+  "roles": [
+   "მწერალი",
+   "სცენარისტი",
+   "კინორეჟისორი"
+  ],
+  "birthYear": 1954,
+  "deathYear": 2007,
+  "status": "restricted",
+  "period": null,
+  "bio": "გოდერძი ნიკოლოზის ძე ჩოხელი (დ. 2 ოქტომბერი, 1954 — გ. 16 ნოემბერი, 2007) — ქართველი მწერალი, სცენარისტი და კინორეჟისორი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%9D%E1%83%93%E1%83%94%E1%83%A0%E1%83%AB%E1%83%98_%E1%83%A9%E1%83%9D%E1%83%AE%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/goderdzi-chokheli",
+  "dateSource": "https://www.wikidata.org/wiki/Q2639878",
+  "workCount": 0,
+  "catalogCount": 106
+ },
+ {
+  "slug": "grigol-abashidze",
+  "name": "გრიგოლ აბაშიძე",
+  "roles": [
+   "პოეტი",
+   "პროზაიკოსი",
+   "დრამატურგი",
+   "ესეისტი"
+  ],
+  "birthYear": 1914,
+  "deathYear": 1994,
+  "status": "restricted",
+  "period": null,
+  "bio": "გრიგოლ გრიგოლის ძე აბაშიძე [დ. 19 ივლისი (1 აგვისტო), 1914, ზედა რგანი, ჭიათურის მუნიციპალიტეტი —  გ. 29 ივლისი, 1994, თბილისი] — ქართველი პოეტი და პროზაიკოსი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%A0%E1%83%98%E1%83%92%E1%83%9D%E1%83%9A_%E1%83%90%E1%83%91%E1%83%90%E1%83%A8%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/grigol-abashidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q2443650",
+  "workCount": 0,
+  "catalogCount": 48
+ },
+ {
+  "slug": "grigol-orbeliani",
+  "name": "გრიგოლ ორბელიანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1804,
+  "deathYear": 1883,
+  "status": "public-domain",
+  "period": "romanticism",
+  "bio": "გრიგოლ დიმიტრის (ზურაბის) ძე ორბელიანი (დ.  14 ოქტომბერი [ძვ. სტ. 2 ოქტომბერი], 1804, თბილისი ― გ.  2 აპრილი [ძვ. სტ. 21 მარტი], 1883, იქვე, დაკრძალულია ქაშვეთის ეკლესიაში) — ქართველი რომანტიკოსი პოეტი და სამხედრო მოღვაწე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%A0%E1%83%98%E1%83%92%E1%83%9D%E1%83%9A_%E1%83%9D%E1%83%A0%E1%83%91%E1%83%94%E1%83%9A%E1%83%98%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/grigol-orbeliani",
+  "dateSource": "https://www.wikidata.org/wiki/Q2642396",
+  "workCount": 32,
+  "catalogCount": 32
+ },
+ {
+  "slug": "grigol-robakidze",
+  "name": "გრიგოლ რობაქიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1880,
+  "deathYear": 1962,
+  "status": "restricted",
+  "period": null,
+  "bio": "გრიგოლ რობაქიძე (დ. 28 ოქტომბერი, 1880, სვირი, ქუთაისის გუბერნია ― გ. 19 ნოემბერი, 1962, ჟენევა) — ქართველი მწერალი, პუბლიცისტი, საზოგადო მოღვაწე, თანამედროვე ქართული ფსიქოლოგიური რომანის ერთ-ერთი ფუძემდებელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%A0%E1%83%98%E1%83%92%E1%83%9D%E1%83%9A_%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90%E1%83%A5%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/grigol-robakidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q240954",
+  "workCount": 0,
+  "catalogCount": 94
+ },
+ {
+  "slug": "grigol-tsetskhladze",
+  "name": "გრიგოლ ცეცხლაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1894,
+  "deathYear": 1976,
+  "status": "restricted",
+  "period": null,
+  "bio": "გრიგოლ ცეცხლაძე (დ. 6 აპრილი, 1894, ჩანჩეთი — გ. 23 ნოემბერი, 1976, თბილისი) — ქართველი მწერალი, პოეტი და მთარგმნელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%A0%E1%83%98%E1%83%92%E1%83%9D%E1%83%9A_%E1%83%AA%E1%83%94%E1%83%AA%E1%83%AE%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/grigol-tsetskhladze",
+  "dateSource": "https://www.wikidata.org/wiki/Q63439620",
+  "workCount": 0,
+  "catalogCount": 1
+ },
+ {
+  "slug": "guram-gegechkori",
+  "name": "გურამ გეგეჭკორი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/guram-gegechkori",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 7
+ },
+ {
+  "slug": "guram-dochanashvili",
+  "name": "გურამ დოჩანაშვილი",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1939,
+  "deathYear": 2021,
+  "status": "restricted",
+  "period": null,
+  "bio": "გურამ დოჩანაშვილი (დ. 26 მარტი, 1939, თბილისი, საქართველოს სსრ — გ. 3 აპრილი, 2021, თბილისი, საქართველო) — ქართველი კლასიკოსი მწერალი, თანამედროვე ქართული ლიტერატურის ერთ-ერთი მნიშვნელოვანი წარმომადგენელი.\n\nგურამ დოჩანაშვილის შემოქმედების მთავარი თემებია სიყვარული, სიკეთე, შეუპოვარი ბრძოლა ბოროტების წინააღმდეგ და თავისუფლებისკენ სწრაფვა. მისი შემოქმედება თარგმნილია მრავალ ენაზე და საფუძვლად დაედო ცნობილ კინოფილმებსა და ტელესპექტაკლებს.\n\nგურამ დოჩანაშვილის მამა, პეტრე დოჩანაშვილი, ექიმი იყო. დედა, გულნარა ემხვარი, აკაკი წერეთლის დის შვილთაშვილი. ბავშვობაში გურამ დოჩანაშვილი თბილისის სხვადასხვა უბანში იზრდებოდა, რაც მომავალში მისი ცოცხალი და უშრეტი ფანტაზიის წყარო გახდა. სკოლაში სწავლასთან ერთად, სამუსიკო სასწავლებელში ვიოლინოზე დაკვრას ეუფლებოდა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%A3%E1%83%A0%E1%83%90%E1%83%9B_%E1%83%93%E1%83%9D%E1%83%A9%E1%83%90%E1%83%9C%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/guram-dochanashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q1253264",
+  "workCount": 0,
+  "catalogCount": 27
+ },
+ {
+  "slug": "guram-rcheulishvili",
+  "name": "გურამ რჩეულიშვილი",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1934,
+  "deathYear": 1960,
+  "status": "restricted",
+  "period": null,
+  "bio": "გურამ მიხეილის ძე რჩეულიშვილი (დ. 4 ივლისი, 1934, თბილისი — გ. 23 აგვისტო,  1960, გაგრა) — ქართველი მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%92%E1%83%A3%E1%83%A0%E1%83%90%E1%83%9B_%E1%83%A0%E1%83%A9%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/guram-rcheulishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q2074373",
+  "workCount": 0,
+  "catalogCount": 167
+ },
+ {
+  "slug": "guram-jaxutashvili",
+  "name": "გურამ ჯახუტაშვილი",
+  "roles": [
+   "პოეტი",
+   "მთარგმნელი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/guram-jaxutashvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 24
+ },
+ {
+  "slug": "davit-guramishvili",
+  "name": "დავით გურამიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1705,
+  "deathYear": 1792,
+  "status": "public-domain",
+  "period": "classical",
+  "bio": "დავით გურამიშვილი (დ. 1705, საგურამო — გ. 1 აგვისტო [ძვ. სტ. 21 ივლისი], 1792, მირგოროდი, უკრაინა) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%90%E1%83%95%E1%83%98%E1%83%97_%E1%83%92%E1%83%A3%E1%83%A0%E1%83%90%E1%83%9B%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/davit-guramishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q2469968",
+  "workCount": 4,
+  "catalogCount": 4
+ },
+ {
+  "slug": "davit-kldiashvili",
+  "name": "დავით კლდიაშვილი",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1862,
+  "deathYear": 1931,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "დავით სამსონის ძე კლდიაშვილი (დ.  10 სექტემბერი [ ძვ. სტ. 29 აგვისტო], 1862, ზედა სიმონეთი, ახლანდ. თერჯოლის მუნიციპალიტეტი ― გ. 24 აპრილი, 1931, იქვე, დაკრძალულია თბილისში, მთაწმინდის პანთეონში) — ქართველი მწერალი, საქართველოს სსრ-ის სახალხო მწერალი (1930).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%90%E1%83%95%E1%83%98%E1%83%97_%E1%83%99%E1%83%9A%E1%83%93%E1%83%98%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/davit-kldiashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q2478939",
+  "workCount": 12,
+  "catalogCount": 12
+ },
+ {
+  "slug": "dato-turashvili",
+  "name": "დათო ტურაშვილი",
+  "roles": [
+   "მწერალი",
+   "დრამატურგი"
+  ],
+  "birthYear": 1966,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "დავით (დათო) ტურაშვილი (დ. 10 მაისი, 1966, თბილისი) — ქართველი მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%90%E1%83%97%E1%83%9D_%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/dato-turashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q35717",
+  "workCount": 0,
+  "catalogCount": 16
+ },
+ {
+  "slug": "diana-anpimiadi",
+  "name": "დიანა ანფიმიადი",
+  "roles": [
+   "ენათმეცნიერი",
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/diana-anpimiadi",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 33
+ },
+ {
+  "slug": "dodo-abashidze",
+  "name": "დოდო აბაშიძე",
+  "roles": [],
+  "birthYear": 1924,
+  "deathYear": 1990,
+  "status": "restricted",
+  "period": null,
+  "bio": "დაამთავრა რუსთაველის სახელობის თეატრალური ინსტიტუტი 1949 წელს და ჩაირიცხა რუსთაველის თეატრის დასში. განასახიერა გოდუნის (ლავრენიოვის „რღვევა\"), გიორგის (ჭავჭავაძის „ოთარაანთ ქვრივი\"), როლერის (შილერის „ყაჩაღები\") და სხვა როლები.\n\n1956 წლიდან მუშაობდა კინოსტუდია „ქართულ ფილმში\". შექმნა ბიჭიკოს („ჭრიჭინა\", 1954), აბდუშაჰილის („ბაში-აჩუკი\", 1956), დღვირის („თეთრი ქარავანი\", 1963), ალუდას („ხევსურული ბალადა\", 1965), ომარის („მაცი ხვიტია\", 1966), სოსანის („დიდი მწვანე ველი\", 1967), ალექსანდრეს („სინათლე ჩვენს ფანჯრებში\", 1969; პრემია მამაკაცის როლის საუკეთესო შესრულებისათვის, მინსკის საკავშირო კინოფესტივალი, 1970), მამამზე ერისთავის („დიდოსტატის მარჯვენა\", 1970) და სხვა სახეები.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%9D%E1%83%93%E1%83%9D_%E1%83%90%E1%83%91%E1%83%90%E1%83%A8%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/dodo-abashidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q2622599",
+  "workCount": 0,
+  "catalogCount": 2
+ },
+ {
+  "slug": "dutu-megreli",
+  "name": "დუტუ მეგრელი",
+  "roles": [
+   "მწერალი",
+   "პოეტი"
+  ],
+  "birthYear": 1867,
+  "deathYear": 1938,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "დუტუ მეგრელი (ნამდვილი სახელი — დიმიტრი თომას ძე ხოშტარია; დ. 26 ოქტომბერი, 1867, სუჯუნა, სენაკის მაზრა — გ. 13 მარტი, 1938, თბილისი, საქართველოს სსრ) — ქართველი მწერალი, პოეტი და საზოგადო მოღვაწე, ქართველთა შორის წერა-კითხვის გამავრცელებელი საზოგადოების წევრი, ანასტასია ერისთავი-ხოშტარიას მეუღლე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%93%E1%83%A3%E1%83%A2%E1%83%A3_%E1%83%9B%E1%83%94%E1%83%92%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/dutu-megreli",
+  "dateSource": "https://www.wikidata.org/wiki/Q12863957",
+  "workCount": 9,
+  "catalogCount": 9
+ },
+ {
+  "slug": "egnate-ninoshvili",
+  "name": "ეგნატე ნინოშვილი",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1859,
+  "deathYear": 1894,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "ეგნატე ნინოშვილი (ნამდვილი გვარი ინგოროყვა; დ. 17 თებერვალი, 1859, ყელა ― გ. 12 მაისი, 1894, ჩანჩეთი) — XIX საუკუნის ქართველი მწერალი, მესამე დასის ერთ-ერთი დამფუძნებელი. წერდა გურული გლეხების ყოფა-ცხოვრებაზე. მის ნაწარმოებს ეფუძნება პირველი ქართული ოპერა და პირველი ქართული მხატვრული ფილმი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%94%E1%83%92%E1%83%9C%E1%83%90%E1%83%A2%E1%83%94_%E1%83%9C%E1%83%98%E1%83%9C%E1%83%9D%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/egnate-ninoshvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q3653149",
+  "workCount": 12,
+  "catalogCount": 12
+ },
+ {
+  "slug": "emzar-kvitaishvili",
+  "name": "ემზარ კვიტაიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1935,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ემზარ კვიტაიშვილი (დ. 27 ნოემბერი, 1935, თბილისი) — ქართველი მეცნიერი, პოეტი, ფილოლოგი.\n\n1959 წელს დაამთავრა თბილისის სახელმწიფო უნივერსიტეტის ფილოლოგიის ფაკულტეტი.\n\n1957 წელს დაიბეჭდა მისი პირველი ლექსები „ცისკარსა“ და „პირველ სხივში“. 1963 წელს გამოქვეყნდა მისი პირველი კრებული — „გზაში ნათქვამი სიმღერა“. 1956-1960 წლებში მუშაობდა საქართველოს კომუნისტური პარტიის ცენტრალური კომიტეტის გამომცემლობის კადრების უფროს ინსპექტორად, 1960-1961 წლებში ამავე გამომცემლობის რედაქტორად, 1963 წლიდან ჟურნალ „ცისკარის“ ლიტერატურულ მუშაკი იყო, ხოლო შემდეგ შოთა რუსთაველის ლიტერატურის ინსტიტუტის ახალი ქართული ლიტერატურის განყოფილების მეცნიერ-მუშაკი.1975 წელს გამოიცა კრებული „სიზმარი ვნახე“, ხოლო 1999 წელს კრებული „ნაშუადღევი“.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%94%E1%83%9B%E1%83%96%E1%83%90%E1%83%A0_%E1%83%99%E1%83%95%E1%83%98%E1%83%A2%E1%83%90%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/emzar-kvitaishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q131358163",
+  "workCount": 0,
+  "catalogCount": 38
+ },
+ {
+  "slug": "valerian-gaprindashvili",
+  "name": "ვალერიან გაფრინდაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1888,
+  "deathYear": 1941,
+  "status": "public-domain",
+  "period": "modernism",
+  "bio": "ვალერიან ივანეს ძე გაფრინდაშვილი (დ. 2 იანვარი, 1889 [ძვ. სტ. 21 დეკემბერი, 1888], ქუთაისი — გ. 31 იანვარი, 1941, თბილისი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%90%E1%83%9A%E1%83%94%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C_%E1%83%92%E1%83%90%E1%83%A4%E1%83%A0%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/valerian-gaprindashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q2029416",
+  "workCount": 52,
+  "catalogCount": 52
+ },
+ {
+  "slug": "vazha-otarashvili",
+  "name": "ვაჟა ოთარაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1955,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ვაჟა ოთარაშვილი (დ. 7 ნოემბერი, 1955, კასპი) — ქართველი ინჟინერი, პოეტი, მეცნიერი და პოლიტიკოსი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%90%E1%83%9F%E1%83%90_%E1%83%9D%E1%83%97%E1%83%90%E1%83%A0%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/vazha-otarashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q20560327",
+  "workCount": 0,
+  "catalogCount": 19
+ },
+ {
+  "slug": "vazha-pshavela",
+  "name": "ვაჟა-ფშაველა",
+  "roles": [
+   "პოეტი",
+   "მწერალი"
+  ],
+  "birthYear": 1861,
+  "deathYear": 1915,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "ვაჟა-ფშაველა (ნამდვილი სახელი და გვარი ლუკა პავლეს ძე რაზიკაშვილი) დაიბადა 14 ივლისს 1861 წელს, ჩარგალში, ახლანდელი დუშეთის მუნიციპალიტეტი. გარდაიცვალა — 27 ივლისს 1915 წელს, თბილისში — ქართული ლიტერატურის კლასიკოსი, პოეტი, მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%90%E1%83%9F%E1%83%90-%E1%83%A4%E1%83%A8%E1%83%90%E1%83%95%E1%83%94%E1%83%9A%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/vazha-pshavela",
+  "dateSource": "https://www.wikidata.org/wiki/Q317040",
+  "workCount": 208,
+  "catalogCount": 212
+ },
+ {
+  "slug": "vasil-beselia",
+  "name": "ვასილ ბესელია",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/vasil-beselia",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 49
+ },
+ {
+  "slug": "vakhushti-kotetishvili",
+  "name": "ვახუშტი კოტეტიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1935,
+  "deathYear": 2008,
+  "status": "restricted",
+  "period": null,
+  "bio": "ვახუშტი კოტეტიშვილი (დ. 4 აგვისტო, 1935, თბილისი — გ. 7 აგვისტო, 2008, თბილისი) — ქართველი ლიტერატურათმცოდნე, კრიტიკოსი, ფოლკლორისტი, ირანისტი, მთარგმნელი, ფილოლოგიის მეცნიერებათა დოქტორი, პროფესორი.\n\nდაამთავრა თბილისის სახელმწიფო უნივერსიტეტის აღმოსავლეთმცოდნეობის ფაკულტეტი 1959 წელს. 1965-1977 წლებში იყო თსუ-ს აღმოსავლეთმცოდნეობის ფაკულტეტის დოცენტი, ფოლკლორის კომპლექსური კვლევის მეცნიერ-ხელმძღვანელი 1994 წლიდან. პირველი ლექსი 1954 წელს გამოაქვეყნა, პირველი თარგმანები — 1958 წელს.\n\nსაკანდიდატო დისერტაციის თემა — „აფეზის ლირიკის გაგებისათვის“, დაიცვა 1964 წელს, სადოქტორო — „სპარსული კლასიკური რითმის სტრუქტურა“, დაიცვა 1975 წელს.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A8%E1%83%A2%E1%83%98_%E1%83%99%E1%83%9D%E1%83%A2%E1%83%94%E1%83%A2%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/vakhushti-kotetishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q16369109",
+  "workCount": 0,
+  "catalogCount": 53
+ },
+ {
+  "slug": "zaal-ebanoidze",
+  "name": "ზაალ ებანოიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1939,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ზაალ აგაბოს ძე ებანოიძე (დ. 7 იანვარი, 1939, დიმი, ახლანდ. ბაღდათის მუნიციპალიტეტი) — ქართველი პოეტი.\n\n1971 წელს დაამთავრა საქართველოს სასოფლო-სამეურნეო ინსტიტუტი. 1957 წელს პირველი ლექსები გამოაქვეყნა. 1973 წელს პირველი გამოცემა „ლექსები“ დაისტამბა. ავტორია პოეტური კრებულების: „მთვარის კელაპტარი“ (1977), „წვიმის შვილი“ (1979), „იწყება აღმართი“ (1981), „ხატი მამული“ (1985), „ციდან დასარეკი ზარები“ (1986), „მარადიული რთველი“ (1989), „პოემები“ (1990), „რჩეული“ (2008), „70 ლექსი“ (2009). მას ეკუთვნის წერილების კრებული — „ფიქრები პოეზიაზე“ (1998). ავტორია აგრეთვე საბავშვო ლექსებისა. მისი პოეზია გამოირჩევა ვერსიფიკაციული მრავალფეროვნებით, თუმცა ძირითადად ქართული კლასიკური პოეზიის ტრადიციებს ემყარება.\n\nმიღებული აქვს ლადო ასათიანის (2006) და გალაკტიონ ტაბიძის (2010) პრემიები. დაჯილდოებულია ღირსების ორდენით (2000).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%96%E1%83%90%E1%83%90%E1%83%9A_%E1%83%94%E1%83%91%E1%83%90%E1%83%9C%E1%83%9D%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/zaal-ebanoidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q110815670",
+  "workCount": 0,
+  "catalogCount": 41
+ },
+ {
+  "slug": "zaza-tvaradze",
+  "name": "ზაზა თვარაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1957,
+  "deathYear": 2007,
+  "status": "restricted",
+  "period": null,
+  "bio": "ზაზა რევაზის ძე თვარაძე (დ. 18 მაისი, 1957, თბილისი — გ. 6 ნოემბერი, 2007, თბილისი) — ქართველი მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%96%E1%83%90%E1%83%96%E1%83%90_%E1%83%97%E1%83%95%E1%83%90%E1%83%A0%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/zaza-tvaradze",
+  "dateSource": "https://www.wikidata.org/wiki/Q12864547",
+  "workCount": 0,
+  "catalogCount": 26
+ },
+ {
+  "slug": "zaur-bolkvadze",
+  "name": "ზაურ ბოლქვაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1933,
+  "deathYear": 1997,
+  "status": "restricted",
+  "period": null,
+  "bio": "ზაურ ემელიანეს ძე ბოლქვაძე (დ. 2 აპრილი, 1933, გუთური, ჩოხატაურის რაიონი — გ. 23 ივნისი, 1997) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%96%E1%83%90%E1%83%A3%E1%83%A0_%E1%83%91%E1%83%9D%E1%83%9A%E1%83%A5%E1%83%95%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/zaur-bolkvadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q16369272",
+  "workCount": 0,
+  "catalogCount": 107
+ },
+ {
+  "slug": "zura-melikidze",
+  "name": "ზურა მელიქიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/zura-melikidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 5
+ },
+ {
+  "slug": "zurab-gorgiladze",
+  "name": "ზურაბ გორგილაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1937,
+  "deathYear": 2006,
+  "status": "restricted",
+  "period": null,
+  "bio": "ზურაბ ჰასანის ძე გორგილაძე (დ. 5 მაისი, 1937, სოფ. ხალა, ახლანდ. ქობულეთის მუნიციპალიტეტი — გ. 8 აპრილი, 2006, ბათუმი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%96%E1%83%A3%E1%83%A0%E1%83%90%E1%83%91_%E1%83%92%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/zurab-gorgiladze",
+  "dateSource": "https://www.wikidata.org/wiki/Q12864805",
+  "workCount": 0,
+  "catalogCount": 66
+ },
+ {
+  "slug": "tamaz-badzagua",
+  "name": "თამაზ ბაძაღუა",
+  "roles": [
+   "პოეტი",
+   "დრამატურგი"
+  ],
+  "birthYear": 1959,
+  "deathYear": 1987,
+  "status": "restricted",
+  "period": null,
+  "bio": "თამაზ ბაძაღუა (დ. 1959, ნახუნავო, ახლანდელი მარტვილის მუნიციპალიტეტი — გ. 5 ნოემბერი, 1987, სამტრედიის მიდამოები) — ქართველი დრამატურგი, პოეტი.\n\nდაიბადა უძველეს სოფელ ნახუნავოში, გეგეჭკორის რაიონი, პედაგოგების პოლიკარპე და თალიკო ბაძაღუების ოჯახში. ჰყავდა ორი და - დოდო და ლეილა.\n\n1975 წელს დაამთავრა ნახუნავოს სკოლა და ამავე წელს ჩააბარა მისაღები გამოცდები თბილისის ივანე ჯავახიშვილის სახელობის სახელმწიფო უნივერსიტეტის ფილოლოგიურ ფაკულტეტზე. პირველი სამეცნიერო ნაშრომი I კურსის სტუდენტმა წარმოადგინა სტუდენტთა 38 სამეცნიერო კონფერენციაზე „პერსონოლოგიური ანალოგია“. II კურსის სტუდენტმა 1977 წელს ისევ სტუდენტთა 39-ე სამეცნიერო კონფერენციაზე წაიკითხა ნაშრომი: „მისტიკური სილამაზის გამოსახვა იოანე მტბევარის საგალობლებში“, ხელმძღვანელი იყო გ. ფარულავა. 1980 წელს თამაზმა დაამთავრა უნივერსიტეტი, დაწერა სადიპლომო ნაშრომი ოთარ ჭილაძის რომანზე „გზაზე ერთი კაცი მიდიოდა“, ამავე წელს დაიწყო მუშაობა მხატვრული თარგმანის მთავარ სარედაქციო კოლეგიაში. 23 წლისამ 1982 წელს გამოსცა პირველი წიგნი „მესამე ზარი“ ოჯახიც დროულად, ახალგაზრდამ შექმნა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%96_%E1%83%91%E1%83%90%E1%83%AB%E1%83%90%E1%83%A6%E1%83%A3%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/tamaz-badzagua",
+  "dateSource": "https://www.wikidata.org/wiki/Q14916614",
+  "workCount": 0,
+  "catalogCount": 56
+ },
+ {
+  "slug": "tamaz-chkhenkeli",
+  "name": "თამაზ ჩხენკელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1927,
+  "deathYear": 2010,
+  "status": "restricted",
+  "period": null,
+  "bio": "თამაზ ვასილის ძე ჩხენკელი (დ. 26 ნოემბერი, 1927 — გ. 9 ნოემბერი, 2010) — ქართველი პოეტი, ლიტერატურათმცოდნე, ინდური და ჩინური პოეზიის მთარგმნელი. ფილოლოგიის მეცნიერებათა კანდიდატი (1972). საქართველოს მწერალთა კავშირის მთარგმნელთა სექციის თავმჯდომარე 1973–1986 წლებში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%96_%E1%83%A9%E1%83%AE%E1%83%94%E1%83%9C%E1%83%99%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/tamaz-chkhenkeli",
+  "dateSource": "https://www.wikidata.org/wiki/Q16369838",
+  "workCount": 0,
+  "catalogCount": 9
+ },
+ {
+  "slug": "tamaz-chiladze",
+  "name": "თამაზ ჭილაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1931,
+  "deathYear": 2018,
+  "status": "restricted",
+  "period": null,
+  "bio": "თამაზ ჭილაძე (დ. 5 მარტი, 1931, სიღნაღი, საქართველოს სსრ — გ. 28 სექტემბერი, 2018, თბილისი, საქართველო) — ქართველი მწერალი, პოეტი და დრამატურგი. საქართველოს მწერალთა კავშირის წევრი (1957-2018), საქართველოს სახელმწიფო პრემიისა და შოთა რუსთაველის პრემიის ლაურეატი. ცნობილი ქართველი მწერლის ოთარ ჭილაძის ძმა.  თბილისის საპატიო მოქალაქე (2013).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%96_%E1%83%AD%E1%83%98%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/tamaz-chiladze",
+  "dateSource": "https://www.wikidata.org/wiki/Q3646760",
+  "workCount": 0,
+  "catalogCount": 59
+ },
+ {
+  "slug": "tamar-rukhadze",
+  "name": "თამარ რუხაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/tamar-rukhadze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 24
+ },
+ {
+  "slug": "tea-topuria",
+  "name": "თეა თოფურია",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1977,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "თეა თოფურია (დ. 26 ოქტომბერი, 1977) — ქართველი მწერალი, პოეტი და ჟურნალისტი. დაიბადა ქალაქ სოხუმში. 1998 წელს დაამთავრა ივანე ჯავახიშვილის სახელმწიფო უნივერსიტეტის ჟურნალისტიკის ფაკულტეტი. მუშაობს ჟურნალისტად და რედაქტორად ადამიანის უფლებებისა და გარემოს დაცვის მიმართულებით 1998 წლიდან. გამოცემული აქვს ლექსებისა და მოთხრობების კრებულები: „პიტნის კალო“, ზღაპრების წიგნი — „პარადიის არდადეგები“ და „გასაღვიძებელი ზღაპრები“, პოეზიის კრებული „ეკოციდი“.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%97%E1%83%94%E1%83%90_%E1%83%97%E1%83%9D%E1%83%A4%E1%83%A3%E1%83%A0%E1%83%98%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/tea-topuria",
+  "dateSource": "https://www.wikidata.org/wiki/Q133265241",
+  "workCount": 0,
+  "catalogCount": 37
+ },
+ {
+  "slug": "temur-eliava",
+  "name": "თემურ ელიავა",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/temur-eliava",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 41
+ },
+ {
+  "slug": "tornike-narozauli",
+  "name": "თორნიკე ნაროზაული",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/tornike-narozauli",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 53
+ },
+ {
+  "slug": "ietim-gurji",
+  "name": "იეთიმ გურჯი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1875,
+  "deathYear": 1940,
+  "status": "public-domain",
+  "period": null,
+  "bio": "იეთიმ გურჯი (ნამდვილი სახელი და გვარი იეთიმ იბრაიმის ძე დაბღიშვილი; დ. 1875, თბილისი — გ. 15 ივლისი, 1940, იქვე) — ქართველი სახალხო მელექსე და ლოტბარი, ძველი თბილისის აშუღური პოეზიის ერთ-ერთი საუკეთესო წარმომადგენელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%94%E1%83%97%E1%83%98%E1%83%9B_%E1%83%92%E1%83%A3%E1%83%A0%E1%83%AF%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/ietim-gurji",
+  "dateSource": "https://www.wikidata.org/wiki/Q2905928",
+  "workCount": 8,
+  "catalogCount": 8
+ },
+ {
+  "slug": "iza-orjonikidze",
+  "name": "იზა ორჯონიკიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1938,
+  "deathYear": 2010,
+  "status": "restricted",
+  "period": null,
+  "bio": "იზა ორჯონიკიძე (დ. 21 ნოემბერი, 1938, თბილისი — გ. 9 თებერვალი, 2010, იქვე) — ქართველი პოეტი, მთარგმნელი და საზოგადო მოღვაწე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%96%E1%83%90_%E1%83%9D%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%9C%E1%83%98%E1%83%99%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/iza-orjonikidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q6101401",
+  "workCount": 0,
+  "catalogCount": 42
+ },
+ {
+  "slug": "ilia-chavchavadze",
+  "name": "ილია ჭავჭავაძე",
+  "roles": [
+   "მწერალი",
+   "პოეტი"
+  ],
+  "birthYear": 1837,
+  "deathYear": 1907,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "ილია ჭავჭავაძე დაიბადა 1837 წლის 8 ნოემბერს სოფელ ყვარელში — გარდაიცვალა 1907 წლის 12 სექტემბერს, წიწამურში — ქართველი მწერალი, პოეტი, პუბლიცისტი, პოლიტიკური და საზოგადო მოღვაწე, საქართველოს ეროვნულ-განმათავისუფლებელი მოძრაობის ლიდერი. ქართული მართლმადიდებელი სამოციქულო ეკლესიის მიერ ილია ჭავჭავაძე შერაცხულია წმინდანად, სახელით წმინდა ილია მართალი.\n\nდაიბადა გადამდგარი ოფიცრის, თავად გრიგოლ ჭავჭავაძის ოჯახში. 10 წლისას გარდაეცვალა დედა — მარიამ ბებურიშვილი, 15 წლისას — მამა. დაობლებული ილიასა და მისი და-ძმების მოვლა-პატრონობა მამიდამ — მაკრინე ჭავჭავაძე-ერისთავისამ იტვირთა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%9A%E1%83%98%E1%83%90_%E1%83%AD%E1%83%90%E1%83%95%E1%83%AD%E1%83%90%E1%83%95%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q333411",
+  "workCount": 109,
+  "catalogCount": 128
+ },
+ {
+  "slug": "ioseb-grishashvili",
+  "name": "იოსებ გრიშაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1889,
+  "deathYear": 1965,
+  "status": "restricted",
+  "period": null,
+  "bio": "იოსებ გრიგოლის ძე გრიშაშვილი (ფსევდონიმი; ნამდვილი გვარი მამულაშვილი; დ.24 აპრილი [ ძვ. სტ. 12 აპრილი], 1889, თბილისი ― გ. 3 აგვისტო, 1965, იქვე) — ქართველი პოეტი და საზოგადო მოღვაწე. საქართველოს სახალხო პოეტი (1959), საქართველოს მეცნიერებათა აკადემიის აკადემიკოსი (1947), სომხეთის ხელოვნების დამსახურებული მოღვაწე (1945).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91_%E1%83%92%E1%83%A0%E1%83%98%E1%83%A8%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/ioseb-grishashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q3651067",
+  "workCount": 0,
+  "catalogCount": 42
+ },
+ {
+  "slug": "ioseb-noneshvili",
+  "name": "იოსებ ნონეშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1920,
+  "deathYear": 1980,
+  "status": "restricted",
+  "period": null,
+  "bio": "იოსებ ელიოზის ძე ნონეშვილი (დ. 19 აპრილი, 1920, კარდენახი, ახლანდელი გურჯაანის მუნიციპალიტეტი — გ. 18 ოქტომბერი, 1980, თბილისი) — ქართველი პოეტი, შოთა რუსთაველის პრემიის ლაურეატი, საქართველოს მწერალთა კავშირის მდივანი (1966-1980).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91_%E1%83%9C%E1%83%9D%E1%83%9C%E1%83%94%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/ioseb-noneshvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q12865386",
+  "workCount": 0,
+  "catalogCount": 25
+ },
+ {
+  "slug": "irakli-abashidze",
+  "name": "ირაკლი აბაშიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1909,
+  "deathYear": 1992,
+  "status": "restricted",
+  "period": null,
+  "bio": "ირაკლი ბესარიონის ძე აბაშიძე (დ. 10 სექტემბერი ან 23 ნოემბერი , 1909, ხონი — გ. 14 იანვარი, 1992, თბილისი) — ქართველი პოეტი და საზოგადო მოღვაწე, საქართველოს სსრ მწერალთა კავშირის თავმჯდომარე 1957-1959 წლებში. საქართველოს სსრ მეცნიერებათა აკადემიის აკადემიკოსი (1960), სოციალისტური შრომის გმირი (1979), რუსთაველის პრემიის ლაურეატი (1965), ლენინის ორდენის კავალერი (1958, 1966, 1969, 1979).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%A0%E1%83%90%E1%83%99%E1%83%9A%E1%83%98_%E1%83%90%E1%83%91%E1%83%90%E1%83%A8%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/irakli-abashidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q560280",
+  "workCount": 0,
+  "catalogCount": 30
+ },
+ {
+  "slug": "irakli-deisadze",
+  "name": "ირაკლი დეისაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/irakli-deisadze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 161
+ },
+ {
+  "slug": "irakli-charkviani",
+  "name": "ირაკლი ჩარკვიანი",
+  "roles": [
+   "მუსიკოსი",
+   "პოეტი"
+  ],
+  "birthYear": 1961,
+  "deathYear": 2006,
+  "status": "restricted",
+  "period": null,
+  "bio": "ირაკლი ჩარკვიანი დაიბადა 1961 წლის 19 ნოემბერს. გარდაიცვალა 2006 წლის 24 თებერვალს. — ქართველი მუსიკოსი, პოეტი და წიგნის ავტორი, მოღვაწეობის უკანასკნელ წლებში ცნობილი იყო ფსევდონიმით „მეფე“.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%A0%E1%83%90%E1%83%99%E1%83%9A%E1%83%98_%E1%83%A9%E1%83%90%E1%83%A0%E1%83%99%E1%83%95%E1%83%98%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/irakli-charkviani",
+  "dateSource": "https://www.wikidata.org/wiki/Q3652021",
+  "workCount": 0,
+  "catalogCount": 44
+ },
+ {
+  "slug": "karlo-kacharava",
+  "name": "კარლო კაჭარავა",
+  "roles": [
+   "პოეტი",
+   "მხატვარი"
+  ],
+  "birthYear": 1964,
+  "deathYear": 1994,
+  "status": "restricted",
+  "period": null,
+  "bio": "კარლო კაჭარავა (დ. 7 თებერვალი, 1964 — გ. 9 აპრილი, 1994) — ქართველი მხატვარი, პოეტი, ესეისტი და არტ-კრიტიკოსი. მხატვართა დაჯგუფება „არქივარიუსებისა“ და „მეათე სართულის“ ლიდერი და იდეოლოგი. გიორგი ჩუბინაშვილის სახელობის სახელმწიფო პრემიის ლაურეატი ხელოვნებათმცოდნეობის ისტორიაში შეტანილი წვლილისათვის.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%90%E1%83%A0%E1%83%9A%E1%83%9D_%E1%83%99%E1%83%90%E1%83%AD%E1%83%90%E1%83%A0%E1%83%90%E1%83%95%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/karlo-kacharava",
+  "dateSource": "https://www.wikidata.org/wiki/Q20558965",
+  "workCount": 0,
+  "catalogCount": 38
+ },
+ {
+  "slug": "kato-javakhishvili",
+  "name": "კატო ჯავახიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1979,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "კატო (ეკატერინე) ჯავახიშვილი (დ. 3 მაისი, 1979) — ქართველი პოეტი, პროზაიკოსი, დრამატურგი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%90%E1%83%A2%E1%83%9D_%E1%83%AF%E1%83%90%E1%83%95%E1%83%90%E1%83%AE%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/kato-javakhishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q123882623",
+  "workCount": 0,
+  "catalogCount": 81
+ },
+ {
+  "slug": "kolau-nadiradze",
+  "name": "კოლაუ ნადირაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1895,
+  "deathYear": 1990,
+  "status": "restricted",
+  "period": null,
+  "bio": "ნიკოლოზ (კოლაუ) გალაქტიონის ძე ნადირაძე (დ. 8 მარტი, 1895, ქუთაისი — გ. 28 ოქტომბერი, 1990, იქვე) — ქართველი პოეტი, „ცისფერყანწელთა ორდენის“ წევრი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%9D%E1%83%9A%E1%83%90%E1%83%A3_%E1%83%9C%E1%83%90%E1%83%93%E1%83%98%E1%83%A0%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/kolau-nadiradze",
+  "dateSource": "https://www.wikidata.org/wiki/Q2028032",
+  "workCount": 0,
+  "catalogCount": 19
+ },
+ {
+  "slug": "konstantine-gamsakhurdia",
+  "name": "კონსტანტინე გამსახურდია",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1891,
+  "deathYear": 1975,
+  "status": "restricted",
+  "period": null,
+  "bio": "კონსტანტინე გამსახურდია (დ.  15 მაისი [ძვ. სტ. 3 მაისი], 1891, სოფ. ძველი აბაშა ― გ. 17 ივლისი, 1975, თბილისი) — ქართველი მწერალი, ფილოსოფიის დოქტორი, საქართველოს მეცნიერებათა აკადემიის აკადემიკოსი (1944), შოთა რუსთაველის სახელობის სახელმწიფო პრემიის ლაურეატი (1965).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A1%E1%83%A2%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%9C%E1%83%94_%E1%83%92%E1%83%90%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%93%E1%83%98%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/konstantine-gamsakhurdia",
+  "dateSource": "https://www.wikidata.org/wiki/Q737874",
+  "workCount": 0,
+  "catalogCount": 79
+ },
+ {
+  "slug": "kote-makashvili",
+  "name": "კოტე მაყაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1875,
+  "deathYear": 1927,
+  "status": "public-domain",
+  "period": null,
+  "bio": "კონსტანტინე (კოტე) ზაქარიას ძე მაყაშვილი (დ. 26 ნოემბერი, 1876, იყალთო, ახლანდელი თელავის მუნიციპალიტეტი — გ. 29 აგვისტო, 1927, წაღვერი) — ქართველი პოეტი, მარო მაყაშვილის მამა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A1%E1%83%A2%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%9C%E1%83%94_%E1%83%9B%E1%83%90%E1%83%A7%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/kote-makashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q12865927",
+  "workCount": 5,
+  "catalogCount": 5
+ },
+ {
+  "slug": "lado-asatiani",
+  "name": "ლადო ასათიანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1917,
+  "deathYear": 1943,
+  "status": "public-domain",
+  "period": "soviet",
+  "bio": "ლადო (ვლადიმერ) მელქისედექის ძე ასათიანი (დ.  14 იანვარი, 1917, ქუთაისი  — გ. 23 ივნისი, 1943, თბილისი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9A%E1%83%90%E1%83%93%E1%83%9D_%E1%83%90%E1%83%A1%E1%83%90%E1%83%97%E1%83%98%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/lado-asatiani",
+  "dateSource": "https://www.wikidata.org/wiki/Q2511766",
+  "workCount": 117,
+  "catalogCount": 117
+ },
+ {
+  "slug": "lasha-babilua",
+  "name": "ლაშა ბაბილუა",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/lasha-babilua",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 11
+ },
+ {
+  "slug": "lasha-tabukashvili",
+  "name": "ლაშა თაბუკაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1950,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ლაშა რევაზის ძე თაბუკაშვილი (დ. 23 ნოემბერი, 1950, თბილისი) — ქართველი მწერალი, დრამატურგი. თბილისის საპატიო მოქალაქე (2015).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9A%E1%83%90%E1%83%A8%E1%83%90_%E1%83%97%E1%83%90%E1%83%91%E1%83%A3%E1%83%99%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/lasha-tabukashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q76285061",
+  "workCount": 0,
+  "catalogCount": 5
+ },
+ {
+  "slug": "levan-alaverdashvili",
+  "name": "ლევან ალავერდაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/levan-alaverdashvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 18
+ },
+ {
+  "slug": "lela-samniashvili",
+  "name": "ლელა სამნიაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/lela-samniashvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 74
+ },
+ {
+  "slug": "leo-kiacheli",
+  "name": "ლეო ქიაჩელი",
+  "roles": [
+   "მწერალი",
+   "პუბლიცისტი"
+  ],
+  "birthYear": 1884,
+  "deathYear": 1963,
+  "status": "restricted",
+  "period": null,
+  "bio": "ლეო ქიაჩელი (ნამდვილი სახელი და გვარი ლეონ მიხეილის ძე შენგელაია) (დ.  19 თებერვალი [ ძვ. სტ.7 თებერვალი], 1884, სოფ. ობუჯი, ახლანდელი წალენჯიხის რაიონი ― გ. 19 დეკემბერი, 1963, თბილისი) — ქართველი მწერალი და საზოგადო მოღვაწე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9A%E1%83%94%E1%83%9D_%E1%83%A5%E1%83%98%E1%83%90%E1%83%A9%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/leo-kiacheli",
+  "dateSource": "https://www.wikidata.org/wiki/Q2081402",
+  "workCount": 0,
+  "catalogCount": 9
+ },
+ {
+  "slug": "lia-liqokeli",
+  "name": "ლია ლიქოკელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/lia-liqokeli",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 41
+ },
+ {
+  "slug": "lia-sturua",
+  "name": "ლია სტურუა",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1939,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ლია სტურუა (დ. 15 მაისი, 1939) — ქართველი პოეტი. გალაკტიონ ტაბიძისა და საქართველოს სახელმწიფო პრემიების ლაურეატი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9A%E1%83%98%E1%83%90_%E1%83%A1%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%A3%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/lia-sturua",
+  "dateSource": "https://www.wikidata.org/wiki/Q12866296",
+  "workCount": 0,
+  "catalogCount": 192
+ },
+ {
+  "slug": "maia-sarishvili",
+  "name": "მაია სარიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1968,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "მაია სარიშვილი (დ. 29 დეკემბერი, 1968, თბილისი) — ქართველი პოეტი და პედაგოგი. ლიტერატურული პრემია „საბას“ ლაურეატი.\n\nმაია სარიშვილმა დაამთავრა სულხან-საბა ორბელიანის სახელობის პედაგოგიური ინსტიტუტი.\n\nმისი ნაწარმოებები იბეჭდება 1990 წლიდან. გამოცემული აქვს ლექსების ორი კრებული: „ცხადის გადაფარვა“ და „მიკროსკოპი“. საზოგადოებრივ რადიოარხზე დაიდგა მისი რადიოპიესები — „სამი ვედრო თოვლი“, „ძალიან ცუდი კაცი“, „ჭიამაიების ოჯახი“ და „კატა ისევ წვიმაში“. მისი ნაწარმოებები თარგმნილია მრავალ ენაზე. მუშაობს „ბაკურ სულაკაურის სკოლაში“ დაწყებითი კლასების მასწავლებლად.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%98%E1%83%90_%E1%83%A1%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/maia-sarishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q61137122",
+  "workCount": 0,
+  "catalogCount": 38
+ },
+ {
+  "slug": "mari-abramishvili",
+  "name": "მარი აბრამიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1922,
+  "deathYear": 2008,
+  "status": "restricted",
+  "period": null,
+  "bio": "მარიამ (მარი) აბრამიშვილი (დ. 21 სექტემბერი, 1922, საჩხერე — გ. 1 ივნისი, 2008, თბილისი) — ქართველი პოეტი, სახელმწიფო პრემიის ლაურეატი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98_%E1%83%90%E1%83%91%E1%83%A0%E1%83%90%E1%83%9B%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/mari-abramishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q15223575",
+  "workCount": 0,
+  "catalogCount": 8
+ },
+ {
+  "slug": "mari-chikviladze",
+  "name": "მარი ჩიკვილაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/mari-chikviladze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 58
+ },
+ {
+  "slug": "marijani",
+  "name": "მარიჯანი",
+  "roles": [
+   "პოეტი",
+   "მწერალი"
+  ],
+  "birthYear": 1890,
+  "deathYear": 1978,
+  "status": "restricted",
+  "period": null,
+  "bio": "მარიჯანი (ნამდვილი სახელი — მარიამ მარკოზის ასული ტყემალაძე-ალექსიძე; დ. 12 ივნისი, 1890, თბილისი — გ. 9 მაისი, 1978, იქვე) — ქართველი პოეტი, ქართული საბავშვო ლიტერატურის ერთ-ერთი ფუძემდებელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%AF%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/marijani",
+  "dateSource": "https://www.wikidata.org/wiki/Q20561031",
+  "workCount": 0,
+  "catalogCount": 10
+ },
+ {
+  "slug": "medea-kakhidze",
+  "name": "მედეა კახიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1930,
+  "deathYear": 2015,
+  "status": "restricted",
+  "period": null,
+  "bio": "მედეა კახიძე (დ. 30 დეკემბერი, 1930 — გ. 2 მაისი, 2015) —  ქართველი პოეტი, მწერალი, იურისტი, მთარგმნელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%94%E1%83%93%E1%83%94%E1%83%90_%E1%83%99%E1%83%90%E1%83%AE%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/medea-kakhidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q48644868",
+  "workCount": 0,
+  "catalogCount": 17
+ },
+ {
+  "slug": "merab-kostava",
+  "name": "მერაბ კოსტავა",
+  "roles": [
+   "დისიდენტი",
+   "მუსიკათმცოდნე",
+   "პოეტი"
+  ],
+  "birthYear": 1939,
+  "deathYear": 1989,
+  "status": "restricted",
+  "period": null,
+  "bio": "მერაბ კოსტავა (დ. 26 მაისი, 1939, თბილისი ― გ. 13 ოქტომბერი, 1989, სოფელი ბორითი) — ქართველი საზოგადო მოღვაწე, საქართველოს ეროვნული გმირი, დისიდენტი და უფლებადამცველი, მუსიკათმცოდნე, პოეტი. 1974 წლიდან მის ტრაგიკულ დაღუპვამდე იყო საქართველოს ეროვნულ-განმათავისუფლებელი მოძრაობის ყველაზე გამორჩეული ლიდერი. კოსტავა იბრძოდა საქართველოს დამოუკიდებლობისთვის, ეწეოდა დისიდენტურ და ადამიანის უფლებათა დამცველ საქმიანობას, ებრძოდა საქართველოში დამყარებულ საბჭოთა რეჟიმს, საკუთარი შეხედულებებისა და ფასეულობებისთვის რამდენჯერმე დააპატიმრეს და გადაასახლეს.\n\nკოსტავა უშუალოდ მონაწილეობდა საქართველოს ეროვნულ-განმათავისუფლებელი მოძრაობის არაერთი ორგანიზაციის შექმნასა და ღონისძიების დაგეგმვაში. 1956 წელს რვა თანატოლთან ერთად შექმნა არალეგალური პოლიტიკური ორგანიზაცია „გორგასლიანი“, ხოლო 1974 წელს გახდა საქართველოში ადამიანის უფლებათა დაცვის საინიციატივო ჯგუფის წევრ და აქტიურად ჩაერთო კომუნისტური რეჟიმის წინააღმდეგ იატაკქვეშა ბრძოლაში. 1987 წელს გახდა პირველი არაფორმალური გაერთიანების - „ილია ჭავჭავაძის საზოგადოების“ წევრი, მოგვიანებით მისი ინიციატივით შეიქმნა „სრულიად საქართველოს წმინდა ილია მართლის საზოგადოება“, რომლის პირველი თავმჯდომარეც თავად კოსტავა გახდა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%94%E1%83%A0%E1%83%90%E1%83%91_%E1%83%99%E1%83%9D%E1%83%A1%E1%83%A2%E1%83%90%E1%83%95%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/merab-kostava",
+  "dateSource": "https://www.wikidata.org/wiki/Q1396698",
+  "workCount": 0,
+  "catalogCount": 19
+ },
+ {
+  "slug": "merab-sidamonidze",
+  "name": "მერაბ სიდამონიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/merab-sidamonidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 4
+ },
+ {
+  "slug": "vakhtang-vi",
+  "name": "მეფე ვახტანგ VI",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1675,
+  "deathYear": 1737,
+  "status": "public-domain",
+  "period": "classical",
+  "bio": "ვახტანგ VI (დ. 15 სექტემბერი, 1675 ― გ. 26 მარტი, 1737, ასტრახანი) — ქართლის გამგებელი (ჯანიშინი) 1703-1714 წლებში, მეფე 1716-1724 წლებში, სახელმწიფო და საზოგადო მოღვაწე, პოეტი, მთარგმნელი, ისტორიკოსი, კოდიფიკატორი და მეცნიერი. გიორგი XI-ის ძმის, ლევანის ძე. დედა — თუთა, ქაიხოსრო I გურიელის ასული. სულხან-საბა ორბელიანის აღზრდილი. ვახტანგ VI-ის მეფობის ხანა გამორჩეულია საქართველოს ლიტერატურული და ინტელექტუალური აღორძინების დაწყებით. მის მიერ გატარებული რეფორმების შედეგად ქვეყანამ მნიშვნელოვანი პროგრესი განიცადა. სულხან-საბა ორბელიანსა და ანტონ I კათოლიკოსთან ერთად ვახტანგი ითვლება ახალი ქართული ლიტერატურის სულისჩამდგმელად. მის სახელთანაა დაკავშირებული პირველი ქართული სტამბის დაარსება და რუსთველოლოგიისათვის, როგორც მეცნიერული დისციპლინისათვის საფუძვლის ჩაყრა.\n\nვახტანგ VI-ის მეორე საკანონმდებლო ძეგლია — „დასტურლამალი“, რომელიც სახელმწიფოს ძირითადი კანონის — კონსტიტუციის მთავარ იურიდიულ ძეგლს წარმოადგენდა. იგი აწესრიგებდა ქვეყნის მართვა-გამგეობის, სამეფო კარის ეტიკეტისა და სახელმწიფოებრივი ცხოვრების სხვა პრაქტიკულ მხარეებს.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%90%E1%83%AE%E1%83%A2%E1%83%90%E1%83%9C%E1%83%92_VI",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/vakhtang-VI",
+  "dateSource": "https://www.wikidata.org/wiki/Q878819",
+  "workCount": 16,
+  "catalogCount": 16
+ },
+ {
+  "slug": "mindia-arabuli",
+  "name": "მინდია არაბული",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/mindia-arabuli",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 45
+ },
+ {
+  "slug": "mirza-gelovani",
+  "name": "მირზა გელოვანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1917,
+  "deathYear": 1944,
+  "status": "public-domain",
+  "period": "soviet",
+  "bio": "მირზა (რევაზ) გედეონის ძე გელოვანი (დ. 2 მარტი, 1917, ნაქალაქარი, ახლანდელი თიანეთის მუნიციპალიტეტი ― გ. ივლისი, 1944, ვიტებსკის ოლქი, ბელორუსიის სსრ) — ქართველი პოეტი, შოთა რუსთაველის სახელობის სახელმწიფო პრემიის ლაურეატი (1975, სიკვდილის შემდეგ).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%98%E1%83%A0%E1%83%96%E1%83%90_%E1%83%92%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/mirza-gelovani",
+  "dateSource": "https://www.wikidata.org/wiki/Q3653273",
+  "workCount": 69,
+  "catalogCount": 70
+ },
+ {
+  "slug": "mikheil-kvlividze",
+  "name": "მიხეილ ქვლივიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1925,
+  "deathYear": 2005,
+  "status": "restricted",
+  "period": null,
+  "bio": "მიხეილ ქვლივიძე (დ. 22 თებერვალი, 1925, თბილისი — გ. 25 ივლისი, 2005, თბილისი) — ქართველი პოეტი, ლიტერატორი და მთარგმნელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%98%E1%83%AE%E1%83%94%E1%83%98%E1%83%9A_%E1%83%A5%E1%83%95%E1%83%9A%E1%83%98%E1%83%95%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/mikheil-kvlividze",
+  "dateSource": "https://www.wikidata.org/wiki/Q12867016",
+  "workCount": 0,
+  "catalogCount": 28
+ },
+ {
+  "slug": "mikheil-kurdiani",
+  "name": "მიხეილ ქურდიანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1954,
+  "deathYear": 2010,
+  "status": "restricted",
+  "period": null,
+  "bio": "მიხეილ ქურდიანი (დ. 1 იანვარი, 1954, თბილისი — გ. 31 ოქტომბერი, 2010, თბილისი) — ქართველი ფილოლოგი (ლიტერატორი, ენათმეცნიერი), მწერალი, მთარგმნელი, პოეტი; ფილოლოგიის მეცნიერებათა დოქტორი, პროფესორი, გელათის მეცნიერებათა აკადემიის აკადემიკოსი, რუსთაველის საზოგადოების თავმჯდომარე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%98%E1%83%AE%E1%83%94%E1%83%98%E1%83%9A_%E1%83%A5%E1%83%A3%E1%83%A0%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/mikheil-kurdiani",
+  "dateSource": "https://www.wikidata.org/wiki/Q6849804",
+  "workCount": 0,
+  "catalogCount": 24
+ },
+ {
+  "slug": "mikheil-javakhishvili",
+  "name": "მიხეილ ჯავახიშვილი",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1880,
+  "deathYear": 1937,
+  "status": "public-domain",
+  "period": "modernism",
+  "bio": "მიხეილ საბას ძე ჯავახიშვილი (დაბადების გვარი ადამაშვილი; დ. 8 (20) ნოემბერი, 1880, წერაქვი, ტფილისის გუბერნია, რუსეთის იმპერია — გ. 30 სექტემბერი, 1937, თბილისი) — ქართველი მწერალი,  თვალსაჩინო საზოგადო და პოლიტიკური მოღვაწე, 1921-1924 წლების ეროვნულ-განმათავისუფლებელი მოძრაობის ერთ-ერთი ლიდერი.\n\nმისი პირველი მოთხრობა 1903 წელს გამოჩნდა, თუმცა შემდეგი ნაწარმოები მხოლოდ 1920-იან წლებში გამოაქვეყნა. წინააღმდეგობა საბჭოთა იდეოლოგიის ზეწოლასთან მწერალს სიცოცხლის ფასად დაუჯდა: ის სტალინის პერიოდის დიდი წმენდის მსხვერპლი გახდა, ხოლო მისი ნაწარმოებები აკრძალული იყო თითქმის ორი ათწლეულის განმავლობაში.\n\nთანამედროვე ბრიტანელი რუსულისა და ქართულის ლიტერატურათმცოდნე დონალდ რეიფილდი ჯავახიშვილის თხრობის სტილს, იუმორს, ფარულ ირონიასა და მორალურ შემართებას სტენდალის, მოპასანისა და ზოლას თვისებებს ადარებს. მისი თქმით „თანამედროვე ქართულ პროზაში მხოლოდ კონსტანტინე გამსახურდიას შეეძლო მსგავსი საერთაშორისო აღიარების დონის მიღწევა“.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%98%E1%83%AE%E1%83%94%E1%83%98%E1%83%9A_%E1%83%AF%E1%83%90%E1%83%95%E1%83%90%E1%83%AE%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/mikheil-javakhishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q1485988",
+  "workCount": 41,
+  "catalogCount": 42
+ },
+ {
+  "slug": "moris-potskhishvili",
+  "name": "მორის ფოცხიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1930,
+  "deathYear": 1993,
+  "status": "restricted",
+  "period": null,
+  "bio": "მორის თომას ძე ფოცხიშვილი  (დ. 11 ივნისი, 1930, თბილისი — გ. 1993) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%A4%E1%83%9D%E1%83%AA%E1%83%AE%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/moris-potskhishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q16372713",
+  "workCount": 0,
+  "catalogCount": 83
+ },
+ {
+  "slug": "murman-lebanidze",
+  "name": "მურმან ლებანიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1922,
+  "deathYear": 2002,
+  "status": "restricted",
+  "period": null,
+  "bio": "მურმან სილოვანის ძე ლებანიძე (დ. 14 ნოემბერი, 1922, აღსთაფა, აზერბაიჯანის სსრ — გ. 17 აგვისტო, 2002, თბილისი, საქართველო) — ქართველი პოეტი, მთარგმნელი, ესეისტი. რუსთაველის პრემიის ლაურეატი (1973).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%A3%E1%83%A0%E1%83%9B%E1%83%90%E1%83%9C_%E1%83%9A%E1%83%94%E1%83%91%E1%83%90%E1%83%9C%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/murman-lebanidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q12867208",
+  "workCount": 0,
+  "catalogCount": 81
+ },
+ {
+  "slug": "mukhran-machavariani",
+  "name": "მუხრან მაჭავარიანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1929,
+  "deathYear": 2010,
+  "status": "restricted",
+  "period": null,
+  "bio": "მუხრან მაჭავარიანი დაიბადა 1929 წლის 12 აპრილს, სოფელ არგვეთში.\n\nპირველი ლექსები 1952 წელს გამოაქვეყნა უნივერსიტეტის ლიტერატურული წრის ყოველწლიურ ალმანახ \"პირველ სხივში\", პირველი წიგნი \"ლექსები\" - 1955 წელს. 1958 წელს გამოვიდა პოეტის 2 კრებული - \"წითელი მზე და მწვანე ბალახი\" და \"სიჩუმე უშენოდ\", რომელიც რუსულად თარგმნა ევგენი ევტუშენკომ. ამ კრებულისათვის 1959 წელს მაჭავარიანს ახალგაზრდობისა და სტუდენტთა VII მსოფლიო ფესტივალის ლაურეატის წოდება მიენიჭა.\n\nმუხრან მაჭავარიანი 2010 წლის 17 მაისს, თბილისში, რუსთაველის თეატრში პოეტ ფრიდონ ხალვაშის ოთხმოცდამეხუთე წლისთავისადმი მიძღვნილ საღამოზე სიტყვით გამოდიოდა, როდესაც სცენაზე შეუძლოდ გახდა, წაიქცა და გულის შეტევით თეატრის დიდ სცენაზე გარდაიცვალა.\n\nპოეტი მთაწმინდის მწერალთა და საზოგადო მოღვაწეთა პანთეონში დაკრძალეს. მისი საფლავი ნოდარ დუმბაძისა და იაკობ ნიკოლაძის საფლავების გვერდით მდებარეობს.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%A3%E1%83%AE%E1%83%A0%E1%83%90%E1%83%9C_%E1%83%9B%E1%83%90%E1%83%AD%E1%83%90%E1%83%95%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/mukhran-machavariani",
+  "dateSource": "https://www.wikidata.org/wiki/Q2563340",
+  "workCount": 0,
+  "catalogCount": 86
+ },
+ {
+  "slug": "natia-giorgadze",
+  "name": "ნათია გიორგაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/natia-giorgadze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 28
+ },
+ {
+  "slug": "natia-natsvlishvili",
+  "name": "ნათია ნაცვლიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/natia-natsvlishvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 25
+ },
+ {
+  "slug": "nana-kelekhidze",
+  "name": "ნანა ქელეხიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nana-kelekhidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 112
+ },
+ {
+  "slug": "nato-ingorokva",
+  "name": "ნატო ინგოროყვა",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nato-ingorokva",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 22
+ },
+ {
+  "slug": "nia-abesadze",
+  "name": "ნია აბესაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nia-abesadze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 4
+ },
+ {
+  "slug": "nika-cherkezishvili",
+  "name": "ნიკა ჩერქეზიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nika-cherkezishvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 81
+ },
+ {
+  "slug": "nika-jorjaneli",
+  "name": "ნიკა ჯორჯანელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nika-jorjaneli",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 30
+ },
+ {
+  "slug": "niko-gomelauri",
+  "name": "ნიკო გომელაური",
+  "roles": [
+   "მსახიობი",
+   "პოეტი"
+  ],
+  "birthYear": 1970,
+  "deathYear": 2010,
+  "status": "restricted",
+  "period": null,
+  "bio": "ნიკოლოზ (ნიკო) გომელაური (დ. 12 ივლისი, 1970, თბილისი, საქართველოს სსრ, სსრკ  — გ. 13 აპრილი, 2010, თბილისი, საქართველო) —  ქართველი  მსახიობი და პოეტი.\n\n1992 წელს დაამთავრა შოთა რუსთაველის თეატრისა და კინოს უნივერსიტეტი. მუშაობდა გრიბოედოვის თეატრსა და თავისუფალ თეატრში.   კოტე მარჯანიშვილის პრემიის ლაურეატი (2003).  2009 წელს მას აღმოუჩინეს ფილტვის კიბო.  გარდაიცვალა 2010 წლის 13 აპრილს, ხანგრძლივი ავადმყოფობის შემდეგ.\n\n2011 წელს რეჟისორმა გიორგი ბერიძემ გადაიღო მხატვრულ-დოკუმენტური ფილმი „ნიკო... აპლოდისმენტები“, რომელიც ნიკო გომელაურის შემოქმედებას ეძღვნება.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D_%E1%83%92%E1%83%9D%E1%83%9B%E1%83%94%E1%83%9A%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/niko-gomelauri",
+  "dateSource": "https://www.wikidata.org/wiki/Q12867565",
+  "workCount": 0,
+  "catalogCount": 32
+ },
+ {
+  "slug": "niko-lomouri",
+  "name": "ნიკო ლომოური",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1852,
+  "deathYear": 1915,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "ნიკოლოზ (ნიკო) იოსების ძე ლომოური (დ.  19 თებერვალი [ძვ. სტ. 7 თებერვალი] , 1852, არბო, ახლანდელი გორის მუნიციპალიტეტი ― გ  30 აპრილი [ძვ. სტ. 17 აპრილი], 1915, გორი) ― ქართველი მწერალი და საზოგადო მოღვაწე, პედაგოგი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D_%E1%83%9A%E1%83%9D%E1%83%9B%E1%83%9D%E1%83%A3%E1%83%A0%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/niko-lomouri",
+  "dateSource": "https://www.wikidata.org/wiki/Q2075079",
+  "workCount": 10,
+  "catalogCount": 10
+ },
+ {
+  "slug": "niko-lortkipanidze",
+  "name": "ნიკო ლორთქიფანიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1880,
+  "deathYear": 1944,
+  "status": "public-domain",
+  "period": "modernism",
+  "bio": "ნიკო (ნიკოლოზ) მერაბის ძე ლორთქიფანიძე (დ. 29 სექტემბერი [ძვ. სტ. 17 სექტემბერი], 1880 —  გ.  25 მაისი, 1944) — ქართველი მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D_%E1%83%9A%E1%83%9D%E1%83%A0%E1%83%97%E1%83%A5%E1%83%98%E1%83%A4%E1%83%90%E1%83%9C%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/niko-lortkipanidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q1694620",
+  "workCount": 42,
+  "catalogCount": 42
+ },
+ {
+  "slug": "niko-samadashvili",
+  "name": "ნიკო სამადაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1905,
+  "deathYear": 1963,
+  "status": "restricted",
+  "period": null,
+  "bio": "ნიკო სამადაშვილი (დ. 19 ივლისი, 1905, ხიდისთავი, ტფილისის გუბერნია ― გ. 1 მაისი, 1963, თბილისი) —  ქართველი პოეტი.\n\nმოთხრობების პირველი კრებული 1989 წელს გამოქვეყნდა. მისი ცხოვრების პერიოდში ერთი ლექსიც არ დაბეჭდილა მიუხედავად იმისა, რომ გერონტი ქიქოძე, ვახტანგ კოტეტიშვილი და ერეკლე ტატიშვილი, თვით გალაკტიონ ტაბიძეც განსაკუთრებულ პოეტად აღიარებდნენ. ცხოვრობდა და ასწავლიდა ბორჯომის რაიონის სოფელ სადგერის დაწყებით სკოლაში. 1943 წლის 12 იანვარს დააპატიმრეს და ომის შემდეგ გამოუშვეს, თუმცა ინტრიგები, შევიწროებები და უკიდურესი სიდუხჭირე ცხოვრობის ბოლომდე სდევდა სამი შვილის მამას. მისი პირველი ლექსები დაიბეჭდა 1967 წელს „ლიტერატურულ საქართველოში“, ხოლო პირველი კრებული „ბეთანია“ გამოვიდა 1973 წელს და მომდევნო 80-იან წლებში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%93%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/niko-samadashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q12867571",
+  "workCount": 0,
+  "catalogCount": 111
+ },
+ {
+  "slug": "nikoloz-baratashvili",
+  "name": "ნიკოლოზ ბარათაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1817,
+  "deathYear": 1845,
+  "status": "public-domain",
+  "period": "romanticism",
+  "bio": "ნიკოლოზ (ტატო) მელიტონის ძე ბარათაშვილი  (დ. 4 დეკემბერი, 1817, თბილისი — გ. 21 ოქტომბერი, 1845, განჯა, აზერბაიჯანი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%98%E1%83%99%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%96_%E1%83%91%E1%83%90%E1%83%A0%E1%83%90%E1%83%97%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/nikoloz-baratashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q560238",
+  "workCount": 41,
+  "catalogCount": 41
+ },
+ {
+  "slug": "nikoloz-totogashvili",
+  "name": "ნიკოლოზ ტოტოღაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nikoloz-totogashvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 45
+ },
+ {
+  "slug": "nino-kadagidze",
+  "name": "ნინო ქადაგიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nino-kadagidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 24
+ },
+ {
+  "slug": "nodar-dumbadze",
+  "name": "ნოდარ დუმბაძე",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1928,
+  "deathYear": 1984,
+  "status": "restricted",
+  "period": null,
+  "bio": "ნოდარ დუმბაძე დაიბადა 1928 წლის 14 ივლისს ქალაქ თბილისში, მოსამსახურის ოჯახში. 1945 წელს ნოდარ დუმბაძემ დაასრულა ჩოხატაურის რაიონის სოფელ ხიდისთავის საშუალო სკოლა და თბილისში დაბრუნდა სწავლის გასაგრძელებლად. შევიდა სახელმწიფო უნივერსიტეტის ეკონომიკურ ფაკულტეტზე, რომელიც 1950 წელს დაამთავრა. ნოდარ დუმბაძის პირველი ლექსები თსუ-ის სტუდენტურ ალმანახში დაიბეჭდა. 1975 წელს მიენიჭა რუსთაველის პრემია. გარდაიცვალა 1984 წელს. თავდაპირველად დაკრძალული იყო თბილისში, საბავშვო ქალაქ „მზიურში“, ხოლო 2009 წლის 14 სექტემბერს მისი ნეშტი მთაწმინდის მწერალთა და საზოგადო მოღვაწეთა პანთეონში გადაასვენეს.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9C%E1%83%9D%E1%83%93%E1%83%90%E1%83%A0_%E1%83%93%E1%83%A3%E1%83%9B%E1%83%91%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/nodar-dumbadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q447367",
+  "workCount": 0,
+  "catalogCount": 108
+ },
+ {
+  "slug": "nukri-bereteli",
+  "name": "ნუკრი ბერეთელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/nukri-bereteli",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 80
+ },
+ {
+  "slug": "otar-ramishvili",
+  "name": "ოთარ რამიშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1934,
+  "deathYear": 2011,
+  "status": "restricted",
+  "period": null,
+  "bio": "ოთარ რამიშვილი (დ. 24 ოქტომბერი, 1934 — გ. 6 ოქტომბერი, 2011) — ქართველი მომღერალი, კომპოზიტორი, პოეტი, თბილისის კოლორიტი. 2009 წელს მიენიჭა თბილისის საპატიო მოქალაქის წოდება. ოთარ რამიშვილის მიერაა დაწერილი და შესრულებული ჰიტები „ფუტკარი“, „რიჟრაჟი“, „ბულბულის სტვენა“, „მარტის თვეა შენი“, „თბილისო“ და სხვა. კომპოზიტორია ფილმისა „მამა“ (1984).\n\nგარდაიცვალა 2011 წლის 6 ოქტომბერს 76 წლის ასაკში, ხანგრძლივი ავადმყოფობის შემდეგ. დაკრძალულია დიდუბის პანთეონში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9D%E1%83%97%E1%83%90%E1%83%A0_%E1%83%A0%E1%83%90%E1%83%9B%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/otar-ramishvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q16373694",
+  "workCount": 0,
+  "catalogCount": 8
+ },
+ {
+  "slug": "otar-chiladze",
+  "name": "ოთარ ჭილაძე",
+  "roles": [
+   "მწერალი",
+   "პროზაიკოსი",
+   "პოეტი",
+   "დრამატურგი"
+  ],
+  "birthYear": 1933,
+  "deathYear": 2009,
+  "status": "restricted",
+  "period": null,
+  "bio": "ოთარ ჭილაძე (დ. 20 მარტი, 1933, სიღნაღი — გ. 1 ოქტომბერი, 2009, თბილისი) — ქართველი მწერალი, პროზაიკოსი, პოეტი და დრამატურგი. რუსთაველის სახელობის პრემიის ლაურეატი, (1983), საქართველოს ღირსების ორდენის კავალერი (1997), საქართველოს მწერალთა კავშირის წევრი.\n\n1998 წელს, ჭილაძე ნომინირებული იყო ნობელის პრემიაზე ლიტერატურის დარგში, მსოფლიოს მხოლოდ ხუთ სხვა მწერალთან ერთად.\n\nოთარ ჭილაძე გარდაიცვალა 2009 წლის 1 ოქტომბერს. დასაფლავებულია მთაწმინდის პანთეონში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9D%E1%83%97%E1%83%90%E1%83%A0_%E1%83%AD%E1%83%98%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/otar-chiladze",
+  "dateSource": "https://www.wikidata.org/wiki/Q983226",
+  "workCount": 0,
+  "catalogCount": 260
+ },
+ {
+  "slug": "paata-chokheli",
+  "name": "პაატა ჩოხელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/paata-chokheli",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 5
+ },
+ {
+  "slug": "paolo-iashvili",
+  "name": "პაოლო იაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1895,
+  "deathYear": 1937,
+  "status": "public-domain",
+  "period": "modernism",
+  "bio": "პაოლო (პავლე) იაშვილი (დ. 29 ივნისი, 1894, არგვეთი, შორაპნის მაზრა — გ. 22 ივლისი, 1937, თბილისი) — ქართველი პოეტი, მთარგმნელი და ესეისტი, ქართული სიმბოლიზმის ერთ-ერთი ფუძემდებელი და ლიტერატურული ჯგუფ „ცისფერი ყანწების“ თანადამაარსებელი და ლიდერი.\n\nპარიზში, ლუვრთან არსებულ ხელოვნების ინსტიტუტში მიღებულმა განათლებამ და ფრანგულ სიმბოლისტურ პოეზიასთან სიახლოვემ გადამწყვეტი გავლენა მოახდინა მის შემოქმედებით ჩამოყალიბებაზე. 1915 წელს ტიციან ტაბიძესთან, ვალერიან გაფრინდაშვილთან და სხვა ახალგაზრდა პოეტებთან ერთად ქუთაისში დააარსა „ცისფერი ყანწების“ ორდენი, ხოლო 1916 წლიდან რედაქტორობდა ამავე სახელწოდების ალმანახს, რომელმაც უმნიშვნელოვანესი როლი შეასრულა საქართველოში სიმბოლიზმისა და მოდერნისტული მიმდინარეობების დამკვიდრებაში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%9E%E1%83%90%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%98%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/paolo-iashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q2669133",
+  "workCount": 49,
+  "catalogCount": 50
+ },
+ {
+  "slug": "rati-amaglobeli",
+  "name": "რატი ამაღლობელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1977,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "რატი ამარლობელი (დ. 30 მარტი, 1977, თბილისი) — ქართველი პოეტი, ფილოსოფოსი.\n\n2000 წელს დაამთავრა ივანე ჯავახიშვილის სახელობის თბილისის სახელმწიფო უნივერსიტეტის ფილოსოფიის ფაკულტეტი. რატი ამაღლობელის ლექსები 1994 წლიდან პერიოდულად გამოქვეყნდა როგორც ქართულ, ისე უცხოურ ენებზე. იყო ჟურნალ „ცხელი შოკოლადის“ რედაქტორი (2010-2011). ასევე საზოგადოებრივი რადიოს ლიტერატურული გადაცემის — „ხმების ისტორია“ წამყვანი (2005-2010). 2006 წელს მიენიჭა ლიტერატურული პრემია „საბა“, წლის საუკეთესო პოეტური კრებულისთვის „წრე“.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%90%E1%83%A2%E1%83%98_%E1%83%90%E1%83%9B%E1%83%90%E1%83%A6%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/rati-amaglobeli",
+  "dateSource": "https://www.wikidata.org/wiki/Q7295699",
+  "workCount": 0,
+  "catalogCount": 74
+ },
+ {
+  "slug": "raphael-eristavi",
+  "name": "რაფიელ ერისთავი",
+  "roles": [
+   "პოეტი",
+   "დრამატურგი"
+  ],
+  "birthYear": 1824,
+  "deathYear": 1901,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "რაფიელ დავითის ძე ერისთავი (დ. 9 (21) აპრილი, 1824, ქვემო ჭალა, გორის მაზრა  — გ. 19 თებერვალი (4 მარტი), 1901, თელავი) — ქართველი პოეტი, დრამატურგი, ლექსიკოლოგი, პუბლიცისტი, ისტორიკოსი, ეთნოგრაფი. არაგვის ერისთავების საგვარეულოს წარმომადგენელი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%90%E1%83%A4%E1%83%98%E1%83%94%E1%83%9A_%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1%E1%83%97%E1%83%90%E1%83%95%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/raphael-eristavi",
+  "dateSource": "https://www.wikidata.org/wiki/Q3651082",
+  "workCount": 92,
+  "catalogCount": 92
+ },
+ {
+  "slug": "revaz-amashukeli",
+  "name": "რევაზ ამაშუკელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1936,
+  "deathYear": 2022,
+  "status": "restricted",
+  "period": null,
+  "bio": "რევაზ (რეზო) ბიძინას ძე ამაშუკელი (დ. 24 ივნისი, 1936, ქუთაისი — გ. 10 იანვარი, 2022) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%94%E1%83%96%E1%83%9D_%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%A3%E1%83%99%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/revaz-amashukeli",
+  "dateSource": "https://www.wikidata.org/wiki/Q12868317",
+  "workCount": 0,
+  "catalogCount": 17
+ },
+ {
+  "slug": "rezo-getiashvili",
+  "name": "რეზო გეთიაშვილი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/rezo-getiashvili",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 77
+ },
+ {
+  "slug": "rita-uchava",
+  "name": "რიტა უჩავა",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/rita-uchava",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 2
+ },
+ {
+  "slug": "robert-meskhi",
+  "name": "რობერტ მესხი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/robert-meskhi",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 289
+ },
+ {
+  "slug": "roin-abuselidze",
+  "name": "როინ აბუსელიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1988,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "როინ აბუსელიძე (დ. 25 ივლისი, 1988) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%9D%E1%83%98%E1%83%9C_%E1%83%90%E1%83%91%E1%83%A3%E1%83%A1%E1%83%94%E1%83%9A%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/roin-abuselidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q124803126",
+  "workCount": 0,
+  "catalogCount": 155
+ },
+ {
+  "slug": "salome-benidze",
+  "name": "სალომე ბენიძე",
+  "roles": [
+   "მწერალი",
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/salome-benidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 59
+ },
+ {
+  "slug": "sandro-abashidze",
+  "name": "სანდრო აბაშიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/sandro-abashidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 1
+ },
+ {
+  "slug": "sasha-gvelesiani",
+  "name": "საშა გველესიანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/sasha-gvelesiani",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 3
+ },
+ {
+  "slug": "simon-chikovani",
+  "name": "სიმონ ჩიქოვანი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1902,
+  "deathYear": 1966,
+  "status": "restricted",
+  "period": null,
+  "bio": "პოეტი და საზოგადო მოღვაწე სიმონ ჩიქოვანი დაიბადა 1902 წლის 27 დეკემბერს აბაშის რაიონის სოფელ ნაესაკოვოში. პოეტმა სწავლა ჯერ თავის სოფელში დაიწყო.პოეტის მამა – ივანე ჩიქოვანი განათლებული კაცი იყო. დედა ჩიქოვანს დაბადების წელსვე გარდაეცვალა. ბავშვობის წლები მან ძირითადად მეზობელ სოფელ ტყვირში გაატარა.\n\n1921 წელს პოეტი თბილისის უნივერსიტეტში შედის ფილოლოგიის ფაკულტეტზე. 1922 წელს, თანამოაზრეებთან ერთად, ჩიქოვანმა ჩამოაყალიბა ფუტურისტული ლიტერატურული ჯგუფი და გამოსცა ქართული ფუტურიზმის პირველი საპროგრამო მანიფესტი – “საქართველო – ფენიქსი” . პრემია, რომელიც 1947 წელს მიენიჭა პოემისათვის “სიმღერა დავით გურამიშვილზე” და ლექსებისათვის; “ვინა სთქვა”, “ქართლის საღამოები”, “გამარჯვების ზეიმი” და “გორი”. მისი ლექსები თარგმნილია უცხო ენებზე.\n\nდაკრძალულია მწერალთა და საზოგადო მოღვაწეთა მთაწმინდის პანთეონში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%98%E1%83%9B%E1%83%9D%E1%83%9C_%E1%83%A9%E1%83%98%E1%83%A5%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/simon-chikovani",
+  "dateSource": "https://www.wikidata.org/wiki/Q2497081",
+  "workCount": 0,
+  "catalogCount": 36
+ },
+ {
+  "slug": "soso-abashidze",
+  "name": "სოსო აბაშიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1953,
+  "deathYear": 2013,
+  "status": "restricted",
+  "period": null,
+  "bio": "სოსო აბაშიძე (დ. 17 აპრილი, 1953, ვაშლოვანი — გ. 2013) — ქართველი მწერალი, პოეტი, პუბლიცისტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%9D%E1%83%A1%E1%83%9D_%E1%83%90%E1%83%91%E1%83%90%E1%83%A8%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/soso-abashidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q127686399",
+  "workCount": 0,
+  "catalogCount": 6
+ },
+ {
+  "slug": "sulkhan-abdaladze",
+  "name": "სულხან აბდალაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1930,
+  "deathYear": 1988,
+  "status": "restricted",
+  "period": null,
+  "bio": "სულხან აბდალაძე (დ. 2 ივლისი, 1930, ქუთაისი, საქართველოს სსრ — გ. 30 ივნისი, 1988) — ქართველი ისტორიკოსი, მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%AE%E1%83%90%E1%83%9C_%E1%83%90%E1%83%91%E1%83%93%E1%83%90%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/sulkhan-abdaladze",
+  "dateSource": "https://www.wikidata.org/wiki/Q63862379",
+  "workCount": 0,
+  "catalogCount": 2
+ },
+ {
+  "slug": "tariel-chanturia",
+  "name": "ტარიელ ჭანტურია",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1932,
+  "deathYear": 2026,
+  "status": "restricted",
+  "period": null,
+  "bio": "1956 წელს დაამთავრა თბილისის სახელმწიფო უნივერსიტეტის ფილოლოგიის ფაკულტეტის ჟურნალისტიკის განყოფილება. პირველი ლექსი „ნადირობა“ გამოაქვეყნა 1951 წელს, პირველი პოეტური კრებული „ლტოლვა“ — 1964 წ.\n\nლიტერატურულ ასპარეზზე გამოჩენისთანავე ყურადღება მიიქცია გაბედული ექსპერიმენტებით, ლტოლვით სიახლისადმი. ხშირად მიმართავს ირონიას, პაროდიას, პარადოქსს, გროტესკს, სლენგს.\n\nძირითადი კრებულებია:\n\n„საქანელა“ (1965), „ქვა და ომი“ (1967), „ახალი მთვარე“ (1970), „ორნი“ (1972), „დაწყვეტილი სერპანტინი“ (1973), „წყნარი მზის წელიწადი“ (1975), „თაფლობის საუკუნე“ (1978), „პოემები“ (1979), „სტრესები და სიტყვები“ (1980), „რჩეული“ (1982), „ბოლთა“ (1893), „მწერლის წითელი წიგნი“ (1985) და სხვ.\n\nჭანტურიას ეკუთვნის ასევე საბავშვო ლექსების კრებულები, კრიტიკული წერილები, თარგმანები და სხვ. მისი ლექსები თარგმნილია მრავალ უცხოურ ენაზე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%90%E1%83%A0%E1%83%98%E1%83%94%E1%83%9A_%E1%83%AD%E1%83%90%E1%83%9C%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98%E1%83%90",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/tariel-chanturia",
+  "dateSource": "https://www.wikidata.org/wiki/Q12869602",
+  "workCount": 0,
+  "catalogCount": 139
+ },
+ {
+  "slug": "tariel-kharkhelauri",
+  "name": "ტარიელ ხარხელაური",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1946,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ტარიელ ხარხელაური (დ. 11 დეკემბერი, 1945, სიმონიანთხევი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%90%E1%83%A0%E1%83%98%E1%83%94%E1%83%9A_%E1%83%AE%E1%83%90%E1%83%A0%E1%83%AE%E1%83%94%E1%83%9A%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/tariel-kharkhelauri",
+  "dateSource": "https://www.wikidata.org/wiki/Q104533906",
+  "workCount": 0,
+  "catalogCount": 137
+ },
+ {
+  "slug": "terenti-graneli",
+  "name": "ტერენტი გრანელი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1897,
+  "deathYear": 1934,
+  "status": "public-domain",
+  "period": "modernism",
+  "bio": "დაიბადა 1897 წლის 25 ნოემბერს (ძვ. სტ.) წალენჯიხაში, ღარიბი გლეხის სამსონ კვირკველიას ოჯახში. მშობლებმა შვიდი წლის ტერენტი წალენჯიხის სოფლის სასწავლებელში მიაბარეს. სკოლაში „მოწაფეთა მეფეს“ ეძახდნენ.\n\nპოეტმა ფსევდონიმი „გრანელი“ 1919 წელს დაირქვა.\n\n1919 წელს გამოსცა სამხატვრო-სალიტერატურო გაზეთი „ია“ და ჟურნალი „კრონოსის სარკე“. 1920 და 1921 წლებში ტერენტი გრანელმა გამოსცა ლექსების ორი პატარა წიგნაკი: „პანაშვიდები“ (რომელშიც გობრონ აგარელის ლექსებიც არის დაბეჭდილი) და „სამგლოვიარო ხაზები“. 1926 წელს ტერენტი გრანელმა ლექსების უკანასკნელი წიგნი გამოსცა. 1928 წლიდან კი იწყება პოეტის მკვეთრი სულიერი დეპრესია. ამ პერიოდის წერილები, სადღიურო ჩანაწერები და ლირიკა, მოწმობენ მის სულიერ მსხვრევას.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98_%E1%83%92%E1%83%A0%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/terenti-graneli",
+  "dateSource": "https://www.wikidata.org/wiki/Q3651423",
+  "workCount": 381,
+  "catalogCount": 388
+ },
+ {
+  "slug": "titsian-tabidze",
+  "name": "ტიციან ტაბიძე",
+  "roles": [
+   "პოეტი",
+   "მწერალი"
+  ],
+  "birthYear": 1895,
+  "deathYear": 1937,
+  "status": "public-domain",
+  "period": "modernism",
+  "bio": "ტიციან ტაბიძე (დ. 2 აპრილი ძვ. სტ. [21 მარტი], 1895 — გ. 16 დეკემბერი, 1937) — ქართველი სიმბოლისტი პოეტი, მწერალი, „ცისფერყანწელთა“ მოძრაობის ერთ-ერთი დამაარსებელი, საბჭოთა რეპრესიების მსხვერპლი.\n\nტიციანი დაიბადა 1895 წელს, ქუთაისის მაზრის სოფელ ჭყვიშში, მღვდლის, იუსტინიანე ტაბიძისა და ელისაბედ ფხაკაძის ოჯახში. პოეტმა განათლება ქუთაისის სასულიერო სასწავლებელში მიიღო, სადაც საკუთარ ბიძაშვილთან, გალაკტიონ ტაბიძესთან ერთად სწავლობდა, მოგვიანებით სწავლა გააგრძელა ქუთაისის ვაჟთა გიმნაზიაში.\n\n1913 წელს ტიციანმა სწავლა განაგრძო მოსკოვის უნივერსიტეტში, ფილოლოგიის ფაკულტეტზე. სტუდენტობის წლებში აქტიურ საზოგადოებრივ და შემოქმედებით მოღვაწეობას ეწეოდა. მოსკოვის უნივერსიტეტის დამთავრების შემდეგ, 1917 წელს, ტიციანი მცირე ხანს თბილისში, გაზეთ „საქართველოს“ რედაქციაში მუშაობდა. გაზეთის ფურცლებზე მან მრავალი კორესპოდენცია და პუბლიცისტური სტატია გამოაქვეყნა, რომლებშიც განიხილავდა იმდროინდელ რთულ პოლიტიკურ, ეროვნულ და სოციალურ მოვლენებს. 1917 წლის ნოემბრიდან იყო ეროვნულ-დემოკრატიული პარტიის მთავარი კომიტეტის წევრი. სტუდენტობის წლებშივე ტიციანმა აქტიური მონაწილეობა მიიღო „ცისფერი ყანწების“ ლიტერატურული ჯგუფის დაფუძნებასა და ამავე სახელწოდების ჟურნალის გამოცემაში, რედაქტორობდა გაზეთ „ბარიკადს“.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%98%E1%83%AA%E1%83%98%E1%83%90%E1%83%9C_%E1%83%A2%E1%83%90%E1%83%91%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/titsian-tabidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q144077",
+  "workCount": 112,
+  "catalogCount": 112
+ },
+ {
+  "slug": "pridon-khalvashi",
+  "name": "ფრიდონ ხალვაში",
+  "roles": [
+   "პოეტი",
+   "პროზაიკოსი"
+  ],
+  "birthYear": 1925,
+  "deathYear": 2010,
+  "status": "restricted",
+  "period": null,
+  "bio": "ფრიდონ ხალვაში დაიბადა 1925 წლის 17 მაისს იშილ ხალვაშისა და აიშე გოგიტიძის ოჯახში.\n\n1957 წელს დაამთავრა მოსკოვის მაქსიმ გორკის სახელობის ლიტერატურის ინსტიტუტთან არსებული უმაღლესი ლიტერატურის კურსები, ხოლო 1959 წელს ბათუმის პედაგოგიური ინსტიტუტი. სხვადასხვა დროს იყო საქართველოს მწერალთა კავშირის აჭარის ორგანიზაციის თავმჯდომარე, პარლამენტის წევრი. 1979 წლიდან იყო შოთა რუსთაველის სახელობის პრემიის ლაურეატი.\n\nმისი პირველი ლექსი 1948 წელს, პოეტურ კრებულ „გზის ქვეყანაში“ გამოქვეყნდა. ფრიდონ ხალვაში 50-მდე წიგნის ავტორია, რომელთა შორისაა: „ჭოროხის ხვაშიადი“, „საყვედური“, „გენაცვალე“, „ეს დღე“, „დარდი“, „ასი მზე დედის გულისა“.\n\n2010 წლის 17 მაისს თბილისში, შოთა რუსთაველის სახელობის სახელმწიფო აკადემიურ თეატრში ფრიდონ ხალვაშის 85 წლის იუბილესადმი მიძღვნილი საღამო გაიმართა, სადაც ერთ-ერთი ლექსის წაკითხვისას სახელოვანი პოეტი, მუხრან მაჭავარიანი გარდაიცვალა. ამის მერე ფრიდონ ხალვაში მძიმედ ავადმყოფობდა და გარდაიცვალა ამავე წლის 8 ივლისს, მშობლიურ სოფელ გეგელიძეებში. მეუღლე: თუნთულ მამუჭაძე-ხალვაშისა (1925). შვილები: მერი (1945), მზია (1947), ზაზა ხალვაში (1957).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A4%E1%83%A0%E1%83%98%E1%83%93%E1%83%9D%E1%83%9C_%E1%83%AE%E1%83%90%E1%83%9A%E1%83%95%E1%83%90%E1%83%A8%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/pridon-khalvashi",
+  "dateSource": "https://www.wikidata.org/wiki/Q12869998",
+  "workCount": 0,
+  "catalogCount": 519
+ },
+ {
+  "slug": "ketevan-dolidze",
+  "name": "ქეთევან დოლიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1945,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "ქეთევან (ქეთი) დოლიძე (დ. 4 დეკემბერი, 1945, თბილისი) — ქართველი თეატრისა და კინოს რეჟისორი, მსახიობი, საქართველოს ღირსების ორდენისა და (1996) თამარ მეფის ორდენის კავალერი, საქართველოს კინემატოგრაფისტთა  შემოქმედებითი კავშირის წევრი. თბილისის საპატიო მოქალაქე (2015).",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A5%E1%83%94%E1%83%97%E1%83%98_%E1%83%93%E1%83%9D%E1%83%9A%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/ketevan-dolidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q4164889",
+  "workCount": 0,
+  "catalogCount": 7
+ },
+ {
+  "slug": "keti-tutberidze",
+  "name": "ქეთი თუთბერიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": null,
+  "bioSource": null,
+  "sourceUrl": "https://poetry.ge/poets/keti-tutberidze",
+  "dateSource": null,
+  "workCount": 0,
+  "catalogCount": 41
+ },
+ {
+  "slug": "shio-aragvispireli",
+  "name": "შიო არაგვისპირელი",
+  "roles": [
+   "მწერალი"
+  ],
+  "birthYear": 1867,
+  "deathYear": 1926,
+  "status": "public-domain",
+  "period": "realism",
+  "bio": "შიო ზაქარიას ძე არაგვისპირელი (ნამდვილი გვარი დედაბრიშვილი) (დ. 16 დეკემბერი  [ძვ. სტ. 4 დეკემბერი], 1867, სოფ. ქაისხევი (ან თანდილაანთკარი), ახლანდელი დუშეთის რაიონი — გ. 2 იანვარი, 1926, თბილისი) — ქართველი მწერალი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A8%E1%83%98%E1%83%9D_%E1%83%90%E1%83%A0%E1%83%90%E1%83%92%E1%83%95%E1%83%98%E1%83%A1%E1%83%9E%E1%83%98%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/shio-aragvispireli",
+  "dateSource": "https://www.wikidata.org/wiki/Q3652010",
+  "workCount": 8,
+  "catalogCount": 8
+ },
+ {
+  "slug": "shota-iatashvili",
+  "name": "შოთა იათაშვილი",
+  "roles": [
+   "პოეტი",
+   "პროზაიკოსი"
+  ],
+  "birthYear": 1966,
+  "deathYear": null,
+  "status": "restricted",
+  "period": null,
+  "bio": "შოთა იათაშვილი (დ. 2 სექტემბერი, 1966, თბილისი) — ქართველი პოეტი, პროზაიკოსი, მთარგმნელი და არტ-კრიტიკოსი. ლიტერატურული პრემია „საბას“ ლაურეატი 2005  წელს, წლის საუკეთესო პოეტური კრებულის ნომინაციაში.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A8%E1%83%9D%E1%83%97%E1%83%90_%E1%83%98%E1%83%90%E1%83%97%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/shota-iatashvili",
+  "dateSource": "https://www.wikidata.org/wiki/Q12849619",
+  "workCount": 0,
+  "catalogCount": 95
+ },
+ {
+  "slug": "shota-nishnianidze",
+  "name": "შოთა ნიშნიანიძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1929,
+  "deathYear": 1999,
+  "status": "restricted",
+  "period": null,
+  "bio": "შოთა ნიშნიანიძე  (ოფიციალურად მამაგეიშვილი; დ. 18 მარტი, 1929, თბილისი — გ. 23 ივლისი, 1999, იქვე) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A8%E1%83%9D%E1%83%97%E1%83%90_%E1%83%9C%E1%83%98%E1%83%A8%E1%83%9C%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/shota-nishnianidze",
+  "dateSource": "https://www.wikidata.org/wiki/Q4321746",
+  "workCount": 0,
+  "catalogCount": 202
+ },
+ {
+  "slug": "shota-rustaveli",
+  "name": "შოთა რუსთაველი",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": null,
+  "deathYear": null,
+  "status": "public-domain",
+  "period": "classical",
+  "bio": "შოთა რუსთაველის ცხოვრებისა და მოღვაწეობის შესახებ ჩვენამდე თითქმის არავითარ ცნობას არ მოუღწევია. რიგი ისტორიული, ლიტერატურული და ფოლკლორული წყაროების საფუძველზე იქმნება დიდი პოეტის ცხოვრებისა და მოღვაწეობის არაერთი ვერსია. რუსთაველის ბიოგრაფიული მონაცემების დასადგენად ერთ-ერთი ძირითადი წყარო თვით მისი პოემაა.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A8%E1%83%9D%E1%83%97%E1%83%90_%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%97%E1%83%90%E1%83%95%E1%83%94%E1%83%9A%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/shota-rustaveli",
+  "dateSource": "https://www.wikidata.org/wiki/Q132984",
+  "workCount": 65,
+  "catalogCount": 65
+ },
+ {
+  "slug": "shota-chantladze",
+  "name": "შოთა ჩანტლაძე",
+  "roles": [
+   "პოეტი"
+  ],
+  "birthYear": 1928,
+  "deathYear": 1968,
+  "status": "restricted",
+  "period": null,
+  "bio": "შოთა ჩანტლაძე (დ. 13 ივნისი, 1928, ზემო აკეთი, ლანჩხუთის მუნიციპალიტეტი — გ. 29 ნოემბერი, 1968, თბილისი) — ქართველი პოეტი.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%A8%E1%83%9D%E1%83%97%E1%83%90_%E1%83%A9%E1%83%90%E1%83%9C%E1%83%A2%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/shota-chantladze",
+  "dateSource": "https://www.wikidata.org/wiki/Q12870641",
+  "workCount": 0,
+  "catalogCount": 104
+ },
+ {
+  "slug": "jansug-charkviani",
+  "name": "ჯანსუღ ჩარკვიანი",
+  "roles": [
+   "პოეტი",
+   "მწერალი"
+  ],
+  "birthYear": 1931,
+  "deathYear": 2017,
+  "status": "restricted",
+  "period": null,
+  "bio": "დაიბადა 1931 წლის 30 სექტემბერს სოფელ სურმუშში, ცაგერის რაიონი.\n\nდაამთავრა თბილისის სახელმწიფო უნივერსიტეტის ფილოლოგიის ფაკულტეტი (ჟურნალისტიკის განყოფილება) 1956 წელს.\n\nპირველი ლექსი გამოაქვეყნა 1947 წელს, პირველი წიგნი - \"ერთი ღამის სიჩუმეში\" - 1959 წელს. 1962-1963 წლებში ჟურნალ \"ცისკრის\" პასუხისმგებელი მდივანია, 1963-1967 წლებში - ჟურნალ \"დილას\" მთვარი რედაქტორი, 1967-1977 წლებში - ჟურნალ \"ცისკრის\" მთვარი რედაქტორია, შემდეგ - ჟურნალ \"დროშას\" მთვარი რედაქტორი, გამომცემლობა \"საბჭოთა საქართველოს\" დირექტორი.\n\nაღსანიშნავია პოეტის წიგნები \"რწმენის კედელი\" (1970), \"დიდი ნათელი\" (1980), \"ერთტომეული\" (1981), \"რჩეული პოემები\" (1983), \"მე და შენ\" (1984), \"არცა ვმსახურობდე სხვას\"! (1989), პუბლიცისტური წიგნი \"თავისუფლება ლომთა ხვედრია\".",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%AF%E1%83%90%E1%83%9C%E1%83%A1%E1%83%A3%E1%83%A6_%E1%83%A9%E1%83%90%E1%83%A0%E1%83%99%E1%83%95%E1%83%98%E1%83%90%E1%83%9C%E1%83%98",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/jansug-charkviani",
+  "dateSource": "https://www.wikidata.org/wiki/Q16379602",
+  "workCount": 0,
+  "catalogCount": 36
+ },
+ {
+  "slug": "jemal-karchkhadze",
+  "name": "ჯემალ ქარჩხაძე",
+  "roles": [
+   "მწერალი",
+   "დრამატურგი"
+  ],
+  "birthYear": 1936,
+  "deathYear": 1998,
+  "status": "restricted",
+  "period": null,
+  "bio": "ჯემალ ქარჩხაძე (დ. 13 მაისი, 1936, უხუთი, ვანის რაიონი — გ. 8 ნოემბერი 1998, თბილისი) — ქართველი მწერალი, დრამატურგი და ესეისტი.\n\nცნობილი გახდა მოთხრობებით და რომანებით: იგი, ქარავანი, ანტონიო და დავითი, ზებულონი, იუპიტერის სინანული, განზომილება. ამ უკანასკნელისთვის მიენიჭა სახელმწიფო პრემია. მისი თხზულებები მრავალ ენაზეა თარგმნილი, მათ შორის ინგლისურ, რუსულ, ჩეხურ, გერმანულ, შვედურ, არაბულ ენებზე.",
+  "bioSource": {
+   "name": "ვიკიპედია",
+   "url": "https://ka.wikipedia.org/wiki/%E1%83%AF%E1%83%94%E1%83%9B%E1%83%90%E1%83%9A_%E1%83%A5%E1%83%90%E1%83%A0%E1%83%A9%E1%83%AE%E1%83%90%E1%83%AB%E1%83%94",
+   "license": "CC BY-SA 4.0"
+  },
+  "sourceUrl": "https://poetry.ge/poets/jemal-karchkhadze",
+  "dateSource": "https://www.wikidata.org/wiki/Q12871591",
+  "workCount": 0,
+  "catalogCount": 13
+ }
+]

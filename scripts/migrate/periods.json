@@ -1,0 +1,122 @@
+{
+ "shota-rustaveli": {
+  "period": "classical",
+  "basis": "Medieval court poetry (12th-13th c.)"
+ },
+ "vakhtang-VI": {
+  "period": "classical",
+  "basis": "Royal court literature of the 17th-18th c."
+ },
+ "davit-guramishvili": {
+  "period": "classical",
+  "basis": "18th c., before romanticism"
+ },
+ "besarion-gabashvili": {
+  "period": "classical",
+  "basis": "18th c., before romanticism"
+ },
+ "aleksandre-chavchavadze": {
+  "period": "romanticism",
+  "basis": "Founder of Georgian romanticism"
+ },
+ "grigol-orbeliani": {
+  "period": "romanticism",
+  "basis": "Georgian romanticism"
+ },
+ "nikoloz-baratashvili": {
+  "period": "romanticism",
+  "basis": "Leading poet of Georgian romanticism"
+ },
+ "giorgi-eristavi": {
+  "period": "realism",
+  "basis": "Founder of Georgian realist drama"
+ },
+ "raphael-eristavi": {
+  "period": "realism",
+  "basis": "19th c. realist, peasant-themed poetry"
+ },
+ "ilia-chavchavadze": {
+  "period": "realism",
+  "basis": "Tergdaleulebi, critical realism"
+ },
+ "akaki-tsereteli": {
+  "period": "realism",
+  "basis": "Tergdaleulebi generation"
+ },
+ "vazha-pshavela": {
+  "period": "realism",
+  "basis": "Conventionally grouped with the late 19th c. realist period"
+ },
+ "anton-purtseladze": {
+  "period": "realism",
+  "basis": "1860s generation, realist prose"
+ },
+ "egnate-ninoshvili": {
+  "period": "realism",
+  "basis": "Social realism of the 1880s-90s"
+ },
+ "niko-lomouri": {
+  "period": "realism",
+  "basis": "Realist (narodnik) prose"
+ },
+ "davit-kldiashvili": {
+  "period": "realism",
+  "basis": "Realist prose and drama"
+ },
+ "shio-aragvispireli": {
+  "period": "realism",
+  "basis": "Psychological realist short prose around 1900"
+ },
+ "dutu-megreli": {
+  "period": "realism",
+  "basis": "Democratic realist writing around 1900"
+ },
+ "valerian-gaprindashvili": {
+  "period": "modernism",
+  "basis": "Blue Horns symbolist group"
+ },
+ "titsian-tabidze": {
+  "period": "modernism",
+  "basis": "Blue Horns symbolist group"
+ },
+ "paolo-iashvili": {
+  "period": "modernism",
+  "basis": "Blue Horns symbolist group"
+ },
+ "terenti-graneli": {
+  "period": "modernism",
+  "basis": "Modernist poetry of the 1920s"
+ },
+ "aleksandre-abasheli": {
+  "period": "modernism",
+  "basis": "Early symbolist-influenced poetry"
+ },
+ "mikheil-javakhishvili": {
+  "period": "modernism",
+  "basis": "Prose of the 1920s-30s modernist period"
+ },
+ "niko-lortkipanidze": {
+  "period": "modernism",
+  "basis": "Impressionist prose of the early 20th c."
+ },
+ "lado-asatiani": {
+  "period": "soviet",
+  "basis": "Soviet-period poet (d. 1943)"
+ },
+ "mirza-gelovani": {
+  "period": "soviet",
+  "basis": "Soviet-period war-generation poet"
+ },
+ "aleksandre-sajaia": {
+  "period": "soviet",
+  "basis": "Soviet-period war-generation poet"
+ },
+ "kote-makashvili": {
+  "period": null,
+  "basis": "Between realism and modernism, not assigned"
+ },
+ "ietim-gurji": {
+  "period": null,
+  "basis": "Urban ashug song tradition, outside these periods"
+ }
+}

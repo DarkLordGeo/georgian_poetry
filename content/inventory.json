@@ -1,0 +1,1794 @@
+{
+ "generatedAt": "2026-12-22T23:05:29+00:00",
+ "sourceSnapshotAt": "2026-12-22T22:45:09+00:00",
+ "rule": "Georgian copyright law, art. 31-34: life + 70 years from 1 January after death; public domain = died in or before 1955, confirmed by Wikidata.",
+ "totals": {
+  "sourceAuthors": 1916,
+  "sourceWorks": 41623,
+  "migrated": 1718,
+  "excluded": 31073,
+  "duplicates": 16,
+  "inaccessible": 0,
+  "bibliographicOnly": 8816
+ },
+ "authors": [
+  {
+   "slug": "achi-beridze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 83,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "akaki-surmanidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 12,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "akaki-tsereteli",
+   "status": "public-domain",
+   "reason": "Died 1915, confirmed by https://www.wikidata.org/wiki/Q379612",
+   "listed": 104,
+   "migrated": 102,
+   "excluded": 1,
+   "duplicates": 1,
+   "inaccessible": 0
+  },
+  {
+   "slug": "aleko-tskitishvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 14,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "aleksandre-abasheli",
+   "status": "public-domain",
+   "reason": "Died 1954, confirmed by https://www.wikidata.org/wiki/Q2503538",
+   "listed": 6,
+   "migrated": 6,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "aleksandre-chavchavadze",
+   "status": "public-domain",
+   "reason": "Died 1846, confirmed by https://www.wikidata.org/wiki/Q969541",
+   "listed": 32,
+   "migrated": 32,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "aleksandre-sajaia",
+   "status": "public-domain",
+   "reason": "Died 1944, confirmed by https://www.wikidata.org/wiki/Q20560676. Identified by name, occupation (Soviet-period Georgian poet) and period; the source page has no biography to cross-check",
+   "listed": 11,
+   "migrated": 11,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "aleksandre-shurgaia",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 62,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "aluda-ketelauri",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected. The name's main article is Vazha-Pshavela's poem, not this singer",
+   "listed": 14,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "ana-kalandadze",
+   "status": "restricted",
+   "reason": "Died 2008 (https://www.wikidata.org/wiki/Q3646283); protected until 2079-01-01",
+   "listed": 156,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "anton-purtseladze",
+   "status": "public-domain",
+   "reason": "Died 1913, confirmed by https://www.wikidata.org/wiki/Q4383941",
+   "listed": 3,
+   "migrated": 3,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "anzor-abesadze",
+   "status": "restricted",
+   "reason": "Died 1978 (https://www.wikidata.org/wiki/Q134294054); protected until 2049-01-01. Birth year from ka.wikipedia",
+   "listed": 5,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "archil-sulakauri",
+   "status": "restricted",
+   "reason": "Died 1997 (https://www.wikidata.org/wiki/Q11287638); protected until 2068-01-01",
+   "listed": 18,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "avtandil-gafrindashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 7,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "batu-danelia",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 60,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "beka-akhalaia",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 37,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "besarion-gabashvili",
+   "status": "public-domain",
+   "reason": "Died 1791, confirmed by https://www.wikidata.org/wiki/Q3653301",
+   "listed": 68,
+   "migrated": 68,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "besik-kharanauli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 52,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "dato-turashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 16,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "davit-guramishvili",
+   "status": "public-domain",
+   "reason": "Died 1792, confirmed by https://www.wikidata.org/wiki/Q2469968",
+   "listed": 4,
+   "migrated": 4,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "davit-kldiashvili",
+   "status": "public-domain",
+   "reason": "Died 1931, confirmed by https://www.wikidata.org/wiki/Q2478939",
+   "listed": 12,
+   "migrated": 12,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "diana-anpimiadi",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 33,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "dodo-abashidze",
+   "status": "restricted",
+   "reason": "Died 1990 (https://www.wikidata.org/wiki/Q2622599); protected until 2061-01-01",
+   "listed": 2,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "dutu-megreli",
+   "status": "public-domain",
+   "reason": "Died 1938, confirmed by https://www.wikidata.org/wiki/Q12863957",
+   "listed": 9,
+   "migrated": 9,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "egnate-ninoshvili",
+   "status": "public-domain",
+   "reason": "Died 1894, confirmed by https://www.wikidata.org/wiki/Q3653149",
+   "listed": 12,
+   "migrated": 12,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "emzar-kvitaishvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 38,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "gabriel-jabushanauri",
+   "status": "restricted",
+   "reason": "Died 1968 (https://www.wikidata.org/wiki/Q20562597); protected until 2039-01-01",
+   "listed": 79,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "galaktion-tabidze",
+   "status": "restricted",
+   "reason": "Died 1959 (https://www.wikidata.org/wiki/Q144086); protected until 2030-01-01",
+   "listed": 1602,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "gela-daiauri",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 31,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "gela-katsitadze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 5,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "genri-dolidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 51,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "gio-zedvakeli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 205,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "giorgi-arabuli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 16,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "giorgi-eristavi",
+   "status": "public-domain",
+   "reason": "Died 1864, confirmed by https://www.wikidata.org/wiki/Q3651812. Playwright Giorgi Davitis dze Eristavi; Wikidata lists 1811 and 1813, ka.wikipedia gives 1813",
+   "listed": 2,
+   "migrated": 2,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "giorgi-leonidze",
+   "status": "restricted",
+   "reason": "Died 1966 (https://www.wikidata.org/wiki/Q2669078); protected until 2037-01-01",
+   "listed": 300,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "giorgi-shalamberidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 10,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "giorgi-shatberashvili",
+   "status": "restricted",
+   "reason": "Died 1965 (https://www.wikidata.org/wiki/Q12863244); protected until 2036-01-01",
+   "listed": 117,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "giorgi-zanguri",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 44,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "givi-alkhazishvili",
+   "status": "restricted",
+   "reason": "Died 2021 (https://www.wikidata.org/wiki/Q3652728); protected until 2092-01-01",
+   "listed": 144,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "givi-avaliani",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 11,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "givi-chichinadze",
+   "status": "restricted",
+   "reason": "Died 1999 (https://www.wikidata.org/wiki/Q16366909); protected until 2070-01-01",
+   "listed": 65,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "givi-gegechkori",
+   "status": "restricted",
+   "reason": "Died 2002 (https://www.wikidata.org/wiki/Q16366896); protected until 2073-01-01",
+   "listed": 7,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "goderdzi-chokheli",
+   "status": "restricted",
+   "reason": "Died 2007 (https://www.wikidata.org/wiki/Q2639878); protected until 2078-01-01",
+   "listed": 106,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "grigol-abashidze",
+   "status": "restricted",
+   "reason": "Died 1994 (https://www.wikidata.org/wiki/Q2443650); protected until 2065-01-01",
+   "listed": 48,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "grigol-orbeliani",
+   "status": "public-domain",
+   "reason": "Died 1883, confirmed by https://www.wikidata.org/wiki/Q2642396",
+   "listed": 32,
+   "migrated": 32,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "grigol-robakidze",
+   "status": "restricted",
+   "reason": "Died 1962 (https://www.wikidata.org/wiki/Q240954); protected until 2033-01-01",
+   "listed": 94,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "grigol-tsetskhladze",
+   "status": "restricted",
+   "reason": "Died 1976 (https://www.wikidata.org/wiki/Q63439620); protected until 2047-01-01",
+   "listed": 1,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "guram-dochanashvili",
+   "status": "restricted",
+   "reason": "Died 2021 (https://www.wikidata.org/wiki/Q1253264); protected until 2092-01-01",
+   "listed": 27,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "guram-gegechkori",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 7,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "guram-jaxutashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 24,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "guram-rcheulishvili",
+   "status": "restricted",
+   "reason": "Died 1960 (https://www.wikidata.org/wiki/Q2074373); protected until 2031-01-01",
+   "listed": 167,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "ietim-gurji",
+   "status": "public-domain",
+   "reason": "Died 1940, confirmed by https://www.wikidata.org/wiki/Q2905928",
+   "listed": 8,
+   "migrated": 8,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "ilia-chavchavadze",
+   "status": "public-domain",
+   "reason": "Died 1907, confirmed by https://www.wikidata.org/wiki/Q333411",
+   "listed": 128,
+   "migrated": 109,
+   "excluded": 17,
+   "duplicates": 2,
+   "inaccessible": 0
+  },
+  {
+   "slug": "ioseb-grishashvili",
+   "status": "restricted",
+   "reason": "Died 1965 (https://www.wikidata.org/wiki/Q3651067); protected until 2036-01-01",
+   "listed": 42,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "ioseb-noneshvili",
+   "status": "restricted",
+   "reason": "Died 1980 (https://www.wikidata.org/wiki/Q12865386); protected until 2051-01-01",
+   "listed": 25,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "irakli-abashidze",
+   "status": "restricted",
+   "reason": "Died 1992 (https://www.wikidata.org/wiki/Q560280); protected until 2063-01-01",
+   "listed": 30,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "irakli-charkviani",
+   "status": "restricted",
+   "reason": "Died 2006 (https://www.wikidata.org/wiki/Q3652021); protected until 2077-01-01",
+   "listed": 44,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "irakli-deisadze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 161,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "iza-orjonikidze",
+   "status": "restricted",
+   "reason": "Died 2010 (https://www.wikidata.org/wiki/Q6101401); protected until 2081-01-01",
+   "listed": 42,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "jansug-charkviani",
+   "status": "restricted",
+   "reason": "Died 2017 (https://www.wikidata.org/wiki/Q16379602); protected until 2088-01-01",
+   "listed": 36,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "jemal-karchkhadze",
+   "status": "restricted",
+   "reason": "Died 1998 (https://www.wikidata.org/wiki/Q12871591); protected until 2069-01-01",
+   "listed": 13,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "karlo-kacharava",
+   "status": "restricted",
+   "reason": "Died 1994 (https://www.wikidata.org/wiki/Q20558965); protected until 2065-01-01",
+   "listed": 38,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "kato-javakhishvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 81,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "ketevan-dolidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 7,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "keti-tutberidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 41,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "kolau-nadiradze",
+   "status": "restricted",
+   "reason": "Died 1990 (https://www.wikidata.org/wiki/Q2028032); protected until 2061-01-01",
+   "listed": 19,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "konstantine-gamsakhurdia",
+   "status": "restricted",
+   "reason": "Died 1975 (https://www.wikidata.org/wiki/Q737874); protected until 2046-01-01",
+   "listed": 79,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "kote-makashvili",
+   "status": "public-domain",
+   "reason": "Died 1927, confirmed by https://www.wikidata.org/wiki/Q12865927",
+   "listed": 5,
+   "migrated": 5,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "lado-asatiani",
+   "status": "public-domain",
+   "reason": "Died 1943, confirmed by https://www.wikidata.org/wiki/Q2511766",
+   "listed": 117,
+   "migrated": 117,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "lasha-babilua",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 11,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "lasha-tabukashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 5,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "lela-samniashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 74,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "leo-kiacheli",
+   "status": "restricted",
+   "reason": "Died 1963 (https://www.wikidata.org/wiki/Q2081402); protected until 2034-01-01",
+   "listed": 9,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "levan-alaverdashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 18,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "lia-liqokeli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 41,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "lia-sturua",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 192,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "maia-sarishvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 38,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mari-abramishvili",
+   "status": "restricted",
+   "reason": "Died 2008 (https://www.wikidata.org/wiki/Q15223575); protected until 2079-01-01",
+   "listed": 8,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mari-chikviladze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 58,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "marijani",
+   "status": "restricted",
+   "reason": "Died 1978 (https://www.wikidata.org/wiki/Q20561031); protected until 2049-01-01",
+   "listed": 10,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "medea-kakhidze",
+   "status": "restricted",
+   "reason": "Died 2015 (https://www.wikidata.org/wiki/Q48644868); protected until 2086-01-01",
+   "listed": 17,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "merab-kostava",
+   "status": "restricted",
+   "reason": "Died 1989 (https://www.wikidata.org/wiki/Q1396698); protected until 2060-01-01",
+   "listed": 19,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "merab-sidamonidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 4,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mikheil-javakhishvili",
+   "status": "public-domain",
+   "reason": "Died 1937, confirmed by https://www.wikidata.org/wiki/Q1485988",
+   "listed": 42,
+   "migrated": 41,
+   "excluded": 0,
+   "duplicates": 1,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mikheil-kurdiani",
+   "status": "restricted",
+   "reason": "Died 2010 (https://www.wikidata.org/wiki/Q6849804); protected until 2081-01-01",
+   "listed": 24,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mikheil-kvlividze",
+   "status": "restricted",
+   "reason": "Died 2005 (https://www.wikidata.org/wiki/Q12867016); protected until 2076-01-01",
+   "listed": 28,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mindia-arabuli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 45,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mirza-gelovani",
+   "status": "public-domain",
+   "reason": "Died 1944, confirmed by https://www.wikidata.org/wiki/Q3653273",
+   "listed": 70,
+   "migrated": 69,
+   "excluded": 0,
+   "duplicates": 1,
+   "inaccessible": 0
+  },
+  {
+   "slug": "moris-potskhishvili",
+   "status": "restricted",
+   "reason": "Died 1997 (https://www.wikidata.org/wiki/Q16372713); protected until 2068-01-01. Wikidata lists 1993 and 1997, ka.wikipedia gives 1993",
+   "listed": 83,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "mukhran-machavariani",
+   "status": "restricted",
+   "reason": "Died 2010 (https://www.wikidata.org/wiki/Q2563340); protected until 2081-01-01",
+   "listed": 86,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "murman-lebanidze",
+   "status": "restricted",
+   "reason": "Died 2002 (https://www.wikidata.org/wiki/Q12867208); protected until 2073-01-01",
+   "listed": 81,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nana-kelekhidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 112,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "natia-giorgadze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 28,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "natia-natsvlishvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 25,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nato-ingorokva",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 22,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nia-abesadze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 4,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nika-cherkezishvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 81,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nika-jorjaneli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 30,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "niko-gomelauri",
+   "status": "restricted",
+   "reason": "Died 2010 (https://www.wikidata.org/wiki/Q12867565); protected until 2081-01-01",
+   "listed": 32,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "niko-lomouri",
+   "status": "public-domain",
+   "reason": "Died 1915, confirmed by https://www.wikidata.org/wiki/Q2075079",
+   "listed": 10,
+   "migrated": 10,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "niko-lortkipanidze",
+   "status": "public-domain",
+   "reason": "Died 1944, confirmed by https://www.wikidata.org/wiki/Q1694620",
+   "listed": 42,
+   "migrated": 42,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "niko-samadashvili",
+   "status": "restricted",
+   "reason": "Died 1963 (https://www.wikidata.org/wiki/Q12867571); protected until 2034-01-01",
+   "listed": 111,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nikoloz-baratashvili",
+   "status": "public-domain",
+   "reason": "Died 1845, confirmed by https://www.wikidata.org/wiki/Q560238",
+   "listed": 41,
+   "migrated": 41,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nikoloz-totogashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 45,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nino-kadagidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected. Wikidata match is a jurist, not confirmed to be this poet",
+   "listed": 24,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nodar-dumbadze",
+   "status": "restricted",
+   "reason": "Died 1984 (https://www.wikidata.org/wiki/Q447367); protected until 2055-01-01",
+   "listed": 108,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "nukri-bereteli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 80,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "otar-chiladze",
+   "status": "restricted",
+   "reason": "Died 2009 (https://www.wikidata.org/wiki/Q983226); protected until 2080-01-01",
+   "listed": 260,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "otar-ramishvili",
+   "status": "restricted",
+   "reason": "Died 2011 (https://www.wikidata.org/wiki/Q16373694); protected until 2082-01-01",
+   "listed": 8,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "paata-chokheli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 5,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "paolo-iashvili",
+   "status": "public-domain",
+   "reason": "Died 1937, confirmed by https://www.wikidata.org/wiki/Q2669133",
+   "listed": 50,
+   "migrated": 49,
+   "excluded": 0,
+   "duplicates": 1,
+   "inaccessible": 0
+  },
+  {
+   "slug": "pridon-khalvashi",
+   "status": "restricted",
+   "reason": "Died 2010 (https://www.wikidata.org/wiki/Q12869998); protected until 2081-01-01",
+   "listed": 519,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "raphael-eristavi",
+   "status": "public-domain",
+   "reason": "Died 1901, confirmed by https://www.wikidata.org/wiki/Q3651082",
+   "listed": 92,
+   "migrated": 92,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "rati-amaglobeli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 74,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "revaz-amashukeli",
+   "status": "restricted",
+   "reason": "Died 2022 (https://www.wikidata.org/wiki/Q12868317); protected until 2093-01-01",
+   "listed": 17,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "rezo-getiashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 77,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "rita-uchava",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 2,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "robert-meskhi",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 289,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "roin-abuselidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 155,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "salome-benidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 59,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "sandro-abashidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 1,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "sasha-gvelesiani",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 3,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "shio-aragvispireli",
+   "status": "public-domain",
+   "reason": "Died 1926, confirmed by https://www.wikidata.org/wiki/Q3652010",
+   "listed": 8,
+   "migrated": 8,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "shota-chantladze",
+   "status": "restricted",
+   "reason": "Died 1968 (https://www.wikidata.org/wiki/Q12870641); protected until 2039-01-01",
+   "listed": 104,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "shota-iatashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 95,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "shota-nishnianidze",
+   "status": "restricted",
+   "reason": "Died 1999 (https://www.wikidata.org/wiki/Q4321746); protected until 2070-01-01",
+   "listed": 202,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "shota-rustaveli",
+   "status": "public-domain",
+   "reason": "Died 1216, confirmed by https://www.wikidata.org/wiki/Q132984. Lived in the 12th-13th centuries; exact years are unknown",
+   "listed": 65,
+   "migrated": 65,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "simon-chikovani",
+   "status": "restricted",
+   "reason": "Died 1966 (https://www.wikidata.org/wiki/Q2497081); protected until 2037-01-01",
+   "listed": 36,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "soso-abashidze",
+   "status": "restricted",
+   "reason": "Died 2013 (https://www.wikidata.org/wiki/Q127686399); protected until 2084-01-01",
+   "listed": 6,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "sulkhan-abdaladze",
+   "status": "restricted",
+   "reason": "Died 1988 (https://www.wikidata.org/wiki/Q63862379); protected until 2059-01-01",
+   "listed": 2,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tamar-rukhadze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 24,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tamaz-badzagua",
+   "status": "restricted",
+   "reason": "Died 1987 (https://www.wikidata.org/wiki/Q14916614); protected until 2058-01-01",
+   "listed": 56,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tamaz-chiladze",
+   "status": "restricted",
+   "reason": "Died 2018 (https://www.wikidata.org/wiki/Q3646760); protected until 2089-01-01",
+   "listed": 59,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tamaz-chkhenkeli",
+   "status": "restricted",
+   "reason": "Died 2010 (https://www.wikidata.org/wiki/Q16369838); protected until 2081-01-01",
+   "listed": 9,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tariel-chanturia",
+   "status": "restricted",
+   "reason": "Died 2026 (https://www.wikidata.org/wiki/Q12869602); protected until 2097-01-01",
+   "listed": 139,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tariel-kharkhelauri",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 137,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tea-topuria",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 37,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "temur-eliava",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 41,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "terenti-graneli",
+   "status": "public-domain",
+   "reason": "Died 1934, confirmed by https://www.wikidata.org/wiki/Q3651423",
+   "listed": 388,
+   "migrated": 381,
+   "excluded": 0,
+   "duplicates": 7,
+   "inaccessible": 0
+  },
+  {
+   "slug": "titsian-tabidze",
+   "status": "public-domain",
+   "reason": "Died 1937, confirmed by https://www.wikidata.org/wiki/Q144077",
+   "listed": 112,
+   "migrated": 112,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "tornike-narozauli",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 53,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "vakhtang-vi",
+   "status": "public-domain",
+   "reason": "Died 1737, confirmed by https://www.wikidata.org/wiki/Q878819",
+   "listed": 16,
+   "migrated": 16,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "vakhushti-kotetishvili",
+   "status": "restricted",
+   "reason": "Died 2008 (https://www.wikidata.org/wiki/Q16369109); protected until 2079-01-01",
+   "listed": 53,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "valerian-gaprindashvili",
+   "status": "public-domain",
+   "reason": "Died 1941, confirmed by https://www.wikidata.org/wiki/Q2029416",
+   "listed": 52,
+   "migrated": 52,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "vasil-beselia",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 49,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "vazha-otarashvili",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 19,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "vazha-pshavela",
+   "status": "public-domain",
+   "reason": "Died 1915, confirmed by https://www.wikidata.org/wiki/Q317040",
+   "listed": 212,
+   "migrated": 208,
+   "excluded": 1,
+   "duplicates": 3,
+   "inaccessible": 0
+  },
+  {
+   "slug": "zaal-ebanoidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 41,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "zaur-bolkvadze",
+   "status": "restricted",
+   "reason": "Died 1997 (https://www.wikidata.org/wiki/Q16369272); protected until 2068-01-01",
+   "listed": 107,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "zaza-tvaradze",
+   "status": "restricted",
+   "reason": "Died 2007 (https://www.wikidata.org/wiki/Q12864547); protected until 2078-01-01",
+   "listed": 26,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "zura-melikidze",
+   "status": "restricted",
+   "reason": "No confirmed death date; treated as protected",
+   "listed": 5,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  },
+  {
+   "slug": "zurab-gorgiladze",
+   "status": "restricted",
+   "reason": "Died 2006 (https://www.wikidata.org/wiki/Q12864805); protected until 2077-01-01",
+   "listed": 66,
+   "migrated": 0,
+   "excluded": 0,
+   "duplicates": 0,
+   "inaccessible": 0
+  }
+ ],
+ "items": [
+  {
+   "author": "akaki-tsereteli",
+   "title": "ნატვრა",
+   "sourceUrl": "https://poetry.ge/poets/akaki-tsereteli/poems/473.natvra.htm",
+   "outcome": "duplicate",
+   "reason": "Same text as \"natvra\""
+  },
+  {
+   "author": "akaki-tsereteli",
+   "title": "აკაკი წერეთლის უკანასკნელი სურვილი",
+   "sourceUrl": "https://poetry.ge/poets/akaki-tsereteli/creation/p-akaki-weretlis-ukanaskneli-survili",
+   "outcome": "excluded",
+   "reason": "The author's will wrapped in an introduction by an unidentified modern editor"
+  },
+  {
+   "author": "vazha-pshavela",
+   "title": "არწივი",
+   "sourceUrl": "https://poetry.ge/poets/vazha-pshavela/poems/h-arwivi",
+   "outcome": "duplicate",
+   "reason": "Same text as \"kai-kma\""
+  },
+  {
+   "author": "vazha-pshavela",
+   "title": "მთაო,რად აგრე ...",
+   "sourceUrl": "https://poetry.ge/poets/vazha-pshavela/poems/23-mtaorad-agre",
+   "outcome": "duplicate",
+   "reason": "Same text as \"mta-da-bari\""
+  },
+  {
+   "author": "vazha-pshavela",
+   "title": "ჩემი ვედრება",
+   "sourceUrl": "https://poetry.ge/poets/vazha-pshavela/childish/1n-chemi-vedreba",
+   "outcome": "duplicate",
+   "reason": "Same text as \"chemi-vedreba\""
+  },
+  {
+   "author": "vazha-pshavela",
+   "title": "ვაჟა ფშაველას უცნობი წერილი",
+   "sourceUrl": "https://poetry.ge/poets/vazha-pshavela/letter/1x-vaja-fshavelas-ucnobi-werili",
+   "outcome": "excluded",
+   "reason": "\"Unknown letter\": first publication not established; a recent first publication would carry its own 25-year right (art. 32(6))"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "ილიას სურათზე",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/poems/1e-giorgi-leonizis-dawerili-leqsi-ilias-suratze",
+   "outcome": "excluded",
+   "reason": "Poem by Giorgi Leonidze (d. 1966), protected"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "მეფე დიმიტრი თავდადებული (თავი ოცდამერვე)",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/poems/2w-mefe-dimitri-tavdadebuli-tavi-ocdamerve",
+   "outcome": "duplicate",
+   "reason": "Same text as \"mefe-dimitri-tavdadebuli-tavi-ocdamerve\""
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "მეფე დიმიტრი თავდადებული (თავი ოცდამერვე)",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/poems/2x-mefe-dimitri-tavdadebuli-tavi-ocdamerve",
+   "outcome": "duplicate",
+   "reason": "Same text as \"mefe-dimitri-tavdadebuli-tavi-ocdamerve\""
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "მუხრან მაჭავარიანი – ილია",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/poems/1b-muxran-machavarianis-leqsi-ilia-chavchavadzeze",
+   "outcome": "excluded",
+   "reason": "Poem by Mukhran Machavariani (d. 2010), protected"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "სამოცი წლისთავზე (ილიას)",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/poems/1d-irakli-abashize-leqsi-ilias-samoci-wlistavze",
+   "outcome": "excluded",
+   "reason": "Poem by Irakli Abashidze (d. 1992), protected"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "“ილიას უმასშტაბობა ანუ ”პეტრე”, როგორც ქართული ფენომენი”",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/1a-natalia-qadagizis-ilias-umasshtaboba-anu-petre-rogorc-qartveli-fenomeni",
+   "outcome": "excluded",
+   "reason": "Not by the section author: essay by Natalia Kadagidze"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "ბავშვობა და სიყმაწვილე(ილია ჭავჭავაძის)",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/s-bavshvoba-da-siymawvile-ilia-chavchavadzis",
+   "outcome": "excluded",
+   "reason": "Not by the section author: modern biographical article, writer not named"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "დიდი ილია",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/15-nodar-dumbazis-sityva-ilias-gvamtan-didi-ilia",
+   "outcome": "excluded",
+   "reason": "Not by the section author: speech by Nodar Dumbadze (d. 1984)"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "ილია და ოლღა გურამიშვილი",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/1c-ilia-da-olga-guramishvili",
+   "outcome": "excluded",
+   "reason": "Not by the section author: modern biographical article, writer not named"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "ილია ისტორიული კონტექსტი და პიროვნება",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/17-zaza-firalishvilis-ilia-istoriuli-konteqsti-da-pirovneba",
+   "outcome": "excluded",
+   "reason": "Not by the section author: essay by Zaza Piralishvili"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "ილია ჭავჭავაძე და ახალი აზროვნება",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/16-guram-tevzadzis-ilia-chavchavaze-da-axali-azrovneba",
+   "outcome": "excluded",
+   "reason": "Not by the section author: essay by Guram Tevzadze"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "იონა მეუნარგიას სიტყვა ილიას დასაფლავებაზე",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/11-iona-meunargias-sityva-ilias-dasaflavebaze",
+   "outcome": "excluded",
+   "reason": "Not by the section author: speech by Iona Meunargia"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "სიტყვა წარმოთქმული ილია მართლის ცხედრის წინაშე",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/z-sityva-warmotqmuli-ilia-martlis-cxedris-winashe-ambrosi-xelaiasgan",
+   "outcome": "excluded",
+   "reason": "Not by the section author: speech by Ambrosi Khelaia"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "ტიციან ტაბიძე-''ილია ჭავჭავაძე'' (ნაწყვეტი)",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/13-tician-tabize-ilia-chavchavazis-shesaxeb-nawyveti",
+   "outcome": "excluded",
+   "reason": "Not by the section author: essay by Titsian Tabidze"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "უტიფარი ხარ ბერბიჭაშვილო",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/18-varlam-ziziguris-utifari-xar-berbichashvilo",
+   "outcome": "excluded",
+   "reason": "Not by the section author: text by Varlam Dzidziguri"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "შურის ძიება ისტორიისა",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/10-shuris-zieba-istoriisa-iakob-gogebashvilis-sityva-ilia-chavchavazis-cxedartan",
+   "outcome": "excluded",
+   "reason": "Not by the section author: speech by Iakob Gogebashvili"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "ჩვენ უნდა ვსდიოთ ახლა სხვა ვარსკვლავს",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/19-otar-chilaze-chven-unda-vsdiot-axla-sxva-varskvlas",
+   "outcome": "excluded",
+   "reason": "Not by the section author: essay by Otar Chiladze (d. 2009)"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "წერილი ილიას მკვლელობაზე",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/12-werili-ilias-mkvlelobaze-mixeil-weretlis",
+   "outcome": "excluded",
+   "reason": "Not by the section author: letter by Mikheil Tsereteli"
+  },
+  {
+   "author": "ilia-chavchavadze",
+   "title": "წიწამურის მიწა",
+   "sourceUrl": "https://poetry.ge/poets/ilia-chavchavadze/creation/14-levan-gotua-wiwamuris-miwa-ilia-chavchavazis-shesaxeb",
+   "outcome": "excluded",
+   "reason": "Not by the section author: text by Levan Gotua"
+  },
+  {
+   "author": "mirza-gelovani",
+   "title": "შენობა ვერ გასწიეს, თუმცა ბევრი მოვიდა",
+   "sourceUrl": "https://poetry.ge/poets/mirza-gelovani/poems/8646.shenoba-ver-gaswies-tumca-bevri-movida.htm",
+   "outcome": "duplicate",
+   "reason": "Same text as \"axlac-shua-gameshi\""
+  },
+  {
+   "author": "mikheil-javakhishvili",
+   "title": "პაპა დიმო (თავი მეხუთე)",
+   "sourceUrl": "https://poetry.ge/poets/mikheil-javakhishvili/prose/c-papa-dimo-tavi-mexute",
+   "outcome": "duplicate",
+   "reason": "Same text as \"papa-dimo-tavi-meeqvse\""
+  },
+  {
+   "author": "paolo-iashvili",
+   "title": "მე და კატა",
+   "sourceUrl": "https://poetry.ge/poets/paolo-iashvili/poems/924.me-da-kata.htm",
+   "outcome": "duplicate",
+   "reason": "Same text as \"koveltvis-maisshi\""
+  },
+  {
+   "author": "terenti-graneli",
+   "title": "(***უკვე გაყვითლდა...)",
+   "sourceUrl": "https://poetry.ge/poets/terenti-graneli/poems/a-ukve-gakvitlda",
+   "outcome": "duplicate",
+   "reason": "Same text as \"ukve-gakvitlda-soflis\""
+  },
+  {
+   "author": "terenti-graneli",
+   "title": "გარშემო დგება მზიანი სივრცე",
+   "sourceUrl": "https://poetry.ge/poets/terenti-graneli/poems/7101.garshemo-dgeba-mziani-sivrtse.htm",
+   "outcome": "duplicate",
+   "reason": "Same text as \"garshemo-dgeba-mziani-sivrce\""
+  },
+  {
+   "author": "terenti-graneli",
+   "title": "გარშემო ზამთრის თეთრი არეა",
+   "sourceUrl": "https://poetry.ge/poets/terenti-graneli/poems/65-garshemo-zamtris-tetri-area",
+   "outcome": "duplicate",
+   "reason": "Same text as \"garshemo-zamtris\""
+  },
+  {
+   "author": "terenti-graneli",
+   "title": "თეთრი დღეები ჩემს წინ ქრებიან",
+   "sourceUrl": "https://poetry.ge/poets/terenti-graneli/poems/4d-tetri-dgeebi-chems-win-qrebian",
+   "outcome": "duplicate",
+   "reason": "Same text as \"mival-sxva-dgea-guls-amovitan\""
+  },
+  {
+   "author": "terenti-graneli",
+   "title": "მთვარიანი ღამის ორი საათია",
+   "sourceUrl": "https://poetry.ge/poets/terenti-graneli/poems/7098.mtvariani-ghamis-ori-saatia.htm",
+   "outcome": "duplicate",
+   "reason": "Same text as \"isev-sishore\""
+  },
+  {
+   "author": "terenti-graneli",
+   "title": "ქრიან ფიქრები თეთრი და შავი",
+   "sourceUrl": "https://poetry.ge/poets/terenti-graneli/poems/18-qrian-fiqrebi-tetri-da-shavi",
+   "outcome": "duplicate",
+   "reason": "Same text as \"sasaxlis-bagi\""
+  },
+  {
+   "author": "terenti-graneli",
+   "title": "შენთვის მზე ჩაქრა,შენთვის ქარია",
+   "sourceUrl": "https://poetry.ge/poets/terenti-graneli/poems/c-shentvis-mze-chaqra",
+   "outcome": "duplicate",
+   "reason": "Same text as \"game-tvalebshi\""
+  }
+ ],
+ "userAccounts": {
+  "count": 1764,
+  "works": 31054,
+  "reason": "Living contributors; the sharing notice on their pages is not a clear republication licence. Counted in totals.excluded.",
+  "noticeSample": {
+   "sampled": 38,
+   "shareWithCredit": 36,
+   "contactAuthor": 2,
+   "text": "შეგიძლიათ გააზიაროთ მასალა, თუ მიუთითებთ ავტორს."
+  }
+ }
+}
