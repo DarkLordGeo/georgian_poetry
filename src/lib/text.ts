@@ -107,6 +107,34 @@ export function stanzas(text: string): string[][] {
   return out;
 }
 
+const ENDS_SENTENCE = /[.!?…:;»“”"')*\]]$|[-–—]$/;
+
+/**
+ * Groups the lines of a prose block into paragraphs. Normally each line is one, but some source
+ * texts were hard-wrapped mid-sentence; there, a full-width line without closing punctuation
+ * runs on into the next. Only the layout changes, never the text.
+ */
+export function paragraphs(text: string): (block: string[]) => string[][] {
+  const lines = text.split("\n").map((l) => l.trim()).filter(Boolean);
+  const open = lines.filter((l) => !ENDS_SENTENCE.test(l));
+  const lengths = open.map((l) => l.length).sort((a, b) => a - b);
+  const typical = lengths[Math.floor(lengths.length / 2)] ?? 0;
+  const wrapped = lines.length > 8 && open.length / lines.length > 0.3 && typical >= 45;
+  return (block) => {
+    const out: string[][] = [];
+    let run: string[] = [];
+    for (const line of block) {
+      run.push(line);
+      const l = line.trim();
+      if (wrapped && !ENDS_SENTENCE.test(l) && l.length >= typical * 0.6) continue;
+      out.push(run);
+      run = [];
+    }
+    if (run.length) out.push(run);
+    return out;
+  };
+}
+
 /** Opening words for descriptions, cut at a word boundary. */
 export function excerpt(text: string, max = 155): string {
   const flat = text.replace(/[\u00ad\u200b]/g, "").replace(/\s+/g, " ").trim();

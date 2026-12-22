@@ -6,6 +6,7 @@ import { fold } from "@/lib/text";
 export interface TitleItem {
   title: string;
   href: string;
+  note?: string;
 }
 export interface TitleGroup {
   id: string;
@@ -42,7 +43,7 @@ export function TitleList({ groups, external = false }: { groups: TitleGroup[]; 
                 {external ? (
                   <a href={i.href} rel="noopener">{i.title}</a>
                 ) : (
-                  <Link href={i.href} prefetch={false}>{i.title}</Link>
+                  <Link href={i.href} prefetch={false}>{i.title}{i.note && <span className="note">{i.note}</span>}</Link>
                 )}
               </li>
             ))}

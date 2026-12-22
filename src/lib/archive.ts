@@ -1,7 +1,7 @@
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { compareKa, fold, orderChapters, workHref } from "./text";
+import { compareKa, excerpt, fold, orderChapters, workHref } from "./text";
 import type { Author, CatalogEntry, Genre, Inventory, Work, WorkRef } from "./types";
 
 const ROOT = path.join(process.cwd(), "content");
@@ -40,6 +40,21 @@ export function getWorks(author: string): Work[] {
 export const getWork = (author: string, slug: string) =>
   getWorks(author).find((w) => w.slug === slug);
 
+const repeated = new Map<string, Set<string>>();
+/** The opening line of a work that shares its title with another by the same author. */
+export function getNote(author: string, work: Work): string | undefined {
+  let titles = repeated.get(author);
+  if (!titles) {
+    const seen = new Set<string>();
+    titles = new Set();
+    for (const w of getWorks(author)) (seen.has(fold(w.title)) ? titles : seen).add(fold(w.title));
+    repeated.set(author, titles);
+  }
+  if (!titles.has(fold(work.title))) return undefined;
+  const line = work.text.split("\n").find((l) => l.trim() && fold(l) !== fold(work.title));
+  return line && excerpt(line, 60);
+}
+
 export function getCatalog(author: string): CatalogEntry[] {
   return getAuthor(author) ? read<CatalogEntry[]>(`catalog/${author}.json`, []) : [];
 }
@@ -58,6 +73,7 @@ export const getAllRefs = once(() =>
           author: a.slug,
           authorName: a.name,
           period: a.period,
+          note: getNote(a.slug, w),
         }),
       ),
     )
@@ -137,14 +153,16 @@ export function search(query: string, limit: number): SearchResults | null {
   const rank = (s: string) => (s === q ? 0 : s.startsWith(q) ? 1 : s.includes(q) ? 2 : 3);
 
   const authors = getAuthors()
-    .filter((a) => all(fold(a.name)) || all(a.slug.replace(/-/g, " ")))
+    .filter((a) => all(fold(a.name)) || (words.every((w) => w.length > 1) && all(a.slug.replace(/-/g, " "))))
     .sort((a, b) => b.workCount - a.workCount);
 
+  // Latin letters are read as a transliteration and compared with the page address.
+  const latin = words.every((w) => w.length > 1);
   const titles: Doc[] = [];
   const texts: Doc[] = [];
   for (const d of docs()) {
     const withAuthor = `${d.title} ${fold(d.ref.authorName)}`;
-    if (all(d.title) || all(d.slug) || (all(withAuthor) && words.some((w) => starts(d.title, w)))) titles.push(d);
+    if (all(d.title) || (latin && all(d.slug)) || (all(withAuthor) && words.some((w) => starts(d.title, w)))) titles.push(d);
     else if (words.every((w) => starts(d.text, w))) texts.push(d);
   }
   titles.sort((a, b) => rank(a.title) - rank(b.title));

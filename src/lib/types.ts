@@ -41,6 +41,8 @@ export interface WorkRef {
   author: string;
   authorName: string;
   period: Period | null;
+  /** Opening line, set only when the author has several works with this title. */
+  note?: string;
 }
 
 export interface Inventory {

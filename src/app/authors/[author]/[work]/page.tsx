@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Fragment } from "react";
 import { JsonLd, breadcrumbs } from "@/components/JsonLd";
 import { WorkActions } from "@/components/WorkActions";
-import { getAuthor, getOpenAuthors, getWork, getWorks } from "@/lib/archive";
+import { getAuthor, getNote, getOpenAuthors, getWork, getWorks } from "@/lib/archive";
 import { site } from "@/lib/site";
-import { GENRES, PERIODS, excerpt, isVerse, lifespan, stanzas, workHref } from "@/lib/text";
+import { GENRES, PERIODS, excerpt, isVerse, lifespan, paragraphs, stanzas, workHref } from "@/lib/text";
 
 type Props = { params: Promise<{ author: string; work: string }> };
 
@@ -20,11 +21,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!a || !w) return {};
   const canonical = workHref(author, work);
   const description = excerpt(w.text);
+  const note = getNote(author, w);
+  const title = `${w.title}${note ? ` („${note}“)` : ""}, ${a.name}`;
   return {
-    title: `${w.title}, ${a.name}`,
+    title,
     description,
     alternates: { canonical },
-    openGraph: { type: "article", title: `${w.title}, ${a.name}`, description, url: canonical, images: ["/og.png"] },
+    openGraph: { type: "article", title, description, url: canonical, images: ["/og.png"] },
   };
 }
 
@@ -34,6 +37,7 @@ export default async function WorkPage({ params }: Props) {
   const w = getWork(author, work);
   if (!a || !w) notFound();
   const verse = isVerse(w.genre, w.text);
+  const toParagraphs = paragraphs(w.text);
   const siblings = getWorks(author).filter((x) => x.genre === w.genre);
   const i = siblings.indexOf(w);
   const prev = siblings[i - 1];
@@ -65,7 +69,13 @@ export default async function WorkPage({ params }: Props) {
                   {s.map((l, n) => <span key={n} data-line="" className="line">{l}</span>)}
                 </p>
               ) : (
-                s.map((l, n) => <p key={`${k}-${n}`}>{l}</p>)
+                <p key={k}>
+                  {toParagraphs(s).map((run, n) => (
+                    <span key={n} className="para">
+                      {run.map((l, m) => <Fragment key={m}>{m > 0 && " "}<span data-line="">{l}</span></Fragment>)}
+                    </span>
+                  ))}
+                </p>
               ),
             )}
           </div>

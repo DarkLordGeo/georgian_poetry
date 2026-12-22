@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd, breadcrumbs } from "@/components/JsonLd";
 import { TitleList, type TitleGroup } from "@/components/TitleList";
-import { getAuthor, getAuthors, getCatalog, getOpenAuthors, getWorks } from "@/lib/archive";
+import { getAuthor, getAuthors, getCatalog, getNote, getOpenAuthors, getWorks } from "@/lib/archive";
 import { site } from "@/lib/site";
 import { GENRES, GENRE_ORDER, PERIODS, excerpt, lifespan, workHref } from "@/lib/text";
 
@@ -31,8 +31,8 @@ export default async function AuthorPage({ params }: Props) {
   if (!a) notFound();
   const open = a.workCount > 0;
   const items = open
-    ? getWorks(a.slug).map((w) => ({ genre: w.genre, title: w.title, href: workHref(a.slug, w.slug) }))
-    : getCatalog(a.slug).map((c) => ({ genre: c.genre, title: c.title, href: c.sourceUrl }));
+    ? getWorks(a.slug).map((w) => ({ genre: w.genre, title: w.title, href: workHref(a.slug, w.slug), note: getNote(a.slug, w) }))
+    : getCatalog(a.slug).map((c) => ({ genre: c.genre, title: c.title, href: c.sourceUrl, note: undefined }));
   const groups: TitleGroup[] = GENRE_ORDER.map((g) => ({
     id: g, name: GENRES[g].many, items: items.filter((i) => i.genre === g),
   })).filter((g) => g.items.length);

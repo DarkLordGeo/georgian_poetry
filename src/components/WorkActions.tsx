@@ -38,10 +38,7 @@ export function WorkActions({ title, author, copyLabel }: Props) {
     // The rendered text is the source of truth, so long prose is not shipped to the browser twice.
     const blocks = [...document.querySelectorAll<HTMLElement>("[data-text] > p")];
     const body = blocks
-      .map((p) => {
-        const lines = p.querySelectorAll<HTMLElement>("[data-line]");
-        return lines.length ? [...lines].map((l) => l.textContent).join("\n") : p.textContent;
-      })
+      .map((p) => [...p.querySelectorAll("[data-line]")].map((l) => l.textContent).join("\n"))
       .join("\n\n");
     const ok = await writeClipboard(`${title}\n${author}\n\n${body}\n\n${location.origin}${location.pathname}`);
     say(ok ? "ტექსტი დაკოპირდა" : "კოპირება ვერ მოხერხდა. მონიშნეთ ტექსტი ხელით");
@@ -60,8 +57,12 @@ export function WorkActions({ title, author, copyLabel }: Props) {
     say((await writeClipboard(url)) ? "ბმული დაკოპირდა" : "დააკოპირეთ ბმული მისამართის ველიდან");
   }
 
+  // The pressed button is hidden by the switch, so focus moves to the one that replaces it.
   function setReading(on: boolean) {
-    document.documentElement.toggleAttribute("data-reading", on);
+    const root = document.documentElement;
+    if (root.hasAttribute("data-reading") === on) return;
+    root.toggleAttribute("data-reading", on);
+    document.querySelector<HTMLElement>(on ? ".reading-off" : ".reading-on")?.focus({ preventScroll: on });
     if (on) window.scrollTo({ top: 0 });
   }
   useEffect(() => {

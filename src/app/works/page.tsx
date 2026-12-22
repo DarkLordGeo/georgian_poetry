@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { getAllRefs } from "@/lib/archive";
 import { ALPHABET, GENRES, GENRE_ORDER, PERIODS, PERIOD_ORDER, initial, num, workHref } from "@/lib/text";
 import type { Genre, Period } from "@/lib/types";
@@ -14,8 +15,8 @@ function parse(s: Search) {
   const period = one(s.period);
   const letter = one(s.letter);
   return {
-    genre: (genre in GENRES ? genre : "") as Genre | "",
-    period: (period in PERIODS ? period : "") as Period | "",
+    genre: (Object.hasOwn(GENRES, genre) ? genre : "") as Genre | "",
+    period: (Object.hasOwn(PERIODS, period) ? period : "") as Period | "",
     letter: ALPHABET.includes(letter) ? letter : "",
     page: Math.max(1, Number.parseInt(one(s.page), 10) || 1),
   };
@@ -30,28 +31,32 @@ function href(f: Filter, change: Partial<Filter>) {
   if (n.page > 1) p.set("page", String(n.page));
   return `/works${p.size ? `?${p}` : ""}`;
 }
+const inScope = (f: Filter) =>
+  getAllRefs().filter((r) => (!f.genre || r.genre === f.genre) && (!f.period || r.period === f.period));
 const heading = (f: Filter) =>
   [f.genre && GENRES[f.genre].many, f.period && PERIODS[f.period].name].filter(Boolean).join(", ") || "ნაწარმოებები";
 
 export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
   const f = parse(await searchParams);
+  const total = inScope(f).length;
   return {
     title: f.page > 1 ? `${heading(f)}, გვერდი ${f.page}` : heading(f),
-    description: `${heading(f)}: ქართული კლასიკის სრული ტექსტები ანბანური რიგით.`,
+    description: `${heading(f)}: ქართული კლასიკის ${num(total)} სრული ტექსტი ანბანური რიგით.${f.page > 1 ? ` გვერდი ${f.page}.` : ""}`,
     alternates: { canonical: href(f, { page: f.page }) },
     // Letter views repeat the main lists, so only the lists themselves are indexed.
-    ...(f.letter && { robots: { index: false, follow: true } }),
+    ...((f.letter || !total) && { robots: { index: false, follow: true } }),
   };
 }
 
 export default async function WorksPage({ searchParams }: Props) {
   const f = parse(await searchParams);
   const all = getAllRefs();
-  const scope = all.filter((r) => (!f.genre || r.genre === f.genre) && (!f.period || r.period === f.period));
+  const scope = inScope(f);
   const letters = new Set(scope.map((r) => initial(r.title)));
   const list = f.letter ? scope.filter((r) => initial(r.title) === f.letter) : scope;
   const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
-  const page = Math.min(f.page, pages);
+  const page = f.page;
+  if (page > pages) notFound();
   const genres = GENRE_ORDER.filter((g) => all.some((r) => r.genre === g));
   const periods = PERIOD_ORDER.filter((p) => all.some((r) => r.period === p));
 
@@ -94,7 +99,7 @@ export default async function WorksPage({ searchParams }: Props) {
               {list.slice((page - 1) * PER_PAGE, page * PER_PAGE).map((r) => (
                 <li key={`${r.author}/${r.slug}`}>
                   <Link href={workHref(r.author, r.slug)} className="row" prefetch={false}>
-                    <span className="row-title">{r.title}</span>
+                    <span className="row-title">{r.title}{r.note && <span className="note">{r.note}</span>}</span>
                     <span className="row-end">{r.authorName}</span>
                   </Link>
                 </li>
