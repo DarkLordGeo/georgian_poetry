@@ -4,13 +4,15 @@ import { notFound } from "next/navigation";
 import { Fragment } from "react";
 import { JsonLd, breadcrumbs } from "@/components/JsonLd";
 import { WorkActions } from "@/components/WorkActions";
-import { getAuthor, getNote, getOpenAuthors, getWork, getWorks } from "@/lib/archive";
+import { getAuthor, getCatalog, getCatalogEntry, getNote, getOpenAuthors, getWork, getWorks } from "@/lib/archive";
 import { site } from "@/lib/site";
+import type { Author, CatalogEntry } from "@/lib/types";
 import { GENRES, PERIODS, excerpt, isVerse, lifespan, paragraphs, stanzas, workHref } from "@/lib/text";
 
 type Props = { params: Promise<{ author: string; work: string }> };
 
-export const dynamicParams = false;
+// Published works are built ahead; title-only pages are rendered on first visit and then cached.
+export const revalidate = 86400;
 export const generateStaticParams = () =>
   getOpenAuthors().flatMap((a) => getWorks(a.slug).map((w) => ({ author: a.slug, work: w.slug })));
 
@@ -18,6 +20,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { author, work } = await params;
   const a = getAuthor(author);
   const w = getWork(author, work);
+  const entry = !w && a ? getCatalogEntry(author, work) : undefined;
+  if (a && entry) {
+    return {
+      title: `${entry.title}, ${a.name}`,
+      description: `${a.name}, „${entry.title}“ (${GENRES[entry.genre].one}). ტექსტი ჯერ არ არის გამოქვეყნებული.`,
+      robots: { index: false, follow: true },
+    };
+  }
   if (!a || !w) return {};
   const canonical = workHref(author, work);
   const description = excerpt(w.text);
@@ -35,7 +45,12 @@ export default async function WorkPage({ params }: Props) {
   const { author, work } = await params;
   const a = getAuthor(author);
   const w = getWork(author, work);
-  if (!a || !w) notFound();
+  if (!a) notFound();
+  if (!w) {
+    const entry = getCatalogEntry(author, work);
+    if (!entry) notFound();
+    return <TitleOnly a={a} entry={entry} />;
+  }
   const verse = isVerse(w.genre, w.text);
   const siblings = getWorks(author).filter((x) => x.genre === w.genre);
   const i = siblings.indexOf(w);
@@ -94,6 +109,39 @@ export default async function WorkPage({ params }: Props) {
                 {more.map((x) => <li key={x.slug}><Link href={workHref(author, x.slug)}>{x.title}</Link></li>)}
               </ul>
             </section>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
+
+function TitleOnly({ a, entry }: { a: Author; entry: CatalogEntry }) {
+  const list = getCatalog(a.slug).filter((c) => c.genre === entry.genre);
+  const i = list.indexOf(entry);
+  const prev = list[i - 1];
+  const next = list[i + 1];
+  return (
+    <article className="wrap page work">
+      <div className="spread">
+        <div className="margin-col work-by">
+          <p className="lead-author"><Link href={`/authors/${a.slug}`}>{a.name}</Link></p>
+          <p className="muted">{lifespan(a)}</p>
+        </div>
+        <div className="main-col">
+          <h1 className={entry.title.length > 40 ? "work-title long" : "work-title"}>{entry.title}</h1>
+          <p className="notice">
+            ამ ნაწარმოების ტექსტი აქ ჯერ არ ქვეყნდება: საჭიროა ავტორის ან უფლებამონაცვლის ნებართვა.
+          </p>
+          <dl className="colophon">
+            <div><dt>ჟანრი</dt><dd>{GENRES[entry.genre].one}</dd></div>
+            <div><dt>ავტორი</dt><dd><Link href={`/authors/${a.slug}`}>{a.name}</Link></dd></div>
+          </dl>
+          {(prev || next) && (
+            <nav className="prev-next" aria-label="წინა და შემდეგი">
+              {prev ? <Link href={workHref(a.slug, prev.slug)} rel="prev" prefetch={false}><span>წინა</span>{prev.title}</Link> : <i />}
+              {next ? <Link href={workHref(a.slug, next.slug)} rel="next" prefetch={false}><span>შემდეგი</span>{next.title}</Link> : <i />}
+            </nav>
           )}
         </div>
       </div>

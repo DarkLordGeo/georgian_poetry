@@ -32,7 +32,7 @@ export default async function AuthorPage({ params }: Props) {
   const open = a.workCount > 0;
   const items = open
     ? getWorks(a.slug).map((w) => ({ genre: w.genre, title: w.title, href: workHref(a.slug, w.slug), note: getNote(a.slug, w) }))
-    : getCatalog(a.slug).map((c) => ({ genre: c.genre, title: c.title, href: c.sourceUrl, note: undefined }));
+    : getCatalog(a.slug).map((c) => ({ genre: c.genre, title: c.title, href: workHref(a.slug, c.slug), note: undefined }));
   const groups: TitleGroup[] = GENRE_ORDER.map((g) => ({
     id: g, name: GENRES[g].many, items: items.filter((i) => i.genre === g),
   })).filter((g) => g.items.length);
@@ -78,10 +78,10 @@ export default async function AuthorPage({ params }: Props) {
           {!open && items.length > 0 && (
             <p className="notice">
               ამ ავტორის ტექსტები აქ არ ქვეყნდება: საავტორო უფლება მოქმედებს ან მისი ვადის გასვლა ვერ დადასტურდა.
-              სათაურები გადაგიყვანთ პირველწყაროზე, {site.source.name}-ზე.
+              სათაურების სია სრულია, ტექსტები დაემატება ნებართვის მიღების შემდეგ.
             </p>
           )}
-          <TitleList groups={groups} external={!open} />
+          <TitleList groups={groups} />
           {related.length > 0 && (
             <section className="related">
               <h2>ამავე ეპოქის ავტორები</h2>

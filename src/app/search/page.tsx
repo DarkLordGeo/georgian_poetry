@@ -88,14 +88,14 @@ export default async function SearchPage({ searchParams }: Props) {
         )}
         {r && r.external.length > 0 && (
           <section>
-            <h2>მხოლოდ poetry.ge-ზე <span className="tally">{num(r.counts.external)}</span></h2>
+            <h2>სათაურები, ტექსტის გარეშე <span className="tally">{num(r.counts.external)}</span></h2>
             <ul className="rows">
               {r.external.map((x) => (
-                <li key={x.sourceUrl}>
-                  <a href={x.sourceUrl} className="row" rel="noopener">
+                <li key={x.href}>
+                  <Link href={x.href} className="row" prefetch={false}>
                     <span className="row-title"><Marked text={x.title} words={words} /></span>
                     <span className="row-end">{x.authorName}</span>
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

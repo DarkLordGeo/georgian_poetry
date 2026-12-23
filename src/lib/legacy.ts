@@ -1,4 +1,4 @@
-import { getAuthor, getInventory, getWorks } from "./archive";
+import { getAuthor, getCatalog, getInventory, getWorks } from "./archive";
 import { workHref } from "./text";
 
 /** "31.bednieri-eri.htm" and "7-achrdili" are both addressed by the part before the first dot or dash. */
@@ -33,5 +33,9 @@ export function legacyRedirect(path: string[] | undefined): Response {
   if (path.length < 3) return go(page, 308);
   const slug = worksByOldAddress(author.slug).get(key(path.join("/")));
   // Temporary when the text is not here yet: it may be added once permission is recorded.
-  return slug ? go(workHref(author.slug, slug), 308) : go(page, 307);
+  if (slug) return go(workHref(author.slug, slug), 308);
+  const old = key(path.join("/"));
+  const entry = getCatalog(author.slug).find((c) => key(c.sourceUrl) === old);
+  // Temporary: the address will hold the text once permission is recorded.
+  return go(entry ? workHref(author.slug, entry.slug) : page, 307);
 }

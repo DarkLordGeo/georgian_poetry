@@ -58,9 +58,31 @@ export function getNote(author: string, work: Work): string | undefined {
   return line && excerpt(line, 60);
 }
 
-export function getCatalog(author: string): CatalogEntry[] {
-  return getAuthor(author) ? read<CatalogEntry[]>(`catalog/${author}.json`, []) : [];
+/** "4481.ai-ia.htm" becomes "ai-ia"; repeats get -2, -3 in source order, so addresses stay stable. */
+function catalogSlugs(entries: Omit<CatalogEntry, "slug">[]): CatalogEntry[] {
+  const taken = new Set<string>();
+  return entries.map((e) => {
+    const last = decodeURIComponent(e.sourceUrl.split("/").pop() ?? "");
+    const base =
+      last.replace(/\.htm$/, "").replace(/^[0-9a-z]*\d[0-9a-z]*[.-]/, "").replace(/^[a-z][.-]/, "")
+        .toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "") || "work";
+    let slug = base;
+    for (let n = 2; taken.has(slug); n++) slug = `${base}-${n}`;
+    taken.add(slug);
+    return { ...e, slug };
+  });
 }
+
+const catalogCache = new Map<string, CatalogEntry[]>();
+export function getCatalog(author: string): CatalogEntry[] {
+  let list = catalogCache.get(author);
+  if (!list) {
+    list = getAuthor(author) ? catalogSlugs(read<Omit<CatalogEntry, "slug">[]>(`catalog/${author}.json`, [])) : [];
+    catalogCache.set(author, list);
+  }
+  return list;
+}
+export const getCatalogEntry = (author: string, slug: string) => getCatalog(author).find((c) => c.slug === slug);
 
 // Parts of one book ("ვეფხისტყაოსანი: …", "… (თავი მეორე)") sort under its name and keep their own order.
 const bookName = (title: string) => fold(title.split(/[:(]/)[0]!) || fold(title);
@@ -103,7 +125,7 @@ const docs = once<Doc[]>(() =>
 const catalogDocs = once(() =>
   getAuthors()
     .filter((a) => a.status === "restricted")
-    .flatMap((a) => getCatalog(a.slug).map((c) => ({ ...c, authorName: a.name, folded: fold(c.title) }))),
+    .flatMap((a) => getCatalog(a.slug).map((c) => ({ ...c, author: a.slug, authorName: a.name, folded: fold(c.title) }))),
 );
 
 export interface TextHit {
@@ -116,7 +138,7 @@ export interface SearchResults {
   authors: Author[];
   titles: TextHit[];
   texts: TextHit[];
-  external: { title: string; authorName: string; sourceUrl: string; genre: Genre }[];
+  external: { title: string; authorName: string; href: string; genre: Genre }[];
   counts: { titles: number; texts: number; external: number };
 }
 
@@ -183,7 +205,7 @@ export function search(query: string, limit: number): SearchResults | null {
     authors: authors.slice(0, limit),
     titles: titles.slice(0, limit).map(hit((d) => firstLine(d.raw))),
     texts: texts.slice(0, limit).map(hit((d) => matchingLine(d.raw, words))),
-    external: external.slice(0, limit).map(({ title, authorName, sourceUrl, genre }) => ({ title, authorName, sourceUrl, genre })),
+    external: external.slice(0, limit).map(({ title, authorName, author, slug, genre }) => ({ title, authorName, genre, href: workHref(author, slug) })),
     counts: { titles: titles.length, texts: texts.length, external: external.length },
   };
 }

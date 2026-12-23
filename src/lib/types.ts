@@ -28,6 +28,7 @@ export interface Work {
 }
 
 export interface CatalogEntry {
+  slug: string;
   title: string;
   genre: Genre;
   sourceUrl: string;
