@@ -9,3 +9,4 @@ __pycache__
 permissions.csv
 import-report.csv
 export.*
+export-licensed.jsonl
